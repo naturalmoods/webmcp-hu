@@ -1,0 +1,50 @@
+---
+import Base from '../layouts/Base.astro';
+---
+<Base wide title="Oldal beküldése" description="Küldd be a WebMCP-t használó weboldalt: a következő heti mérésben megnézzük.">
+  <div class="doc home-band">
+    <header class="doc-head doc-head-plain">
+      <h1>Oldal beküldése</h1>
+      <p class="doc-lede">
+        Tudsz olyan magyar oldalról, amely már WebMCP eszközöket kínál? Add meg a címét, és betesszük a következő
+        heti mérésbe. Hogy a katalógusba bekerül-e, az a mérésen és a <a href="/meres/#katalogus">felvételi feltételeken</a> múlik.
+      </p>
+      <!-- Az eredményt a Function a #hash-ben adja vissza; JS nélkül a :target mutatja. -->
+      <p id="koszonjuk" class="bekuldes-uzenet bekuldes-siker" role="status" tabindex="-1">Köszönjük, megkaptuk. A következő heti mérésben megnézzük az oldalt.</p>
+      <p id="hibas-cim" class="bekuldes-uzenet bekuldes-hiba" role="alert" tabindex="-1">Ezt a címet nem tudtuk értelmezni. Így add meg: <code>pelda.hu</code> vagy <code>https://pelda.hu</code>.</p>
+      <p id="hiba" class="bekuldes-uzenet bekuldes-hiba" role="alert" tabindex="-1">Most nem sikerült elmenteni. Próbáld újra később, vagy írj a <a href="mailto:hello@webmcp.hu">hello@webmcp.hu</a> címre.</p>
+      <form class="bekuldes" method="post" action="/bekuldes">
+        <label for="bekuldes-oldal">Az oldal címe</label>
+        <div class="bekuldes-sor">
+          <input id="bekuldes-oldal" name="oldal" type="text" inputmode="url" autocomplete="url" placeholder="pelda.hu" required maxlength="300" spellcheck="false" autocapitalize="off" />
+          <button type="submit" class="sheet-open">Beküldöm</button>
+        </div>
+        <div class="bekuldes-csapda" aria-hidden="true">
+          <label>Ezt hagyd üresen <input name="hp_uzenet" type="text" tabindex="-1" autocomplete="new-password" /></label>
+        </div>
+      </form>
+      <p class="bekuldes-megjegyzes">Csak a címet tároljuk, nevet és e-mail címet nem kérünk.</p>
+    </header>
+  </div>
+  <script>
+    const KEY = 'webmcp-bekuldes-oldal';
+    const form = document.querySelector<HTMLFormElement>('form.bekuldes');
+    const input = document.querySelector<HTMLInputElement>('#bekuldes-oldal');
+    form?.addEventListener('submit', () => {
+      if (input?.value) try { sessionStorage.setItem(KEY, input.value); } catch {}
+    });
+    const hash = location.hash;
+    if (hash === '#koszonjuk') {
+      try { sessionStorage.removeItem(KEY); } catch {}
+    } else if ((hash === '#hibas-cim' || hash === '#hiba') && input && !input.value) {
+      try {
+        const prev = sessionStorage.getItem(KEY);
+        if (prev) input.value = prev;
+      } catch {}
+    }
+    if (hash === '#koszonjuk' || hash === '#hibas-cim' || hash === '#hiba') {
+      const msg = document.querySelector<HTMLElement>(hash);
+      msg?.focus({ preventScroll: true });
+    }
+  </script>
+</Base>

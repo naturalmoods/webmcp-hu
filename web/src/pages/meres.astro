@@ -1,0 +1,65 @@
+---
+import Base from '../layouts/Base.astro';
+import DocEnhance from '../components/DocEnhance.astro';
+const UA = 'WebMCPHU-Bot/0.2 (+https://webmcp.hu/meres)';
+const CONTACT = 'hello@webmcp.hu';
+---
+<Base
+  wide
+  title="Hogyan mérünk"
+  description="Hogyan találjuk meg a WebMCP eszközöket kínáló magyar weboldalakat, milyen néven járunk, mit nem teszünk soha, és hogyan kerülhet be vagy ki egy oldal a katalógusból."
+>
+  <div class="doc home-band">
+  <header class="doc-head">
+  <h1>Hogyan mérünk</h1>
+  <p class="doc-lede">Ha a szerverlogodban ezt látod, akkor az mi vagyunk:</p>
+  <pre class="doc-ua"><code>{UA}</code></pre>
+  </header>
+
+  <nav class="doc-toc" aria-labelledby="tartalom-cim">
+    <p id="tartalom-cim" class="doc-toc-title">Ezen az oldalon</p>
+    <ul>
+      <li><a href="#mit-teszunk">Mit teszünk</a></li>
+      <li><a href="#katalogus">Mi kerül a katalógusba</a></li>
+      <li><a href="#mit-nem">Mit nem teszünk soha</a></li>
+      <li><a href="#robots">robots.txt</a></li>
+      <li><a href="#kapcsolat">Kapcsolat</a></li>
+    </ul>
+  </nav>
+
+  <div class="prose doc-body">
+
+  <h2 id="mit-teszunk">Mit teszünk</h2>
+  <p>
+    Megnyitjuk az oldal nyitólapját Chromium böngészőben, bekapcsolt kísérleti WebMCP támogatással,
+    és kiolvassuk, milyen eszközök érhetők el.
+  </p>
+
+  <h2 id="katalogus">Mi kerül a katalógusba</h2>
+  <p>
+    Magyar nyelvű vagy igazolhatóan magyar piacot kiszolgáló weboldal, amelyen aktív WebMCP eszközöket találtunk.
+  </p>
+
+  <h2 id="mit-nem">Mit nem teszünk soha</h2>
+  <ul>
+    <li>Csak felderítjük az eszközöket, nem hívunk meg semmit.</li>
+    <li>Nem lépünk be, és nem töltünk ki űrlapot.</li>
+    <li>Nem gyűjtünk személyes adatot.</li>
+    <li>Nem terheljük az oldalt.</li>
+  </ul>
+
+  <h2 id="robots">robots.txt</h2>
+  <p>
+    Ha a <code>robots.txt</code> tiltja a <code>/</code> útvonalat a <code>*</code> vagy
+    a <code>WebMCPHU-Bot</code> ügynökre, nem nyitjuk meg az oldalt.
+  </p>
+
+  <h2 id="kapcsolat">Kapcsolat</h2>
+  <p>
+    Ha felvennéd az oldalad a katalógusba, <a href="/bekuldes/">küldd be a címét</a>. Ha törölnéd belőle, vagy bármilyen
+    észrevételed, javaslatod lenne, akkor csak írj a <a href={`mailto:${CONTACT}`}>{CONTACT}</a> címre.
+  </p>
+  </div>
+  </div>
+  <DocEnhance />
+</Base>

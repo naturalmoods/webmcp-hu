@@ -1,0 +1,15 @@
+{
+ "runAt": "2026-09-07T05:28:45.384Z",
+ "tranco": {
+  "url": "https://tranco-list.eu/top-1m.csv.zip",
+  "hu": 2959
+ },
+ "domcop": {
+  "url": "https://www.domcop.com/files/top/top10milliondomains.csv.zip",
+  "hu": 33744
+ },
+ "tierA": 2959,
+ "tierB": 32899,
+ "total": 35858,
+ "overlap": 845
+}

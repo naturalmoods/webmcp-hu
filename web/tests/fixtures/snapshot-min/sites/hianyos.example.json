@@ -1,0 +1,41 @@
+{
+ "status": "live",
+ "kind": null,
+ "platform": [],
+ "lang": null,
+ "surface": null,
+ "api": null,
+ "source": "crawl",
+ "firstHitAt": null,
+ "lastHitAt": null,
+ "lastProbeAt": "2026-09-05T10:00:00.000Z",
+ "host": "hianyos.example",
+ "url": "https://hianyos.example/",
+ "title": null,
+ "description": null,
+ "toolCount": 1,
+ "tools": [
+  {
+   "name": "valami",
+   "title": null,
+   "description": null,
+   "inputSchema": {
+    "type": "object",
+    "properties": {
+     "q": {
+      "type": "string",
+      "description": "keresés"
+     }
+    },
+    "required": [
+     "q"
+    ]
+   },
+   "annotations": null,
+   "pagePath": "/",
+   "firstSeenAt": "2026-09-01T10:00:00.000Z",
+   "lastSeenAt": "2026-09-05T10:00:00.000Z",
+   "removedAt": null
+  }
+ ]
+}

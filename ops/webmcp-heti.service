@@ -1,0 +1,12 @@
+[Unit]
+Description=webmcp.hu heti mérés (felderítés, újramérés, PR)
+Wants=network-online.target
+After=network-online.target
+
+[Service]
+Type=oneshot
+WorkingDirectory=%h/webmcp-hu
+ExecStart=%h/webmcp-hu/ops/heti.sh
+# A havi platformkör ~2,5 óra, a heti újramérés ~20 perc.
+TimeoutStartSec=6h
+Nice=10

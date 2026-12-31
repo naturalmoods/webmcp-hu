@@ -1,0 +1,69 @@
+{
+ "host": "sonnhof.hu",
+ "url": "https://sonnhof.hu/",
+ "title": "Hotel Sonnhof Rauris***",
+ "description": "A Rauris-völgy legszebb kilátásával rendelkező szállodája Ausztriában, Salzburgenland régióban. Foglalj napfényes, panorámás szobát vagy apartmant egész évben kedvező áron!",
+ "status": "live",
+ "kind": "custom",
+ "platform": [],
+ "lang": null,
+ "surface": "document.modelContext",
+ "api": "registerTool",
+ "toolCount": 2,
+ "firstHitAt": "2026-11-04T05:15:05.525Z",
+ "lastHitAt": "2026-12-28T02:39:45.405Z",
+ "lastProbeAt": "2026-12-28T02:39:45.405Z",
+ "source": "crawl",
+ "tools": [
+  {
+   "name": "fetch_as_markdown",
+   "title": null,
+   "description": "Fetch any public page on this site as Markdown. Returns the page body, converted to Markdown when the URL is a post, a page or the home page, and the raw response otherwise.",
+   "inputSchema": {
+    "type": "object",
+    "properties": {
+     "url": {
+      "type": "string",
+      "description": "Absolute URL of a public page on this site. URLs on another origin, and the WordPress admin, are refused."
+     }
+    },
+    "required": [
+     "url"
+    ]
+   },
+   "annotations": {
+    "readOnlyHint": true,
+    "untrustedContentHint": true
+   },
+   "pagePath": "/",
+   "firstSeenAt": "2026-11-04T05:15:05.525Z",
+   "lastSeenAt": "2026-12-28T02:39:45.405Z",
+   "removedAt": null
+  },
+  {
+   "name": "search_site",
+   "title": null,
+   "description": "Full-text search of Sonnhof Hotel Rauris. Returns a list of matching posts, pages and other public post types, each with its title, URL and post type.",
+   "inputSchema": {
+    "type": "object",
+    "properties": {
+     "query": {
+      "type": "string",
+      "description": "The search query."
+     }
+    },
+    "required": [
+     "query"
+    ]
+   },
+   "annotations": {
+    "readOnlyHint": true,
+    "untrustedContentHint": true
+   },
+   "pagePath": "/",
+   "firstSeenAt": "2026-11-04T05:15:05.525Z",
+   "lastSeenAt": "2026-12-28T02:39:45.405Z",
+   "removedAt": null
+  }
+ ]
+}

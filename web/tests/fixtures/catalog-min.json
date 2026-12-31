@@ -1,0 +1,71 @@
+{
+  "version": 1,
+  "entries": [
+    {
+      "host": "bolt.szolgaltatas.example",
+      "aliases": [],
+      "aliasBasis": null,
+      "sources": ["bolt.szolgaltatas.example"],
+      "displayName": "Külön bolt",
+      "description": "Önálló aldomaines fixture-bolt.",
+      "category": "Szolgáltatás",
+      "huRelevance": { "basis": "A mért nyitólap magyar nyelvet deklarál.", "evidence": ["lang:hu"] },
+      "state": "published",
+      "stateNote": null
+    },
+    {
+      "host": "eltunt.example",
+      "aliases": [],
+      "aliasBasis": null,
+      "sources": ["eltunt.example"],
+      "displayName": "Eltűnt Toolok",
+      "description": "Fixture-oldal, amelyen a legutóbbi méréskor már nem volt tool.",
+      "category": "Szolgáltatás",
+      "huRelevance": { "basis": "A mért nyitólap magyar nyelvet deklarál.", "evidence": ["lang:hu"] },
+      "state": "published",
+      "stateNote": null
+    },
+    {
+      "host": "hianyos.example",
+      "aliases": [],
+      "aliasBasis": null,
+      "sources": ["hianyos.example"],
+      "displayName": "Hiányos",
+      "description": "Fixture-oldal hiányzó mérési adatokkal.",
+      "category": "Szolgáltatás",
+      "huRelevance": {
+        "basis": "A hostból vezethető le; a mért nyitólap nem ad sem címet, sem leírást, sem nyelvet.",
+        "evidence": ["host:hianyos"]
+      },
+      "state": "published",
+      "stateNote": null
+    },
+    {
+      "host": "szolgaltatas.example",
+      "aliases": [],
+      "aliasBasis": null,
+      "sources": ["szolgaltatas.example"],
+      "displayName": "Fő szolgáltatás",
+      "description": "Fixture-szolgáltatás a saját domainjén.",
+      "category": "Szolgáltatás",
+      "huRelevance": { "basis": "A mért nyitólap magyar nyelvet deklarál.", "evidence": ["lang:hu"] },
+      "state": "published",
+      "stateNote": null
+    },
+    {
+      "host": "teljes.example",
+      "aliases": ["www.teljes.example"],
+      "aliasBasis": "Mindkét host mérése a https://teljes.example/ végleges URL-en ért véget, azonos oldalcímmel és azonos toolkészlettel.",
+      "sources": ["teljes.example", "www.teljes.example"],
+      "displayName": "Teljes Példa",
+      "description": "Fixture-webáruház a katalógusteszthez.",
+      "category": "Divat és kiegészítők",
+      "huRelevance": {
+        "basis": "A mért oldalcím magyar nyelvű, és az oldal magyar nyelvet deklarál.",
+        "evidence": ["lang:hu", "text:Minden mezője megvan"]
+      },
+      "state": "published",
+      "stateNote": null
+    }
+  ]
+}

@@ -1,0 +1,2344 @@
+{
+ "version": 1,
+ "generatedAt": "2026-12-28T02:39:47.648Z",
+ "attribution": {
+  "producedBy": "webmcp.hu — Cre-Art Stúdió Bt.",
+  "seedSources": [
+   "Tranco top-1M",
+   "DomCop Open PageRank top-10M"
+  ],
+  "globalCatalog": "webmcp.com /api/v1/sites",
+  "note": "A mérés soha nem futtat eszközt, csak felderít. robots.txt-tisztelet, azonosítható User-Agent."
+ },
+ "stats": {
+  "sites": {
+   "live": 88,
+   "gone": 8,
+   "clean": 2,
+   "error": 1
+  },
+  "live": 88,
+  "kinds": {
+   "platform-adapter": 75,
+   "custom": 13
+  },
+  "tools": {
+   "live": 937,
+   "removed": 325
+  },
+  "surfaces": [
+   {
+    "surface": "document.modelContext",
+    "hosts": 80,
+    "tools": 920
+   },
+   {
+    "surface": "navigator.modelContext",
+    "hosts": 5,
+    "tools": 12
+   },
+   {
+    "surface": "form[toolname]",
+    "hosts": 2,
+    "tools": 2
+   },
+   {
+    "surface": "document.modelContext,form[toolname]",
+    "hosts": 1,
+    "tools": 3
+   }
+  ],
+  "platforms": [
+   {
+    "platform": "(nem azonosított)",
+    "domains": 24527,
+    "strong": 1,
+    "adapter": 0,
+    "mention": 2
+   },
+   {
+    "platform": "wordpress",
+    "domains": 7910,
+    "strong": 2,
+    "adapter": 0,
+    "mention": 5
+   },
+   {
+    "platform": "woocommerce",
+    "domains": 2733,
+    "strong": 0,
+    "adapter": 0,
+    "mention": 0
+   },
+   {
+    "platform": "drupal",
+    "domains": 1203,
+    "strong": 0,
+    "adapter": 0,
+    "mention": 0
+   },
+   {
+    "platform": "joomla",
+    "domains": 1111,
+    "strong": 0,
+    "adapter": 0,
+    "mention": 2
+   },
+   {
+    "platform": "next.js",
+    "domains": 346,
+    "strong": 0,
+    "adapter": 0,
+    "mention": 0
+   },
+   {
+    "platform": "unas",
+    "domains": 338,
+    "strong": 0,
+    "adapter": 0,
+    "mention": 0
+   },
+   {
+    "platform": "shoprenter",
+    "domains": 198,
+    "strong": 0,
+    "adapter": 0,
+    "mention": 0
+   },
+   {
+    "platform": "nuxt",
+    "domains": 141,
+    "strong": 0,
+    "adapter": 0,
+    "mention": 0
+   },
+   {
+    "platform": "shopify",
+    "domains": 98,
+    "strong": 84,
+    "adapter": 84,
+    "mention": 0
+   },
+   {
+    "platform": "typo3",
+    "domains": 87,
+    "strong": 0,
+    "adapter": 0,
+    "mention": 0
+   },
+   {
+    "platform": "wix",
+    "domains": 85,
+    "strong": 0,
+    "adapter": 0,
+    "mention": 0
+   },
+   {
+    "platform": "webflow",
+    "domains": 56,
+    "strong": 0,
+    "adapter": 0,
+    "mention": 0
+   },
+   {
+    "platform": "shopware",
+    "domains": 55,
+    "strong": 0,
+    "adapter": 0,
+    "mention": 0
+   },
+   {
+    "platform": "magento",
+    "domains": 46,
+    "strong": 0,
+    "adapter": 0,
+    "mention": 0
+   },
+   {
+    "platform": "prestashop",
+    "domains": 44,
+    "strong": 0,
+    "adapter": 0,
+    "mention": 0
+   },
+   {
+    "platform": "squarespace",
+    "domains": 31,
+    "strong": 0,
+    "adapter": 0,
+    "mention": 0
+   },
+   {
+    "platform": "astro",
+    "domains": 27,
+    "strong": 0,
+    "adapter": 0,
+    "mention": 0
+   },
+   {
+    "platform": "shopmania",
+    "domains": 22,
+    "strong": 0,
+    "adapter": 0,
+    "mention": 0
+   },
+   {
+    "platform": "bigcommerce",
+    "domains": 4,
+    "strong": 0,
+    "adapter": 0,
+    "mention": 0
+   }
+  ],
+  "topTools": [
+   {
+    "name": "get_product",
+    "sites": 76
+   },
+   {
+    "name": "ask_business",
+    "sites": 75
+   },
+   {
+    "name": "browse_store",
+    "sites": 75
+   },
+   {
+    "name": "cancel_cart",
+    "sites": 75
+   },
+   {
+    "name": "create_cart",
+    "sites": 75
+   },
+   {
+    "name": "get_cart",
+    "sites": 75
+   },
+   {
+    "name": "get_ucp_profile",
+    "sites": 75
+   },
+   {
+    "name": "manage_orders",
+    "sites": 75
+   },
+   {
+    "name": "proceed_to_checkout",
+    "sites": 75
+   },
+   {
+    "name": "search_catalog",
+    "sites": 75
+   },
+   {
+    "name": "show_variant",
+    "sites": 75
+   },
+   {
+    "name": "update_cart",
+    "sites": 75
+   },
+   {
+    "name": "fetch_as_markdown",
+    "sites": 5
+   },
+   {
+    "name": "search_site",
+    "sites": 5
+   },
+   {
+    "name": "search",
+    "sites": 2
+   },
+   {
+    "name": "getCart",
+    "sites": 1
+   },
+   {
+    "name": "getProductDetails",
+    "sites": 1
+   },
+   {
+    "name": "openCheckout",
+    "sites": 1
+   },
+   {
+    "name": "openProductPage",
+    "sites": 1
+   },
+   {
+    "name": "searchProducts",
+    "sites": 1
+   },
+   {
+    "name": "get_categories",
+    "sites": 1
+   },
+   {
+    "name": "get_category_products",
+    "sites": 1
+   },
+   {
+    "name": "search_products",
+    "sites": 1
+   },
+   {
+    "name": "get_flavours",
+    "sites": 1
+   },
+   {
+    "name": "get_where_to_buy",
+    "sites": 1
+   }
+  ],
+  "coverage": {
+   "domainsRecorded": 35858,
+   "measured": 31141,
+   "clean": 24693,
+   "dnsDead": 4717,
+   "hostDead": 1580,
+   "error": 1441,
+   "blocked": 3331,
+   "blockedReasons": {
+    "robots-elérhetetlen": 610,
+    "robots-disallow": 597,
+    "robots-500": 134,
+    "robots-timeout": 1828,
+    "robots-523": 1,
+    "robots-503": 92,
+    "robots-530": 13,
+    "robots-502": 22,
+    "robots-525": 18,
+    "robots-526": 11,
+    "robots-520": 3,
+    "robots-521": 1,
+    "robots-508": 1
+   },
+   "trueDisallow": 597,
+   "truncatedUncertain": 1949
+  },
+  "runs": [
+   {
+    "runId": "2026-09-07T05:37:04Z/tierB",
+    "tier": "B",
+    "status": "done",
+    "startedAt": "2026-09-07T05:37:04.373Z",
+    "finishedAt": "2026-09-07T05:37:17.072Z",
+    "domainsSeeded": 1,
+    "domainsProbed": 1,
+    "hits": 1,
+    "errors": 0,
+    "robotsBlocked": 0
+   },
+   {
+    "runId": "2026-09-07T05:44:28Z/tierC",
+    "tier": "C",
+    "status": "done",
+    "startedAt": "2026-09-07T05:44:28.459Z",
+    "finishedAt": "2026-09-07T05:44:54.225Z",
+    "domainsSeeded": 2,
+    "domainsProbed": 2,
+    "hits": 1,
+    "errors": 0,
+    "robotsBlocked": 0
+   },
+   {
+    "runId": "2026-09-07T06:45:08Z/tierC",
+    "tier": "C",
+    "status": "done",
+    "startedAt": "2026-09-07T06:45:08.192Z",
+    "finishedAt": "2026-09-07T06:51:17.620Z",
+    "domainsSeeded": 87,
+    "domainsProbed": 87,
+    "hits": 86,
+    "errors": 0,
+    "robotsBlocked": 0
+   },
+   {
+    "runId": "2026-09-07T06:44:20Z/platform",
+    "tier": "platform",
+    "status": "done",
+    "startedAt": "2026-09-07T09:06:17.621Z",
+    "finishedAt": "2026-09-07T09:06:17.958Z",
+    "domainsSeeded": 35858,
+    "domainsProbed": 31141,
+    "hits": 0,
+    "errors": 0,
+    "robotsBlocked": 0
+   },
+   {
+    "runId": "2026-10-04T12:18:45Z/tierA",
+    "tier": "A",
+    "status": "done",
+    "startedAt": "2026-10-04T12:18:45.957Z",
+    "finishedAt": "2026-10-04T12:18:54.526Z",
+    "domainsSeeded": 1,
+    "domainsProbed": 1,
+    "hits": 0,
+    "errors": 0,
+    "robotsBlocked": 0
+   },
+   {
+    "runId": "2026-11-04T04:59:43Z/tierheti",
+    "tier": "heti",
+    "status": "done",
+    "startedAt": "2026-11-04T04:59:43.893Z",
+    "finishedAt": "2026-11-04T05:15:05.772Z",
+    "domainsSeeded": 92,
+    "domainsProbed": 92,
+    "hits": 86,
+    "errors": 1,
+    "robotsBlocked": 4
+   },
+   {
+    "runId": "2026-11-09T02:14:11Z/tierheti",
+    "tier": "heti",
+    "status": "done",
+    "startedAt": "2026-11-09T02:14:11.261Z",
+    "finishedAt": "2026-11-09T02:33:35.521Z",
+    "domainsSeeded": 95,
+    "domainsProbed": 95,
+    "hits": 88,
+    "errors": 3,
+    "robotsBlocked": 3
+   },
+   {
+    "runId": "2026-11-09T08:15:37Z/tierheti",
+    "tier": "heti",
+    "status": "done",
+    "startedAt": "2026-11-09T08:15:37.999Z",
+    "finishedAt": "2026-11-09T08:34:54.609Z",
+    "domainsSeeded": 97,
+    "domainsProbed": 97,
+    "hits": 89,
+    "errors": 4,
+    "robotsBlocked": 3
+   },
+   {
+    "runId": "2026-11-09T12:07:07Z/tierheti",
+    "tier": "heti",
+    "status": "done",
+    "startedAt": "2026-11-09T12:07:07.008Z",
+    "finishedAt": "2026-11-09T12:26:36.250Z",
+    "domainsSeeded": 97,
+    "domainsProbed": 97,
+    "hits": 88,
+    "errors": 5,
+    "robotsBlocked": 3
+   },
+   {
+    "runId": "2026-11-09T18:00:05Z/tierheti",
+    "tier": "heti",
+    "status": "done",
+    "startedAt": "2026-11-09T18:00:05.424Z",
+    "finishedAt": "2026-11-09T18:22:13.379Z",
+    "domainsSeeded": 97,
+    "domainsProbed": 97,
+    "hits": 84,
+    "errors": 5,
+    "robotsBlocked": 6
+   },
+   {
+    "runId": "2026-11-16T02:12:18Z/tierheti",
+    "tier": "heti",
+    "status": "done",
+    "startedAt": "2026-11-16T02:12:18.481Z",
+    "finishedAt": "2026-11-16T02:31:40.228Z",
+    "domainsSeeded": 97,
+    "domainsProbed": 97,
+    "hits": 89,
+    "errors": 5,
+    "robotsBlocked": 3
+   },
+   {
+    "runId": "2026-11-23T02:07:14Z/tierheti",
+    "tier": "heti",
+    "status": "done",
+    "startedAt": "2026-11-23T02:07:14.719Z",
+    "finishedAt": "2026-11-23T02:26:35.005Z",
+    "domainsSeeded": 97,
+    "domainsProbed": 97,
+    "hits": 90,
+    "errors": 4,
+    "robotsBlocked": 3
+   },
+   {
+    "runId": "2026-11-30T02:19:13Z/tierheti",
+    "tier": "heti",
+    "status": "done",
+    "startedAt": "2026-11-30T02:19:13.170Z",
+    "finishedAt": "2026-11-30T02:38:22.904Z",
+    "domainsSeeded": 97,
+    "domainsProbed": 97,
+    "hits": 89,
+    "errors": 4,
+    "robotsBlocked": 4
+   },
+   {
+    "runId": "2026-12-14T02:10:54Z/tierheti",
+    "tier": "heti",
+    "status": "done",
+    "startedAt": "2026-12-14T02:10:54.112Z",
+    "finishedAt": "2026-12-14T02:29:54.080Z",
+    "domainsSeeded": 97,
+    "domainsProbed": 97,
+    "hits": 88,
+    "errors": 5,
+    "robotsBlocked": 4
+   },
+   {
+    "runId": "2026-12-21T02:12:56Z/tierheti",
+    "tier": "heti",
+    "status": "done",
+    "startedAt": "2026-12-21T02:12:56.787Z",
+    "finishedAt": "2026-12-21T02:31:52.014Z",
+    "domainsSeeded": 97,
+    "domainsProbed": 97,
+    "hits": 89,
+    "errors": 4,
+    "robotsBlocked": 4
+   },
+   {
+    "runId": "2026-12-24T20:44:14Z/tierheti",
+    "tier": "heti",
+    "status": "done",
+    "startedAt": "2026-12-24T20:44:14.512Z",
+    "finishedAt": "2026-12-24T21:04:35.381Z",
+    "domainsSeeded": 97,
+    "domainsProbed": 97,
+    "hits": 87,
+    "errors": 5,
+    "robotsBlocked": 5
+   },
+   {
+    "runId": "2026-12-24T21:52:57Z/tierheti",
+    "tier": "heti",
+    "status": "done",
+    "startedAt": "2026-12-24T21:52:57.763Z",
+    "finishedAt": "2026-12-24T22:12:53.576Z",
+    "domainsSeeded": 97,
+    "domainsProbed": 97,
+    "hits": 88,
+    "errors": 5,
+    "robotsBlocked": 4
+   },
+   {
+    "runId": "2026-12-28T02:20:54Z/tierheti",
+    "tier": "heti",
+    "status": "done",
+    "startedAt": "2026-12-28T02:20:54.721Z",
+    "finishedAt": "2026-12-28T02:39:45.777Z",
+    "domainsSeeded": 97,
+    "domainsProbed": 97,
+    "hits": 88,
+    "errors": 5,
+    "robotsBlocked": 4
+   }
+  ]
+ },
+ "sites": [
+  {
+   "host": "aflofarm.hu",
+   "url": "https://aflofarm.hu/",
+   "title": "Aflofarm webáruház",
+   "description": null,
+   "status": "live",
+   "kind": "platform-adapter",
+   "platform": [
+    "shopify"
+   ],
+   "lang": "hu",
+   "surface": "document.modelContext",
+   "api": "registerTool",
+   "toolCount": 12,
+   "firstHitAt": "2026-09-07T06:51:17.568Z",
+   "lastHitAt": "2026-12-28T02:39:45.405Z",
+   "lastProbeAt": "2026-12-28T02:39:45.405Z",
+   "source": "crawl"
+  },
+  {
+   "host": "afterhours.hu",
+   "url": "https://afterhours.hu/",
+   "title": "After Hours | Minőségi perifériák",
+   "description": "Az After Hours-nál kizárólag csalódásmentes termékeket találsz, legyen szó székről, egérpadról vagy akár high-end fejhallgatóról.",
+   "status": "live",
+   "kind": "platform-adapter",
+   "platform": [
+    "shopify"
+   ],
+   "lang": "hu",
+   "surface": "document.modelContext",
+   "api": "registerTool",
+   "toolCount": 12,
+   "firstHitAt": "2026-09-07T06:51:17.568Z",
+   "lastHitAt": "2026-12-28T02:39:45.405Z",
+   "lastProbeAt": "2026-12-28T02:39:45.405Z",
+   "source": "crawl"
+  },
+  {
+   "host": "amnesia.hu",
+   "url": "https://amnesia.hu/",
+   "title": "AMNESIA - Eva Prokai",
+   "description": "Legújabb AMNESIA kollekció közvetlenül a tervezőtől! Fedezd fel a trendi kínálatot, használd ki a legjobb akciókat! Vásárolj itt!",
+   "status": "live",
+   "kind": "platform-adapter",
+   "platform": [
+    "shopify"
+   ],
+   "lang": "hu",
+   "surface": "document.modelContext",
+   "api": "registerTool",
+   "toolCount": 12,
+   "firstHitAt": "2026-09-07T06:51:17.568Z",
+   "lastHitAt": "2026-12-28T02:39:45.405Z",
+   "lastProbeAt": "2026-12-28T02:39:45.405Z",
+   "source": "crawl"
+  },
+  {
+   "host": "anybody.hu",
+   "url": "https://anybody.hu",
+   "title": "Anybody Webáruház | Anybody HU",
+   "description": "Anybody.hu — Magyar fejlesztésű vitaminok és étrend-kiegészítők. Kollagének, vitaminok, bőr- és hajápolási termékek a mindennapi egészség és szépség támogatásához.",
+   "status": "gone",
+   "kind": null,
+   "platform": [
+    "shopify"
+   ],
+   "lang": "hu",
+   "surface": "document.modelContext",
+   "api": "registerTool",
+   "toolCount": 0,
+   "firstHitAt": "2026-09-07T06:51:17.568Z",
+   "lastHitAt": "2026-11-04T05:15:05.525Z",
+   "lastProbeAt": "2026-12-28T02:39:45.405Z",
+   "source": "crawl"
+  },
+  {
+   "host": "atlasdsp.hu",
+   "url": "https://atlasdsp.hu/",
+   "title": "///AtlasDSP - VST plugins for THALL and modern music",
+   "description": "We offer a range of remote production services to help realise your artistic vision, and our store is filled with VST plugins, presets and IR's we've made to help you achieve killer productions.",
+   "status": "live",
+   "kind": "platform-adapter",
+   "platform": [
+    "shopify"
+   ],
+   "lang": "en",
+   "surface": "document.modelContext",
+   "api": "registerTool",
+   "toolCount": 12,
+   "firstHitAt": "2026-09-07T06:51:17.568Z",
+   "lastHitAt": "2026-12-28T02:39:45.405Z",
+   "lastProbeAt": "2026-12-28T02:39:45.405Z",
+   "source": "crawl"
+  },
+  {
+   "host": "benu.hu",
+   "url": "https://benu.hu/",
+   "title": "BENU Gyógyszertár Webshop",
+   "description": "Rendeljen kényelmesen a BENU-tól, sorban állás nélkül! Fedezze fel széles választékunkat, akcióinkat és élvezze a gyors online rendelést.",
+   "status": "live",
+   "kind": "platform-adapter",
+   "platform": [
+    "shopify"
+   ],
+   "lang": "hu",
+   "surface": "document.modelContext",
+   "api": "registerTool",
+   "toolCount": 12,
+   "firstHitAt": "2026-09-07T06:51:17.568Z",
+   "lastHitAt": "2026-12-28T02:39:45.405Z",
+   "lastProbeAt": "2026-12-28T02:39:45.405Z",
+   "source": "crawl"
+  },
+  {
+   "host": "bio-barat.hu",
+   "url": "https://bio-barat.hu/",
+   "title": "Bio-Barát Biobolt - Webáruház",
+   "description": "Bio-Barát biobolt - Étrend-kiegészítők, vitaminok, vegán, vegetáriánus, gluténmentes, paleo és bio élelmiszerek, natúrkozmetikumok hatalmas választéka.",
+   "status": "live",
+   "kind": "platform-adapter",
+   "platform": [
+    "shopify"
+   ],
+   "lang": "hu",
+   "surface": "document.modelContext",
+   "api": "registerTool",
+   "toolCount": 12,
+   "firstHitAt": "2026-09-07T06:51:17.568Z",
+   "lastHitAt": "2026-12-28T02:39:45.405Z",
+   "lastProbeAt": "2026-12-28T02:39:45.405Z",
+   "source": "crawl"
+  },
+  {
+   "host": "bolt.piarista.hu",
+   "url": "https://bolt.piarista.hu/",
+   "title": "Piarista Ajándékbolt",
+   "description": "Piarista Ajándékbolt",
+   "status": "live",
+   "kind": "platform-adapter",
+   "platform": [
+    "shopify"
+   ],
+   "lang": "hu",
+   "surface": "document.modelContext",
+   "api": "registerTool",
+   "toolCount": 12,
+   "firstHitAt": "2026-09-07T06:51:17.568Z",
+   "lastHitAt": "2026-12-28T02:39:45.405Z",
+   "lastProbeAt": "2026-12-28T02:39:45.405Z",
+   "source": "crawl"
+  },
+  {
+   "host": "bravostore.hu",
+   "url": "https://lego.bravostore.hu/",
+   "title": "LEGO® Certified Store - Magyarország",
+   "description": "LEGO® Store Magyarország",
+   "status": "live",
+   "kind": "platform-adapter",
+   "platform": [
+    "shopify"
+   ],
+   "lang": "hu",
+   "surface": "document.modelContext",
+   "api": "registerTool",
+   "toolCount": 12,
+   "firstHitAt": "2026-09-07T06:51:17.568Z",
+   "lastHitAt": "2026-12-28T02:39:45.405Z",
+   "lastProbeAt": "2026-12-28T02:39:45.405Z",
+   "source": "crawl"
+  },
+  {
+   "host": "budahegyvidek.hu",
+   "url": "https://budahegyvidek.hu/",
+   "title": "Budahegyvidéki Református Egyházközség",
+   "description": "Budahegyvidéki Református Egyházközség",
+   "status": "live",
+   "kind": "platform-adapter",
+   "platform": [
+    "shopify"
+   ],
+   "lang": "hu",
+   "surface": "document.modelContext",
+   "api": "registerTool",
+   "toolCount": 12,
+   "firstHitAt": "2026-09-07T06:51:17.568Z",
+   "lastHitAt": "2026-12-28T02:39:45.405Z",
+   "lastProbeAt": "2026-12-28T02:39:45.405Z",
+   "source": "crawl"
+  },
+  {
+   "host": "carniumbotanicals.hu",
+   "url": "https://carniumbotanicals.hu/",
+   "title": "Carnium Botanicals Hungary",
+   "description": null,
+   "status": "live",
+   "kind": "platform-adapter",
+   "platform": [
+    "shopify"
+   ],
+   "lang": null,
+   "surface": "document.modelContext",
+   "api": "registerTool",
+   "toolCount": 12,
+   "firstHitAt": "2026-09-07T06:51:17.568Z",
+   "lastHitAt": "2026-12-28T02:39:45.405Z",
+   "lastProbeAt": "2026-12-28T02:39:45.405Z",
+   "source": "crawl"
+  },
+  {
+   "host": "convoy.hu",
+   "url": "https://convoy.hu/",
+   "title": "Convoy Truck Shop - Kamionosbolt - Otthon az utakon!",
+   "description": "A Convoy több, mint 30 éve egyet jelent a biztonsággal és a megbízhatósággal az utakon. Válogass kiváló kamionos és autós termékeink között a webshopunkban!",
+   "status": "live",
+   "kind": "platform-adapter",
+   "platform": [
+    "shopify"
+   ],
+   "lang": "hu",
+   "surface": "document.modelContext",
+   "api": "registerTool",
+   "toolCount": 12,
+   "firstHitAt": "2026-09-07T06:51:17.568Z",
+   "lastHitAt": "2026-12-28T02:39:45.405Z",
+   "lastProbeAt": "2026-12-28T02:39:45.405Z",
+   "source": "crawl"
+  },
+  {
+   "host": "danieltaylor.hu",
+   "url": "https://danieltaylor.hu/",
+   "title": "Home – Dániel Taylor Art",
+   "description": "Shop original fantasy and sci-fi art prints, custom tokens, and collectible designs by Hungarian illustrator Dániel Taylor.",
+   "status": "live",
+   "kind": "platform-adapter",
+   "platform": [
+    "shopify"
+   ],
+   "lang": "en",
+   "surface": "document.modelContext",
+   "api": "registerTool",
+   "toolCount": 12,
+   "firstHitAt": "2026-09-07T06:51:17.568Z",
+   "lastHitAt": "2026-12-28T02:39:45.405Z",
+   "lastProbeAt": "2026-12-28T02:39:45.405Z",
+   "source": "crawl"
+  },
+  {
+   "host": "ddsteponline.hu",
+   "url": "https://ddsteponline.hu/",
+   "title": "D.D.step Magyarország – DDstepOnline Magyarország",
+   "description": "Webáruházunkban kiváló minőségű D.D.step és Ponte20 szupinált gyerekcipőket kínálunk a totyogók és gyermekek számára.",
+   "status": "live",
+   "kind": "platform-adapter",
+   "platform": [
+    "shopify"
+   ],
+   "lang": "hu",
+   "surface": "document.modelContext",
+   "api": "registerTool",
+   "toolCount": 12,
+   "firstHitAt": "2026-09-07T06:51:17.568Z",
+   "lastHitAt": "2026-12-28T02:39:45.405Z",
+   "lastProbeAt": "2026-12-28T02:39:45.405Z",
+   "source": "crawl"
+  },
+  {
+   "host": "dedoles.hu",
+   "url": "https://dedoles.hu/",
+   "title": "A te kis lázadásod – Dedoles Hungary",
+   "description": "Színes darabok, hogy ragyogóbbá tegyék a napjaidat. Találd meg a sajátodat még ma!",
+   "status": "live",
+   "kind": "platform-adapter",
+   "platform": [
+    "shopify"
+   ],
+   "lang": "hu",
+   "surface": "document.modelContext",
+   "api": "registerTool",
+   "toolCount": 12,
+   "firstHitAt": "2026-09-07T06:51:17.568Z",
+   "lastHitAt": "2026-12-28T02:39:45.405Z",
+   "lastProbeAt": "2026-12-28T02:39:45.405Z",
+   "source": "crawl"
+  },
+  {
+   "host": "deluzzo.hu",
+   "url": "https://deluzzo.hu/",
+   "title": "DELUZZO Bútor | Iroda és Otthon | Szívből. Jövő. Stílus.— Deluzzo",
+   "description": "A Deluzzo prémium bútoráruház, amely stílusos és ergonomikus megoldásokat kínál irodákba, otthonokba és vendéglátóhelyekre. Széles választékunkban megtalálhatók vezetői szettek, ergonomikus székek, tárgyalóasztalok, valamint modern nappali és kültéri bútorok. Fedezze fel kínálatunkat, és alakítsa ki egyedi életterét",
+   "status": "live",
+   "kind": "platform-adapter",
+   "platform": [
+    "shopify"
+   ],
+   "lang": "hu",
+   "surface": "document.modelContext",
+   "api": "registerTool",
+   "toolCount": 12,
+   "firstHitAt": "2026-09-07T06:51:17.568Z",
+   "lastHitAt": "2026-12-28T02:39:45.405Z",
+   "lastProbeAt": "2026-12-28T02:39:45.405Z",
+   "source": "crawl"
+  },
+  {
+   "host": "diafilm.hu",
+   "url": "https://diafilm.hu/",
+   "title": "Diafilm - Fedezd fel újra és újra!",
+   "description": "A diavetítés műfaja hazánkban, Európában egyedülálló módon, fennmaradt, sőt népszerűsége egyre nő. A patinás cég munkatársai elhivatottan végzik hagyományőrző tevékenységünket, a régi diafilmek gyártása mellett évente újabb és újabb kiadványokkal bővítik a kínálatot a közönség legnagyobb örömére.",
+   "status": "live",
+   "kind": "platform-adapter",
+   "platform": [
+    "shopify"
+   ],
+   "lang": "hu",
+   "surface": "document.modelContext",
+   "api": "registerTool",
+   "toolCount": 12,
+   "firstHitAt": "2026-09-07T06:51:17.568Z",
+   "lastHitAt": "2026-12-28T02:39:45.405Z",
+   "lastProbeAt": "2026-12-28T02:39:45.405Z",
+   "source": "crawl"
+  },
+  {
+   "host": "divatrend.hu",
+   "url": "https://divatrend.hu/",
+   "title": "Olasz divat & alkalmi ruhák – DivaTrend Női ruha webshop",
+   "description": "Trendi olasz divat és alkalmi ruhák széles választéka. Válogass kedvező árú hétköznapi szettek és dögös party ruhák közül! Gyors szállítás a DivaTrendnél.",
+   "status": "live",
+   "kind": "platform-adapter",
+   "platform": [
+    "shopify"
+   ],
+   "lang": "hu",
+   "surface": "document.modelContext",
+   "api": "registerTool",
+   "toolCount": 12,
+   "firstHitAt": "2026-09-07T06:51:17.568Z",
+   "lastHitAt": "2026-12-28T02:39:45.405Z",
+   "lastProbeAt": "2026-12-28T02:39:45.405Z",
+   "source": "crawl"
+  },
+  {
+   "host": "dodo.hu",
+   "url": "https://dodo.hu/",
+   "title": "DODO | Designban Otthon - Bútor, lámpa, dekoráció, otthoni kiegészítők",
+   "description": "Design bútor, ami stílusos, egyedi, trendi: pont olyan mint Te. Design bútor webáruház, ami megfizethető. Ezt látnod kell, nézz be a DODO-hoz most!",
+   "status": "live",
+   "kind": "platform-adapter",
+   "platform": [
+    "shopify"
+   ],
+   "lang": "hu",
+   "surface": "document.modelContext",
+   "api": "registerTool",
+   "toolCount": 12,
+   "firstHitAt": "2026-09-07T06:51:17.568Z",
+   "lastHitAt": "2026-12-28T02:39:45.405Z",
+   "lastProbeAt": "2026-12-28T02:39:45.405Z",
+   "source": "crawl"
+  },
+  {
+   "host": "drlumbar.hu",
+   "url": "https://www.drlumbar.hu/",
+   "title": "Dr.Lumbar – Talpbetétek, párnák és krémek a mindennapi kényelemért – drlumbar.hu",
+   "description": "Talpbetétek, ülő- és alvópárnák, masszírozók és bőrápolás a Dr.Lumbartól. Ingyenes szállítás és garancia, magyar ügyfélszolgálattal.",
+   "status": "live",
+   "kind": "platform-adapter",
+   "platform": [
+    "shopify"
+   ],
+   "lang": "hu",
+   "surface": "document.modelContext",
+   "api": "registerTool",
+   "toolCount": 12,
+   "firstHitAt": "2026-09-07T06:51:17.568Z",
+   "lastHitAt": "2026-12-28T02:39:45.405Z",
+   "lastProbeAt": "2026-12-28T02:39:45.405Z",
+   "source": "crawl"
+  },
+  {
+   "host": "egyedinyaklanc.hu",
+   "url": "https://egyedinyaklanc.hu/",
+   "title": "Egyedi nyakláncok szeretteinknek, akik megérdemlik a törődést! – egyedinyaklanc.hu",
+   "description": "egyedinyaklanc.hu",
+   "status": "live",
+   "kind": "platform-adapter",
+   "platform": [
+    "shopify"
+   ],
+   "lang": "hu",
+   "surface": "document.modelContext",
+   "api": "registerTool",
+   "toolCount": 12,
+   "firstHitAt": "2026-09-07T06:51:17.568Z",
+   "lastHitAt": "2026-12-28T02:39:45.405Z",
+   "lastProbeAt": "2026-12-28T02:39:45.405Z",
+   "source": "crawl"
+  },
+  {
+   "host": "empyreum.hu",
+   "url": "https://empyreum.hu/",
+   "title": "Empyreum Kiadó",
+   "description": "Hiánypótló ideológiai és történelmi könyvek egy helyen!",
+   "status": "live",
+   "kind": "platform-adapter",
+   "platform": [
+    "shopify"
+   ],
+   "lang": "hu",
+   "surface": "document.modelContext",
+   "api": "registerTool",
+   "toolCount": 12,
+   "firstHitAt": "2026-09-07T06:51:17.568Z",
+   "lastHitAt": "2026-12-28T02:39:45.405Z",
+   "lastProbeAt": "2026-12-28T02:39:45.405Z",
+   "source": "crawl"
+  },
+  {
+   "host": "fansbrands.hu",
+   "url": "https://fansbrands.hu/",
+   "title": "Formula 1® Webáruház | F1® Ruházat és Kiegészítők | FansBRANDS®",
+   "description": "Eredeti Formula 1® ruházat, sapkák és kiegészítők raktárról. Ferrari, Red Bull Racing, Mercedes és McLaren termékek gyors szállítással.",
+   "status": "live",
+   "kind": "platform-adapter",
+   "platform": [
+    "shopify"
+   ],
+   "lang": "hu",
+   "surface": "document.modelContext",
+   "api": "registerTool",
+   "toolCount": 12,
+   "firstHitAt": "2026-09-07T06:51:17.568Z",
+   "lastHitAt": "2026-12-28T02:39:45.405Z",
+   "lastProbeAt": "2026-12-28T02:39:45.405Z",
+   "source": "crawl"
+  },
+  {
+   "host": "gamerslife.hu",
+   "url": "https://gamerslife.hu/",
+   "title": "GamersLife",
+   "description": "GamersLife",
+   "status": "live",
+   "kind": "platform-adapter",
+   "platform": [
+    "shopify"
+   ],
+   "lang": "hu",
+   "surface": "document.modelContext",
+   "api": "registerTool",
+   "toolCount": 12,
+   "firstHitAt": "2026-09-07T06:51:17.568Z",
+   "lastHitAt": "2026-12-28T02:39:45.405Z",
+   "lastProbeAt": "2026-12-28T02:39:45.405Z",
+   "source": "crawl"
+  },
+  {
+   "host": "gardino.hu",
+   "url": "https://gardino.hu/",
+   "title": "Gardino - a kertészeti webshopod",
+   "description": "Segítünk neked hogy szobád, balkonod vagy kerted olyanná varázsold, amire büszke lehetsz. Megbízható kertészeti eszközök egyenesen házhoz.",
+   "status": "live",
+   "kind": "platform-adapter",
+   "platform": [
+    "shopify"
+   ],
+   "lang": "hu",
+   "surface": "document.modelContext",
+   "api": "registerTool",
+   "toolCount": 12,
+   "firstHitAt": "2026-09-07T06:51:17.568Z",
+   "lastHitAt": "2026-12-28T02:39:45.405Z",
+   "lastProbeAt": "2026-12-28T02:39:45.405Z",
+   "source": "crawl"
+  },
+  {
+   "host": "gebotools.hu",
+   "url": "https://gebotools.hu/",
+   "title": "Gebotools.hu - Minőségi szerszámok - jó áron",
+   "description": "Gebotools.hu - Minőségi szerszámok - jó áron",
+   "status": "live",
+   "kind": "platform-adapter",
+   "platform": [
+    "shopify"
+   ],
+   "lang": "hu",
+   "surface": "document.modelContext",
+   "api": "registerTool",
+   "toolCount": 12,
+   "firstHitAt": "2026-09-07T06:51:17.568Z",
+   "lastHitAt": "2026-12-28T02:39:45.405Z",
+   "lastProbeAt": "2026-12-28T02:39:45.405Z",
+   "source": "crawl"
+  },
+  {
+   "host": "gilvesy.hu",
+   "url": "https://gilvesy.hu/",
+   "title": "Bio Borok a Szent György-hegyről | Gilvesy",
+   "description": "Organikus, alacsony beavatkozású borok a Szent György-hegy vulkanikus terroárjából. A Gilvesy Pincészet karakteres ízeket és őszinte borkészítést kínál friss szemlélettel.",
+   "status": "live",
+   "kind": "platform-adapter",
+   "platform": [
+    "shopify"
+   ],
+   "lang": "hu",
+   "surface": "document.modelContext",
+   "api": "registerTool",
+   "toolCount": 12,
+   "firstHitAt": "2026-09-07T06:51:17.568Z",
+   "lastHitAt": "2026-12-28T02:39:45.405Z",
+   "lastProbeAt": "2026-12-28T02:39:45.405Z",
+   "source": "crawl"
+  },
+  {
+   "host": "gyorgyteabolt.hu",
+   "url": "https://gyorgyteabolt.hu/",
+   "title": "Györgytea",
+   "description": null,
+   "status": "live",
+   "kind": "platform-adapter",
+   "platform": [
+    "shopify"
+   ],
+   "lang": "hu",
+   "surface": "document.modelContext",
+   "api": "registerTool",
+   "toolCount": 12,
+   "firstHitAt": "2026-09-07T06:51:17.568Z",
+   "lastHitAt": "2026-12-28T02:39:45.405Z",
+   "lastProbeAt": "2026-12-28T02:39:45.405Z",
+   "source": "crawl"
+  },
+  {
+   "host": "helia-d.hu",
+   "url": "https://helia-d.hu/",
+   "title": "HELIA-D Kft.",
+   "description": "HELIA-D Kft.",
+   "status": "live",
+   "kind": "platform-adapter",
+   "platform": [
+    "shopify"
+   ],
+   "lang": "hu",
+   "surface": "document.modelContext",
+   "api": "registerTool",
+   "toolCount": 12,
+   "firstHitAt": "2026-09-07T06:51:17.568Z",
+   "lastHitAt": "2026-12-28T02:39:45.405Z",
+   "lastProbeAt": "2026-12-28T02:39:45.405Z",
+   "source": "crawl"
+  },
+  {
+   "host": "homelux.hu",
+   "url": "https://homelux.hu/",
+   "title": "homelux",
+   "description": "homelux",
+   "status": "live",
+   "kind": "platform-adapter",
+   "platform": [
+    "shopify"
+   ],
+   "lang": "hu",
+   "surface": "document.modelContext",
+   "api": "registerTool",
+   "toolCount": 12,
+   "firstHitAt": "2026-09-07T06:51:17.568Z",
+   "lastHitAt": "2026-12-28T02:39:45.405Z",
+   "lastProbeAt": "2026-12-28T02:39:45.405Z",
+   "source": "crawl"
+  },
+  {
+   "host": "istyle.hu",
+   "url": "https://istyle.hu/",
+   "title": "Apple Premium Partner – iSTYLE.hu",
+   "description": "Fedezd fel az Apple termékek világát az iSTYLE üzleteiben és vásárolj online iPhone, iPad, Apple Watch és Mac modelljeink, plusz kiegészítőink széles választékából. iSTYLE | Apple Premium Partner",
+   "status": "live",
+   "kind": "platform-adapter",
+   "platform": [
+    "shopify"
+   ],
+   "lang": "hu",
+   "surface": "document.modelContext",
+   "api": "registerTool",
+   "toolCount": 12,
+   "firstHitAt": "2026-09-07T06:51:17.568Z",
+   "lastHitAt": "2026-12-28T02:39:45.405Z",
+   "lastProbeAt": "2026-12-28T02:39:45.405Z",
+   "source": "crawl"
+  },
+  {
+   "host": "kockaland.hu",
+   "url": "https://kockaland.hu/",
+   "title": "KocKaland | LEGO Kiállítás és Játszóház",
+   "description": "A KocKaland egy elképesztő LEGO kiállítás és játszóház az ETELE Plazaban, több, mint 1000 m2-en. Egyedülálló építmények és lélegzetállító alkotások!",
+   "status": "live",
+   "kind": "platform-adapter",
+   "platform": [
+    "shopify"
+   ],
+   "lang": "hu",
+   "surface": "document.modelContext",
+   "api": "registerTool",
+   "toolCount": 12,
+   "firstHitAt": "2026-09-07T06:51:17.568Z",
+   "lastHitAt": "2026-12-28T02:39:45.405Z",
+   "lastProbeAt": "2026-12-28T02:39:45.405Z",
+   "source": "crawl"
+  },
+  {
+   "host": "laptopokolcson.hu",
+   "url": "https://laptopokolcson.hu/",
+   "title": "Laptopok Olcsón - Használt és felújított üzleti laptopok garanciával – laptopokolcson.hu",
+   "description": "Felújított és használt prémium üzleti laptopok garanciával, országos kiszállítással. Dell, HP, Lenovo és Fujitsu notebookok bevizsgált minőségben, kedvező áron.",
+   "status": "live",
+   "kind": "platform-adapter",
+   "platform": [
+    "shopify"
+   ],
+   "lang": "hu",
+   "surface": "document.modelContext",
+   "api": "registerTool",
+   "toolCount": 12,
+   "firstHitAt": "2026-09-07T06:51:17.568Z",
+   "lastHitAt": "2026-12-28T02:39:45.405Z",
+   "lastProbeAt": "2026-12-28T02:39:45.405Z",
+   "source": "crawl"
+  },
+  {
+   "host": "lelosi.hu",
+   "url": "https://lelosi.hu/",
+   "title": "LELOSI Hungary",
+   "description": "Tökéletesség talán nem létezik, de mi a LELOSI-nál igen közel jutottunk hozzá. Termékeinket a puha anyag, a kényelem és a kiemelt tartósság különbözteti meg. A LELOSI szövetszálak kifejlesztésekor arra törekedtünk, hogy a lehető legjobban megközelítsük az organikus selyem érzetét.",
+   "status": "live",
+   "kind": "platform-adapter",
+   "platform": [
+    "shopify"
+   ],
+   "lang": "hu",
+   "surface": "document.modelContext",
+   "api": "registerTool",
+   "toolCount": 12,
+   "firstHitAt": "2026-09-07T06:51:17.568Z",
+   "lastHitAt": "2026-12-28T02:39:45.405Z",
+   "lastProbeAt": "2026-12-28T02:39:45.405Z",
+   "source": "crawl"
+  },
+  {
+   "host": "lionbelly.hu",
+   "url": "https://lionbelly.hu/",
+   "title": "Lion Belly",
+   "description": "Lion Belly",
+   "status": "live",
+   "kind": "platform-adapter",
+   "platform": [
+    "shopify"
+   ],
+   "lang": "hu",
+   "surface": "document.modelContext",
+   "api": "registerTool",
+   "toolCount": 12,
+   "firstHitAt": "2026-09-07T06:51:17.568Z",
+   "lastHitAt": "2026-12-28T02:39:45.405Z",
+   "lastProbeAt": "2026-12-28T02:39:45.405Z",
+   "source": "crawl"
+  },
+  {
+   "host": "mester.szerelvenybolt.hu",
+   "url": "https://mester.szerelvenybolt.hu/",
+   "title": "Épületgépészeti webáruház szakembereknek – mester.szerelvenybolt.hu",
+   "description": "Szerelőknek, kivitelezőknek, cégeknek és egyéni vállalkozóknak: 100 000 épületgépészeti cikk, 30 000 másnapra, átvétel 9 áruházban, országos kiszállítás.",
+   "status": "live",
+   "kind": "platform-adapter",
+   "platform": [
+    "shopify"
+   ],
+   "lang": "hu",
+   "surface": "document.modelContext",
+   "api": "registerTool",
+   "toolCount": 12,
+   "firstHitAt": "2026-09-07T06:51:17.568Z",
+   "lastHitAt": "2026-12-28T02:39:45.405Z",
+   "lastProbeAt": "2026-12-28T02:39:45.405Z",
+   "source": "crawl"
+  },
+  {
+   "host": "mommies.hu",
+   "url": "https://mommies.hu/",
+   "title": "Mommies.hu | 🇭🇺 Baba Mama Webáruház 🇭🇺",
+   "description": "Mommies.hu - A magyar baba-mama webáruház.",
+   "status": "live",
+   "kind": "platform-adapter",
+   "platform": [
+    "shopify"
+   ],
+   "lang": "hu",
+   "surface": "document.modelContext",
+   "api": "registerTool",
+   "toolCount": 12,
+   "firstHitAt": "2026-09-07T06:51:17.568Z",
+   "lastHitAt": "2026-12-28T02:39:45.405Z",
+   "lastProbeAt": "2026-12-28T02:39:45.405Z",
+   "source": "crawl"
+  },
+  {
+   "host": "neroli.hu",
+   "url": "https://neroli.hu",
+   "title": "NEROLI Perfumery | Luxus és niche parfümök",
+   "description": "Fedezd fel a legszebb niche és luxus parfümöket a NEROLI Perfumery kínálatában. Exkluzív parfümházak, parfümminták és személyes vásárlás budapesti üzleteinkben.",
+   "status": "gone",
+   "kind": null,
+   "platform": [
+    "shopify"
+   ],
+   "lang": "hu",
+   "surface": "document.modelContext",
+   "api": "registerTool",
+   "toolCount": 0,
+   "firstHitAt": "2026-09-07T06:51:17.568Z",
+   "lastHitAt": "2026-12-21T02:31:51.658Z",
+   "lastProbeAt": "2026-12-28T02:39:45.405Z",
+   "source": "crawl"
+  },
+  {
+   "host": "ohanacoffee.hu",
+   "url": "https://ohanacoffee.hu/",
+   "title": "Ohana - the coffee family",
+   "description": "Kávézónkban finom falatokkal, ízletes kávéval várunk a hét minden napján! Ha mégis otthon kávéznál a oldalunkon mindent megtalálsz hozzá.",
+   "status": "live",
+   "kind": "platform-adapter",
+   "platform": [
+    "shopify"
+   ],
+   "lang": "hu",
+   "surface": "document.modelContext",
+   "api": "registerTool",
+   "toolCount": 12,
+   "firstHitAt": "2026-09-07T06:51:17.568Z",
+   "lastHitAt": "2026-12-28T02:39:45.405Z",
+   "lastProbeAt": "2026-12-28T02:39:45.405Z",
+   "source": "crawl"
+  },
+  {
+   "host": "pcarena.hu",
+   "url": "https://pcarena.hu/",
+   "title": "Használt prémium számítógépek és laptopok✔️",
+   "description": "Használt, felújított, gyors és megbízható prémium számítógépek, laptopok✔️ Legnagyobb választékban⭐2 év garanciával! 30 napos pénzvisszafizetéssel! Előtelepített Windows 11 operációs rendszer a Microsoft partnertől⭐!",
+   "status": "live",
+   "kind": "platform-adapter",
+   "platform": [
+    "shopify"
+   ],
+   "lang": "hu",
+   "surface": "document.modelContext",
+   "api": "registerTool",
+   "toolCount": 12,
+   "firstHitAt": "2026-09-07T06:51:17.568Z",
+   "lastHitAt": "2026-12-28T02:39:45.405Z",
+   "lastProbeAt": "2026-12-28T02:39:45.405Z",
+   "source": "crawl"
+  },
+  {
+   "host": "peppi.hu",
+   "url": "https://peppi.hu/",
+   "title": "PEPPI - Autóalkatrész webáruház | Autós kiegészítők",
+   "description": "PEPPI autóalkatrész webáruház, ahol autós kiegészítők, váltószoknya, csomagtértálca, visszapillantó tükör, mind kaphatók, egy helyen és olcsón.",
+   "status": "live",
+   "kind": "platform-adapter",
+   "platform": [
+    "shopify"
+   ],
+   "lang": "hu",
+   "surface": "document.modelContext",
+   "api": "registerTool",
+   "toolCount": 12,
+   "firstHitAt": "2026-09-07T06:51:17.568Z",
+   "lastHitAt": "2026-12-28T02:39:45.405Z",
+   "lastProbeAt": "2026-12-28T02:39:45.405Z",
+   "source": "crawl"
+  },
+  {
+   "host": "piafparis.hu",
+   "url": "https://piafparis.hu/",
+   "title": "Piaf Paris",
+   "description": "Piaf Paris",
+   "status": "live",
+   "kind": "platform-adapter",
+   "platform": [
+    "shopify"
+   ],
+   "lang": "hu",
+   "surface": "document.modelContext",
+   "api": "registerTool",
+   "toolCount": 12,
+   "firstHitAt": "2026-09-07T06:51:17.568Z",
+   "lastHitAt": "2026-12-28T02:39:45.405Z",
+   "lastProbeAt": "2026-12-28T02:39:45.405Z",
+   "source": "crawl"
+  },
+  {
+   "host": "premiumxl.hu",
+   "url": "https://premiumxl.hu/",
+   "title": "Bútorok, dekoráció és kiegészítők otthonodba és kertedbe | premiumXL",
+   "description": "premiumXL webáruház: lakás és kert ✓ Bútorok, dekoráció, és kiegészítők beltérre és kültérre ► Fedezd fel széles kínálatunk!",
+   "status": "live",
+   "kind": "platform-adapter",
+   "platform": [
+    "shopify"
+   ],
+   "lang": "hu",
+   "surface": "document.modelContext",
+   "api": "registerTool",
+   "toolCount": 12,
+   "firstHitAt": "2026-09-07T06:51:17.568Z",
+   "lastHitAt": "2026-12-28T02:39:45.405Z",
+   "lastProbeAt": "2026-12-28T02:39:45.405Z",
+   "source": "crawl"
+  },
+  {
+   "host": "printa.hu",
+   "url": "https://printa.hu/",
+   "title": "Printa",
+   "description": "A Printa az egyik első magyar fenntartható márka! Célunk, hogy az enteriőr kiegészítőink, valamint a női-, férfi-és gyermekruházatunk a legapróbb részletekig környezetkímélőek legyenek anélkül, hogy ez a stílus rovására menne.",
+   "status": "live",
+   "kind": "platform-adapter",
+   "platform": [
+    "shopify"
+   ],
+   "lang": "hu",
+   "surface": "document.modelContext",
+   "api": "registerTool",
+   "toolCount": 12,
+   "firstHitAt": "2026-09-07T06:51:17.568Z",
+   "lastHitAt": "2026-12-28T02:39:45.405Z",
+   "lastProbeAt": "2026-12-28T02:39:45.405Z",
+   "source": "crawl"
+  },
+  {
+   "host": "realbodyproject.hu",
+   "url": "https://realbodyproject.hu/",
+   "title": "Real Body Project",
+   "description": "Real Body Project",
+   "status": "live",
+   "kind": "platform-adapter",
+   "platform": [
+    "shopify"
+   ],
+   "lang": "hu",
+   "surface": "document.modelContext",
+   "api": "registerTool",
+   "toolCount": 12,
+   "firstHitAt": "2026-09-07T06:51:17.568Z",
+   "lastHitAt": "2026-12-28T02:39:45.405Z",
+   "lastProbeAt": "2026-12-28T02:39:45.405Z",
+   "source": "crawl"
+  },
+  {
+   "host": "sestore.hu",
+   "url": "https://galaxy.hu/",
+   "title": "Galaxy.hu - Samsung Experience Store",
+   "description": "Hivatalos Samsung márkaüzletek - Allee, Etele Plaza, Győr Árkád, Pólus",
+   "status": "live",
+   "kind": "platform-adapter",
+   "platform": [
+    "shopify"
+   ],
+   "lang": "hu",
+   "surface": "document.modelContext",
+   "api": "registerTool",
+   "toolCount": 12,
+   "firstHitAt": "2026-09-07T06:51:17.568Z",
+   "lastHitAt": "2026-12-28T02:39:45.405Z",
+   "lastProbeAt": "2026-12-28T02:39:45.405Z",
+   "source": "crawl"
+  },
+  {
+   "host": "shop.biotechusa.hu",
+   "url": "https://shop.biotechusa.hu",
+   "title": "🥇BioTechUSA Webshop - Táplálékkiegészítők egyenesen a gyártótól",
+   "description": "🥇BioTechUSA webáruház – fehérjék, vitaminok, kreatin és egyéb táplálékkiegészítő termékek széles kínálata egyenesen a gyártótól! Garantált minőség, gyors házhozszállítás, egyedi kedvezmények!",
+   "status": "gone",
+   "kind": null,
+   "platform": [
+    "shopify"
+   ],
+   "lang": "hu",
+   "surface": "document.modelContext",
+   "api": "registerTool",
+   "toolCount": 0,
+   "firstHitAt": "2026-09-07T06:51:17.568Z",
+   "lastHitAt": "2026-12-14T02:29:53.599Z",
+   "lastProbeAt": "2026-12-28T02:39:45.405Z",
+   "source": "crawl"
+  },
+  {
+   "host": "simbioplus.hu",
+   "url": "https://simbioplus.hu/",
+   "title": "Anyatej oligoszacharidok és prebiotikus rostok a bélflóra egészségéért",
+   "description": "Ismerje meg az anyatej oligoszacharidok, prebiotikus rostok és polifenolok előnyeit, amelyek szelektíven táplálják a jótékony baktériumokat, támogatják a bélflóra egyensúlyát és az immunrendszer egészségét.",
+   "status": "live",
+   "kind": "platform-adapter",
+   "platform": [
+    "shopify"
+   ],
+   "lang": "hu",
+   "surface": "document.modelContext",
+   "api": "registerTool",
+   "toolCount": 12,
+   "firstHitAt": "2026-09-07T06:51:17.568Z",
+   "lastHitAt": "2026-12-28T02:39:45.405Z",
+   "lastProbeAt": "2026-12-28T02:39:45.405Z",
+   "source": "crawl"
+  },
+  {
+   "host": "skinsmart.hu",
+   "url": "https://skinsmart.hu/",
+   "title": "Geek & Gorgeous HU – Geek & Gorgeous HU",
+   "description": "Geek & Gorgeous HU",
+   "status": "live",
+   "kind": "platform-adapter",
+   "platform": [
+    "shopify"
+   ],
+   "lang": "hu",
+   "surface": "document.modelContext",
+   "api": "registerTool",
+   "toolCount": 12,
+   "firstHitAt": "2026-09-07T06:51:17.568Z",
+   "lastHitAt": "2026-12-28T02:39:45.405Z",
+   "lastProbeAt": "2026-12-28T02:39:45.405Z",
+   "source": "crawl"
+  },
+  {
+   "host": "solinfo.hu",
+   "url": "https://solinfo.hu/",
+   "title": "Solinfo Shop",
+   "description": null,
+   "status": "live",
+   "kind": "platform-adapter",
+   "platform": [
+    "shopify"
+   ],
+   "lang": "hu",
+   "surface": "document.modelContext",
+   "api": "registerTool",
+   "toolCount": 12,
+   "firstHitAt": "2026-09-07T06:51:17.568Z",
+   "lastHitAt": "2026-12-28T02:39:45.405Z",
+   "lastProbeAt": "2026-12-28T02:39:45.405Z",
+   "source": "crawl"
+  },
+  {
+   "host": "store.milan.hu",
+   "url": "https://store.milan.hu/",
+   "title": "Mr Milan fine art prints – Mr Milan's Store",
+   "description": "High quality photographs to turn your home and office into a place of creative self-expression with our beautiful, unique and signed photo art.",
+   "status": "live",
+   "kind": "platform-adapter",
+   "platform": [
+    "shopify"
+   ],
+   "lang": "en",
+   "surface": "document.modelContext",
+   "api": "registerTool",
+   "toolCount": 12,
+   "firstHitAt": "2026-09-07T06:51:17.568Z",
+   "lastHitAt": "2026-12-28T02:39:45.405Z",
+   "lastProbeAt": "2026-12-28T02:39:45.405Z",
+   "source": "crawl"
+  },
+  {
+   "host": "szerelvenybolt.hu",
+   "url": "https://szerelvenybolt.hu",
+   "title": "Épületgépészet, fűtés, klíma, fürdőszoba | Szerelvénybolt.hu",
+   "description": "Vásároljon online több mint 200 márka, több mint 30 000 épületgépészeti terméke közül akár Cofidis Express Online áruhitelre is! Kazánok, hőszivattyúk, radiáto…",
+   "status": "gone",
+   "kind": null,
+   "platform": [
+    "shopify"
+   ],
+   "lang": "hu",
+   "surface": "document.modelContext",
+   "api": "registerTool",
+   "toolCount": 0,
+   "firstHitAt": "2026-09-07T06:51:17.568Z",
+   "lastHitAt": "2026-11-04T05:15:05.525Z",
+   "lastProbeAt": "2026-12-28T02:39:45.405Z",
+   "source": "crawl"
+  },
+  {
+   "host": "szputnyikshop.hu",
+   "url": "https://szputnyikshop.hu/",
+   "title": "Vintage & kortárs divat | Szputnyik shop",
+   "description": "A Szputnyik shop a régi és az új, a romantikus vintage és a provokatív modern stílusok kombinálásából született divatfogalom.",
+   "status": "live",
+   "kind": "platform-adapter",
+   "platform": [
+    "shopify"
+   ],
+   "lang": "hu",
+   "surface": "document.modelContext",
+   "api": "registerTool",
+   "toolCount": 12,
+   "firstHitAt": "2026-09-07T06:51:17.568Z",
+   "lastHitAt": "2026-12-28T02:39:45.405Z",
+   "lastProbeAt": "2026-12-28T02:39:45.405Z",
+   "source": "crawl"
+  },
+  {
+   "host": "thesilkyway.hu",
+   "url": "https://thesilkyway.hu/",
+   "title": "TheSilkyWay - Hajápolás, ami tényleg működik – TheSilkyWay Hungary",
+   "description": "Intenzív hidratálás az erős és egészséges hajszálakért, fejbőrproblémák kezelése és hajhullás elleni védelem.",
+   "status": "live",
+   "kind": "platform-adapter",
+   "platform": [
+    "shopify"
+   ],
+   "lang": "hu",
+   "surface": "document.modelContext",
+   "api": "registerTool",
+   "toolCount": 12,
+   "firstHitAt": "2026-09-07T06:51:17.568Z",
+   "lastHitAt": "2026-12-28T02:39:45.405Z",
+   "lastProbeAt": "2026-12-28T02:39:45.405Z",
+   "source": "crawl"
+  },
+  {
+   "host": "umakov.hu",
+   "url": "https://umakov.hu/",
+   "title": "umakov.hu",
+   "description": "umakov.hu",
+   "status": "live",
+   "kind": "platform-adapter",
+   "platform": [
+    "shopify"
+   ],
+   "lang": "hu",
+   "surface": "document.modelContext",
+   "api": "registerTool",
+   "toolCount": 12,
+   "firstHitAt": "2026-09-07T06:51:17.568Z",
+   "lastHitAt": "2026-12-28T02:39:45.405Z",
+   "lastProbeAt": "2026-12-28T02:39:45.405Z",
+   "source": "crawl"
+  },
+  {
+   "host": "vasbutor.hu",
+   "url": "https://www.vasbutor.hu/",
+   "title": "Vasbútor Webáruház – VASBÚTOR",
+   "description": "Minőségi bútorok otthonodhoz! Fedezd fel kézzel készült dizájn darabjainkat, válogass stílusok között, és élvezd gyors ügyfélszolgálatunkat és ingyenes szállításunkat. Újítsd fel otthonodat velünk!",
+   "status": "live",
+   "kind": "platform-adapter",
+   "platform": [
+    "shopify"
+   ],
+   "lang": "hu",
+   "surface": "document.modelContext",
+   "api": "registerTool",
+   "toolCount": 12,
+   "firstHitAt": "2026-09-07T06:51:17.568Z",
+   "lastHitAt": "2026-12-28T02:39:45.405Z",
+   "lastProbeAt": "2026-12-28T02:39:45.405Z",
+   "source": "crawl"
+  },
+  {
+   "host": "vitoaudio.hu",
+   "url": "https://octogonaudio.hu/",
+   "title": "Feel the difference with Octogon Audio",
+   "description": "Discover premium sound products with Octogon Audio for immersive audio experience. Enjoy a symphony of comfort and quality.",
+   "status": "live",
+   "kind": "platform-adapter",
+   "platform": [
+    "shopify"
+   ],
+   "lang": "hu",
+   "surface": "document.modelContext",
+   "api": "registerTool",
+   "toolCount": 12,
+   "firstHitAt": "2026-09-07T06:51:17.568Z",
+   "lastHitAt": "2026-12-28T02:39:45.405Z",
+   "lastProbeAt": "2026-12-28T02:39:45.405Z",
+   "source": "crawl"
+  },
+  {
+   "host": "vsherpa.hu",
+   "url": "https://vsherpa.hu/",
+   "title": "vSHERPA | Prémium étrend-kiegészítők, magyar családi vállalkozástól",
+   "description": "Nem minden étrend-kiegészítő mögött áll saját gyártóüzem. A vSHERPA mögött igen. Magyar családi vállalkozásként 25 év tapasztalatával, GMP-auditált üzemben készítjük termékeinket. Mert számunkra az összetétel, a gyártás és a minőség nem kiszervezett ígéret. Ha neked sem mindegy, mit választasz, jó helyen vagy!",
+   "status": "live",
+   "kind": "platform-adapter",
+   "platform": [
+    "shopify"
+   ],
+   "lang": "hu",
+   "surface": "document.modelContext",
+   "api": "registerTool",
+   "toolCount": 12,
+   "firstHitAt": "2026-09-07T06:51:17.568Z",
+   "lastHitAt": "2026-12-28T02:39:45.405Z",
+   "lastProbeAt": "2026-12-28T02:39:45.405Z",
+   "source": "crawl"
+  },
+  {
+   "host": "www.apiland.hu",
+   "url": "https://apiland.hu/",
+   "title": "ApiLand HU",
+   "description": "ApiLand HU",
+   "status": "live",
+   "kind": "platform-adapter",
+   "platform": [
+    "shopify"
+   ],
+   "lang": "hu",
+   "surface": "document.modelContext",
+   "api": "registerTool",
+   "toolCount": 12,
+   "firstHitAt": "2026-09-07T06:51:17.568Z",
+   "lastHitAt": "2026-12-28T02:39:45.405Z",
+   "lastProbeAt": "2026-12-28T02:39:45.405Z",
+   "source": "crawl"
+  },
+  {
+   "host": "www.budahegyvidek.hu",
+   "url": "https://budahegyvidek.hu/",
+   "title": "Budahegyvidéki Református Egyházközség",
+   "description": "Budahegyvidéki Református Egyházközség",
+   "status": "live",
+   "kind": "platform-adapter",
+   "platform": [
+    "shopify"
+   ],
+   "lang": "hu",
+   "surface": "document.modelContext",
+   "api": "registerTool",
+   "toolCount": 12,
+   "firstHitAt": "2026-09-07T06:51:17.568Z",
+   "lastHitAt": "2026-12-28T02:39:45.405Z",
+   "lastProbeAt": "2026-12-28T02:39:45.405Z",
+   "source": "crawl"
+  },
+  {
+   "host": "www.chezdodo.hu",
+   "url": "https://www.chezdodo.hu/",
+   "title": "Chez Dodo",
+   "description": "A Chez Dodo macaron manufaktúra egy valóra vált tündérmese. Szalai Dóri egészen Párizsig zarándokolt hogy egy szép napon ő készíthesse Budapest legizgalmasabb macaronjait.",
+   "status": "live",
+   "kind": "platform-adapter",
+   "platform": [
+    "shopify"
+   ],
+   "lang": "hu",
+   "surface": "document.modelContext",
+   "api": "registerTool",
+   "toolCount": 12,
+   "firstHitAt": "2026-09-07T06:51:17.568Z",
+   "lastHitAt": "2026-12-28T02:39:45.405Z",
+   "lastProbeAt": "2026-12-28T02:39:45.405Z",
+   "source": "crawl"
+  },
+  {
+   "host": "www.clusimo.hu",
+   "url": "https://www.clusimo.hu",
+   "title": "Clusimo | Women's & Men's Fashion, Plus Size & Accessories",
+   "description": "Discover the latest fashion trends for women and men. Shop stylish clothing, accessories, and must-have outfits with secure online payment and fast delivery.",
+   "status": "gone",
+   "kind": null,
+   "platform": [
+    "shopify"
+   ],
+   "lang": "en",
+   "surface": "document.modelContext",
+   "api": "registerTool",
+   "toolCount": 0,
+   "firstHitAt": "2026-09-07T06:51:17.568Z",
+   "lastHitAt": "2026-11-30T02:38:22.553Z",
+   "lastProbeAt": "2026-12-28T02:39:45.405Z",
+   "source": "crawl"
+  },
+  {
+   "host": "www.diafilm.hu",
+   "url": "https://diafilm.hu/",
+   "title": "Diafilm - Fedezd fel újra és újra!",
+   "description": "A diavetítés műfaja hazánkban, Európában egyedülálló módon, fennmaradt, sőt népszerűsége egyre nő. A patinás cég munkatársai elhivatottan végzik hagyományőrző tevékenységünket, a régi diafilmek gyártása mellett évente újabb és újabb kiadványokkal bővítik a kínálatot a közönség legnagyobb örömére.",
+   "status": "live",
+   "kind": "platform-adapter",
+   "platform": [
+    "shopify"
+   ],
+   "lang": "hu",
+   "surface": "document.modelContext",
+   "api": "registerTool",
+   "toolCount": 12,
+   "firstHitAt": "2026-09-07T06:51:17.568Z",
+   "lastHitAt": "2026-12-28T02:39:45.405Z",
+   "lastProbeAt": "2026-12-28T02:39:45.405Z",
+   "source": "crawl"
+  },
+  {
+   "host": "www.franziska.hu",
+   "url": "https://www.franziska.hu/",
+   "title": "FRANZISKA",
+   "description": "FRANZISKA",
+   "status": "live",
+   "kind": "platform-adapter",
+   "platform": [
+    "shopify"
+   ],
+   "lang": "hu",
+   "surface": "document.modelContext",
+   "api": "registerTool",
+   "toolCount": 12,
+   "firstHitAt": "2026-09-07T06:51:17.568Z",
+   "lastHitAt": "2026-12-28T02:39:45.405Z",
+   "lastProbeAt": "2026-12-28T02:39:45.405Z",
+   "source": "crawl"
+  },
+  {
+   "host": "www.helia-d.hu",
+   "url": "https://helia-d.hu/",
+   "title": "HELIA-D Kft.",
+   "description": "HELIA-D Kft.",
+   "status": "live",
+   "kind": "platform-adapter",
+   "platform": [
+    "shopify"
+   ],
+   "lang": "hu",
+   "surface": "document.modelContext",
+   "api": "registerTool",
+   "toolCount": 12,
+   "firstHitAt": "2026-09-07T06:51:17.568Z",
+   "lastHitAt": "2026-12-28T02:39:45.405Z",
+   "lastProbeAt": "2026-12-28T02:39:45.405Z",
+   "source": "crawl"
+  },
+  {
+   "host": "www.homelux.hu",
+   "url": "https://homelux.hu/",
+   "title": "homelux",
+   "description": "homelux",
+   "status": "live",
+   "kind": "platform-adapter",
+   "platform": [
+    "shopify"
+   ],
+   "lang": "hu",
+   "surface": "document.modelContext",
+   "api": "registerTool",
+   "toolCount": 12,
+   "firstHitAt": "2026-09-07T05:37:17.066Z",
+   "lastHitAt": "2026-12-28T02:39:45.405Z",
+   "lastProbeAt": "2026-12-28T02:39:45.405Z",
+   "source": "crawl"
+  },
+  {
+   "host": "www.jack-wolfskin.hu",
+   "url": "https://www.jack-wolfskin.com/en-hu",
+   "title": "Outdoor Apparel, Footwear & Equipment | JACK WOLFSKIN",
+   "description": "Explore JACK WOLFSKIN outdoor apparel, gear & footwear. Your expert for hiking, trekking & long distances. Perfectly equipped for every trail.",
+   "status": "live",
+   "kind": "platform-adapter",
+   "platform": [
+    "shopify"
+   ],
+   "lang": "en",
+   "surface": "document.modelContext",
+   "api": "registerTool",
+   "toolCount": 12,
+   "firstHitAt": "2026-09-07T06:51:17.568Z",
+   "lastHitAt": "2026-12-28T02:39:45.405Z",
+   "lastProbeAt": "2026-12-28T02:39:45.405Z",
+   "source": "crawl"
+  },
+  {
+   "host": "www.laptopokolcson.hu",
+   "url": "https://laptopokolcson.hu/",
+   "title": "Laptopok Olcsón - Használt és felújított üzleti laptopok garanciával – laptopokolcson.hu",
+   "description": "Felújított és használt prémium üzleti laptopok garanciával, országos kiszállítással. Dell, HP, Lenovo és Fujitsu notebookok bevizsgált minőségben, kedvező áron.",
+   "status": "live",
+   "kind": "platform-adapter",
+   "platform": [
+    "shopify"
+   ],
+   "lang": "hu",
+   "surface": "document.modelContext",
+   "api": "registerTool",
+   "toolCount": 12,
+   "firstHitAt": "2026-09-07T06:51:17.568Z",
+   "lastHitAt": "2026-12-28T02:39:45.405Z",
+   "lastProbeAt": "2026-12-28T02:39:45.405Z",
+   "source": "crawl"
+  },
+  {
+   "host": "www.magma.hu",
+   "url": "https://magma.hu/",
+   "title": "maGma – Lakásművészet – Magma Galéria",
+   "description": "A contemporary Hungarian design shop and gallery located in the heart of Budapest. We offer unique and small-batch items created by Hungarian designers and craft artists. including ceramics, jewelry, graphic art, textiles, and home decor, as well as products designed in-house under the Magma brand.",
+   "status": "live",
+   "kind": "platform-adapter",
+   "platform": [
+    "shopify"
+   ],
+   "lang": "en",
+   "surface": "document.modelContext",
+   "api": "registerTool",
+   "toolCount": 12,
+   "firstHitAt": "2026-09-07T06:51:17.568Z",
+   "lastHitAt": "2026-12-28T02:39:45.405Z",
+   "lastProbeAt": "2026-12-28T02:39:45.405Z",
+   "source": "crawl"
+  },
+  {
+   "host": "www.patmosrecords.hu",
+   "url": "https://patmos.hu/",
+   "title": "Patmos - Keresztény Kiadó",
+   "description": "Patmos.hu – Keresztény könyvesbolt: bibliák, hitéleti könyvek és ajándékok. Rendelj online!",
+   "status": "live",
+   "kind": "platform-adapter",
+   "platform": [
+    "shopify"
+   ],
+   "lang": "hu",
+   "surface": "document.modelContext",
+   "api": "registerTool",
+   "toolCount": 12,
+   "firstHitAt": "2026-09-07T06:51:17.568Z",
+   "lastHitAt": "2026-12-28T02:39:45.405Z",
+   "lastProbeAt": "2026-12-28T02:39:45.405Z",
+   "source": "crawl"
+  },
+  {
+   "host": "www.sestore.hu",
+   "url": "https://galaxy.hu/",
+   "title": "Galaxy.hu - Samsung Experience Store",
+   "description": "Hivatalos Samsung márkaüzletek - Allee, Etele Plaza, Győr Árkád, Pólus",
+   "status": "live",
+   "kind": "platform-adapter",
+   "platform": [
+    "shopify"
+   ],
+   "lang": "hu",
+   "surface": "document.modelContext",
+   "api": "registerTool",
+   "toolCount": 12,
+   "firstHitAt": "2026-09-07T06:51:17.568Z",
+   "lastHitAt": "2026-12-28T02:39:45.405Z",
+   "lastProbeAt": "2026-12-28T02:39:45.405Z",
+   "source": "crawl"
+  },
+  {
+   "host": "www.snackteen.hu",
+   "url": "https://www.snackteen.hu/",
+   "title": "SnackTeen.hu • Nasik, amikért megőrülsz!",
+   "description": "A nasik, amikért megőrülsz! Fedezd fel a legmenőbb, legfinomabb falatokat, amik minden érzékedet rabul ejtik. Itt minden snack egy élmény, amit nem hagyhatsz ki! Kattints most, és kényeztesd magad a legtrendibb finomságokkal, amik garantáltan visszacsábítanak!",
+   "status": "live",
+   "kind": "platform-adapter",
+   "platform": [
+    "shopify"
+   ],
+   "lang": "hu",
+   "surface": "document.modelContext",
+   "api": "registerTool",
+   "toolCount": 12,
+   "firstHitAt": "2026-09-07T06:51:17.568Z",
+   "lastHitAt": "2026-12-28T02:39:45.405Z",
+   "lastProbeAt": "2026-12-28T02:39:45.405Z",
+   "source": "crawl"
+  },
+  {
+   "host": "www.spiritkonyvek.hu",
+   "url": "https://spiritkonyvek.hu/",
+   "title": "Spirit Publishing könyvkiadó",
+   "description": "Spirit Publishing könyvkiadó hivatalos webshopa. Előrendelhető újdonságok, bestseller könyvek minden témában. Gyors szállítás, kedvező árak!",
+   "status": "live",
+   "kind": "platform-adapter",
+   "platform": [
+    "shopify"
+   ],
+   "lang": "hu",
+   "surface": "document.modelContext",
+   "api": "registerTool",
+   "toolCount": 12,
+   "firstHitAt": "2026-09-07T06:51:17.568Z",
+   "lastHitAt": "2026-12-28T02:39:45.405Z",
+   "lastProbeAt": "2026-12-28T02:39:45.405Z",
+   "source": "crawl"
+  },
+  {
+   "host": "www.truetosole.hu",
+   "url": "https://www.truetosole.hu/hu-hu",
+   "title": "True to Sole - Eredeti sneakerek és streetwear webshop",
+   "description": "Eredeti Jordan, Nike, adidas, New Balance és UGG sneakerek és streetwear raktárról. Feladás 1-3 munkanapon belül, utánvétes fizetés. 50 000+ online rendelés.",
+   "status": "live",
+   "kind": "platform-adapter",
+   "platform": [
+    "shopify"
+   ],
+   "lang": "hu",
+   "surface": "document.modelContext",
+   "api": "registerTool",
+   "toolCount": 12,
+   "firstHitAt": "2026-09-07T06:51:17.568Z",
+   "lastHitAt": "2026-12-28T02:39:45.405Z",
+   "lastProbeAt": "2026-12-28T02:39:45.405Z",
+   "source": "crawl"
+  },
+  {
+   "host": "www.undergroundkiado.hu",
+   "url": "https://konyvkiadas.publio.hu/",
+   "title": "Publio szerzői könyvkiadás",
+   "description": "Valósítsd meg az álmod a Publiónál! Professzionális könyvkiadás, e-könyv és Print on Demand megoldások szerzőknek. A szerkesztéstől a borítótervezésen át a marketingig minden segítséget megkapsz. Tartsd meg a jogaidat és keress magas jutalékot! Kezdd el írói karriered még ma a self-publishing hazai szakértőivel!",
+   "status": "live",
+   "kind": "platform-adapter",
+   "platform": [
+    "shopify"
+   ],
+   "lang": "hu",
+   "surface": "document.modelContext",
+   "api": "registerTool",
+   "toolCount": 12,
+   "firstHitAt": "2026-09-07T06:51:17.568Z",
+   "lastHitAt": "2026-12-28T02:39:45.405Z",
+   "lastProbeAt": "2026-12-28T02:39:45.405Z",
+   "source": "crawl"
+  },
+  {
+   "host": "www.zsolnay.hu",
+   "url": "https://www.zsolnay.hu/",
+   "title": "Zsolnay porcelán | Kézzel készült 1853 óta - ZSOLNAY",
+   "description": "A Zsolnay 1853 óta készít kézzel festett porcelánt. Fényűző és exkluzív porcelánjaink Pécsett készülnek. Fedezze fel a Zsolnay egyedülálló világát most.",
+   "status": "live",
+   "kind": "platform-adapter",
+   "platform": [
+    "shopify"
+   ],
+   "lang": "en",
+   "surface": "document.modelContext",
+   "api": "registerTool",
+   "toolCount": 12,
+   "firstHitAt": "2026-09-07T06:51:17.568Z",
+   "lastHitAt": "2026-12-28T02:39:45.405Z",
+   "lastProbeAt": "2026-12-28T02:39:45.405Z",
+   "source": "crawl"
+  },
+  {
+   "host": "xiaomiofficial.hu",
+   "url": "https://xiaomiofficial.hu/",
+   "title": "Xiaomi Store - Allee & Aréna & Westend - Hivatalos Partner – Xiaomi Store - Allee & Aréna & Westend - Hivatalos Partner",
+   "description": "Xiaomi Store - Allee & Aréna & Westend - Hivatalos Partner",
+   "status": "live",
+   "kind": "platform-adapter",
+   "platform": [
+    "shopify"
+   ],
+   "lang": "hu",
+   "surface": "document.modelContext",
+   "api": "registerTool",
+   "toolCount": 12,
+   "firstHitAt": "2026-09-07T06:51:17.568Z",
+   "lastHitAt": "2026-12-28T02:39:45.405Z",
+   "lastProbeAt": "2026-12-28T02:39:45.405Z",
+   "source": "crawl"
+  },
+  {
+   "host": "yadeashop.hu",
+   "url": "https://yadeashop.hu/",
+   "title": "Yadeashop.hu",
+   "description": null,
+   "status": "live",
+   "kind": "platform-adapter",
+   "platform": [
+    "shopify"
+   ],
+   "lang": "hu",
+   "surface": "document.modelContext",
+   "api": "registerTool",
+   "toolCount": 12,
+   "firstHitAt": "2026-09-07T06:51:17.568Z",
+   "lastHitAt": "2026-12-28T02:39:45.405Z",
+   "lastProbeAt": "2026-12-28T02:39:45.405Z",
+   "source": "crawl"
+  },
+  {
+   "host": "zaqq.hu",
+   "url": "https://www.zaqq.hu/",
+   "title": "ZAQQ – A tesztgyőztes barefoot cipőmanufaktúra",
+   "description": "Kézzel varrt barefoot cipők a tesztgyőztestől: ZAQQ manufaktúra 2012 óta. Nagy választék nőknek és férfiaknak, nulla drop és 30 napos visszaküldés.",
+   "status": "live",
+   "kind": "platform-adapter",
+   "platform": [
+    "shopify"
+   ],
+   "lang": "hu",
+   "surface": "document.modelContext",
+   "api": "registerTool",
+   "toolCount": 12,
+   "firstHitAt": "2026-09-07T06:51:17.568Z",
+   "lastHitAt": "2026-12-28T02:39:45.405Z",
+   "lastProbeAt": "2026-12-28T02:39:45.405Z",
+   "source": "crawl"
+  },
+  {
+   "host": "zaszlo.hu",
+   "url": "https://zaszlo.hu/",
+   "title": "Zászló és molinó készítés, digitális textilnyomtatás – Zaszlo.hu",
+   "description": "Zászló webshop, és egyedi reklámtextilek nyomtatása kis és nagy mennyiségben, 2-3 napos gyártási idővel.",
+   "status": "live",
+   "kind": "platform-adapter",
+   "platform": [
+    "shopify"
+   ],
+   "lang": "hu",
+   "surface": "document.modelContext",
+   "api": "registerTool",
+   "toolCount": 12,
+   "firstHitAt": "2026-09-07T06:51:17.568Z",
+   "lastHitAt": "2026-12-28T02:39:45.405Z",
+   "lastProbeAt": "2026-12-28T02:39:45.405Z",
+   "source": "crawl"
+  },
+  {
+   "host": "ajka-crystal.hu",
+   "url": "https://ajka-crystal.hu",
+   "title": "Ajka-Crystal online store",
+   "description": "The original Ajka-Crystal high-quality colored lead crystal glasses.",
+   "status": "gone",
+   "kind": null,
+   "platform": [
+    "shopify"
+   ],
+   "lang": "en",
+   "surface": "document.modelContext",
+   "api": "registerTool",
+   "toolCount": 0,
+   "firstHitAt": "2026-09-07T06:51:17.568Z",
+   "lastHitAt": "2026-09-07T06:51:17.568Z",
+   "lastProbeAt": "2026-12-28T02:39:45.405Z",
+   "source": "crawl"
+  },
+  {
+   "host": "www.biotechusashop.hu",
+   "url": "https://www.biotechusashop.hu",
+   "title": "🥇BioTechUSA Webshop - Táplálékkiegészítők egyenesen a gyártótól",
+   "description": "🥇BioTechUSA webáruház – fehérjék, vitaminok, kreatin és egyéb táplálékkiegészítő termékek széles kínálata egyenesen a gyártótól! Garantált minőség, gyors házhozszállítás, egyedi kedvezmények!",
+   "status": "gone",
+   "kind": null,
+   "platform": [
+    "shopify"
+   ],
+   "lang": "hu",
+   "surface": "document.modelContext",
+   "api": "registerTool",
+   "toolCount": 0,
+   "firstHitAt": "2026-09-07T06:51:17.568Z",
+   "lastHitAt": "2026-09-07T06:51:17.568Z",
+   "lastProbeAt": "2026-12-28T02:39:45.405Z",
+   "source": "crawl"
+  },
+  {
+   "host": "www.fabulon.hu",
+   "url": "https://www.fabulon.hu",
+   "title": "HELIA-D Kft.",
+   "description": "HELIA-D Kft.",
+   "status": "gone",
+   "kind": null,
+   "platform": [
+    "shopify"
+   ],
+   "lang": "hu",
+   "surface": "document.modelContext",
+   "api": "registerTool",
+   "toolCount": 0,
+   "firstHitAt": "2026-09-07T06:51:17.568Z",
+   "lastHitAt": "2026-09-07T06:51:17.568Z",
+   "lastProbeAt": "2026-12-28T02:39:45.405Z",
+   "source": "crawl"
+  },
+  {
+   "host": "kzf.hu",
+   "url": "https://kzf.hu/",
+   "title": "A legfontosabb jogszabályváltozások röviden | Közlönyfigyelő",
+   "description": "A Magyar Közlöny KKV-kat, könyvelőket és döntéshozókat érintő változásai közérthetően.",
+   "status": "live",
+   "kind": "custom",
+   "platform": [],
+   "lang": null,
+   "surface": "document.modelContext",
+   "api": "registerTool",
+   "toolCount": 6,
+   "firstHitAt": "2026-11-09T02:33:35.044Z",
+   "lastHitAt": "2026-12-28T02:39:45.405Z",
+   "lastProbeAt": "2026-12-28T02:39:45.405Z",
+   "source": "crawl"
+  },
+  {
+   "host": "csokiposta.hu",
+   "url": "https://csokiposta.hu/",
+   "title": "A csoki úton! | Csokiposta",
+   "description": "Fedezd fel a csokoládék és édességek széles választékát! Prémium minőségtől a kedvező árakig - minden ízlésnek és alkalomra. Gyors szállítás, megbízható kiszolgálás.",
+   "status": "live",
+   "kind": "custom",
+   "platform": [],
+   "lang": null,
+   "surface": "document.modelContext",
+   "api": "registerTool",
+   "toolCount": 5,
+   "firstHitAt": "2026-11-09T08:34:54.250Z",
+   "lastHitAt": "2026-12-28T02:39:45.405Z",
+   "lastProbeAt": "2026-12-28T02:39:45.405Z",
+   "source": "crawl"
+  },
+  {
+   "host": "gymbeam.hu",
+   "url": "https://gymbeam.hu/",
+   "title": "GymBeam - sporttáplálék kiegészítőket forgalmazó webáruház",
+   "description": "Táplálékkiegészítők sportolók számára, mint a fehérjék, tömegnövelők, zsírégetők, kreatinok, vitaminok, ízületvédelem... Minden raktáron.",
+   "status": "live",
+   "kind": "custom",
+   "platform": [],
+   "lang": "hu-hu",
+   "surface": "navigator.modelContext",
+   "api": "provideContext",
+   "toolCount": 4,
+   "firstHitAt": "2026-09-07T05:44:54.219Z",
+   "lastHitAt": "2026-12-28T02:39:45.405Z",
+   "lastProbeAt": "2026-12-28T02:39:45.405Z",
+   "source": "crawl"
+  },
+  {
+   "host": "solveport.app",
+   "url": "https://solveport.app/",
+   "title": "Solveport — Hibajegykezelő rendszer a saját címeden",
+   "description": "Hibajegykezelő rendszer a saját címeden, üzemeltetéssel együtt. Az ügyfél e-mailt ír, abból jegy lesz — SLA-követéssel, tudásbázissal. Magyar fejlesztés.",
+   "status": "live",
+   "kind": "custom",
+   "platform": [],
+   "lang": null,
+   "surface": "document.modelContext",
+   "api": "registerTool",
+   "toolCount": 4,
+   "firstHitAt": "2026-11-09T08:34:54.250Z",
+   "lastHitAt": "2026-12-28T02:39:45.405Z",
+   "lastProbeAt": "2026-12-28T02:39:45.405Z",
+   "source": "crawl"
+  },
+  {
+   "host": "kombuchanna.hu",
+   "url": "https://kombuchanna.hu/",
+   "title": "Kombuch’Anna – kézműves, élőkultúrás kombucha | Kombucha Budapest",
+   "description": "Kistermelői, élőkultúrás kombucha Budapestről. Személyes átvétel a Sashalmi piacon vagy Budapest XIII. kerületében.",
+   "status": "live",
+   "kind": "custom",
+   "platform": [],
+   "lang": null,
+   "surface": "document.modelContext,form[toolname]",
+   "api": "registerTool,declarative",
+   "toolCount": 3,
+   "firstHitAt": "2026-11-09T02:33:35.044Z",
+   "lastHitAt": "2026-12-28T02:39:45.405Z",
+   "lastProbeAt": "2026-12-28T02:39:45.405Z",
+   "source": "crawl"
+  },
+  {
+   "host": "onlineugynokseg.hu",
+   "url": "https://onlineugynokseg.hu/",
+   "title": "KO Online Ügynökség - Teljeskörű online marketing ügynökség",
+   "description": "KO Online Ügynökség (Pláza Center Kft.) – Minősített Google Partner, Facebook, Google Ads hirdetéskezelés és profi SEO.",
+   "status": "live",
+   "kind": "custom",
+   "platform": [
+    "wordpress"
+   ],
+   "lang": "hu",
+   "surface": "document.modelContext",
+   "api": "registerTool",
+   "toolCount": 3,
+   "firstHitAt": "2026-09-07T06:51:17.568Z",
+   "lastHitAt": "2026-12-28T02:39:45.405Z",
+   "lastProbeAt": "2026-12-28T02:39:45.405Z",
+   "source": "crawl"
+  },
+  {
+   "host": "edumotion.hu",
+   "url": "https://edumotion.hu/",
+   "title": "Lendületet adunk, amit bevételre válthatsz | Edumotion",
+   "description": "Megtérülő érdeklőszerzési stratégiák, amelyek feltöltik a naptáradat görcsös értékesítés és elszálló toborzási költségek helyett. Kérj konzultációt!",
+   "status": "live",
+   "kind": "custom",
+   "platform": [],
+   "lang": null,
+   "surface": "navigator.modelContext",
+   "api": "provideContext",
+   "toolCount": 2,
+   "firstHitAt": "2026-11-04T05:15:05.525Z",
+   "lastHitAt": "2026-12-28T02:39:45.405Z",
+   "lastProbeAt": "2026-12-28T02:39:45.405Z",
+   "source": "crawl"
+  },
+  {
+   "host": "iparihasznaltgepek.hu",
+   "url": "https://iparihasznaltgepek.hu/",
+   "title": "IHG - Ipari használt gépek",
+   "description": "Bevizsgált új és használt ipari gépek 40 év szakmai tapasztalattal. 2000+ eladott gép, lízingelési lehetőség és teljes körű szállítás. Tekintse meg kínálatunkat!",
+   "status": "live",
+   "kind": "custom",
+   "platform": [],
+   "lang": null,
+   "surface": "navigator.modelContext",
+   "api": "provideContext",
+   "toolCount": 2,
+   "firstHitAt": "2026-11-04T05:15:05.525Z",
+   "lastHitAt": "2026-12-28T02:39:45.405Z",
+   "lastProbeAt": "2026-12-28T02:39:45.405Z",
+   "source": "crawl"
+  },
+  {
+   "host": "jarmukontroll.hu",
+   "url": "https://jarmukontroll.hu/",
+   "title": "Flottakövetési-, járművédelmi-, útdíjfizetési megoldások | Jármű Kontroll",
+   "description": "Flottakövetési-, járművédelmi-, útdíjfizetési megoldások vállalkozásoknak. Lásson rá járművei működésére, csökkentse költségeit és hozzon magabiztos döntéseket.",
+   "status": "live",
+   "kind": "custom",
+   "platform": [],
+   "lang": null,
+   "surface": "navigator.modelContext",
+   "api": "provideContext",
+   "toolCount": 2,
+   "firstHitAt": "2026-11-04T05:15:05.525Z",
+   "lastHitAt": "2026-12-28T02:39:45.405Z",
+   "lastProbeAt": "2026-12-28T02:39:45.405Z",
+   "source": "crawl"
+  },
+  {
+   "host": "palotajatekok.hu",
+   "url": "https://palotajatekok.hu/",
+   "title": "Visegrádi Nemzetközi Palotajátékok",
+   "description": "Magyarország egyik legnagyobb történelmi fesztiválja. Utazz vissza az időben I. Károly király korába, és éld át a fényes lovagi tornákat, ünnepségeket!",
+   "status": "live",
+   "kind": "custom",
+   "platform": [
+    "wordpress"
+   ],
+   "lang": "hu",
+   "surface": "navigator.modelContext",
+   "api": "provideContext",
+   "toolCount": 2,
+   "firstHitAt": "2026-09-07T06:51:17.568Z",
+   "lastHitAt": "2026-12-28T02:39:45.405Z",
+   "lastProbeAt": "2026-12-28T02:39:45.405Z",
+   "source": "crawl"
+  },
+  {
+   "host": "sonnhof.hu",
+   "url": "https://sonnhof.hu/",
+   "title": "Hotel Sonnhof Rauris***",
+   "description": "A Rauris-völgy legszebb kilátásával rendelkező szállodája Ausztriában, Salzburgenland régióban. Foglalj napfényes, panorámás szobát vagy apartmant egész évben kedvező áron!",
+   "status": "live",
+   "kind": "custom",
+   "platform": [],
+   "lang": null,
+   "surface": "document.modelContext",
+   "api": "registerTool",
+   "toolCount": 2,
+   "firstHitAt": "2026-11-04T05:15:05.525Z",
+   "lastHitAt": "2026-12-28T02:39:45.405Z",
+   "lastProbeAt": "2026-12-28T02:39:45.405Z",
+   "source": "crawl"
+  },
+  {
+   "host": "timesaver.hu",
+   "url": "https://timesaver.hu/",
+   "title": "TimeSaver | Marketing-ökoszisztéma | Sinka Gabriella Tímea",
+   "description": "Weboldal, keresés, AI-láthatóság, social és hirdetés egy rendszerben, egy kézben. Nem ügynökség: egy ember, aki az egészet látja, építi és méri: TimeSaver",
+   "status": "live",
+   "kind": "custom",
+   "platform": [],
+   "lang": null,
+   "surface": "form[toolname]",
+   "api": "declarative",
+   "toolCount": 1,
+   "firstHitAt": "2026-11-09T02:33:35.044Z",
+   "lastHitAt": "2026-12-28T02:39:45.405Z",
+   "lastProbeAt": "2026-12-28T02:39:45.405Z",
+   "source": "crawl"
+  },
+  {
+   "host": "www.konzolvilag.hu",
+   "url": "https://www.konzolvilag.hu/",
+   "title": "Konzolvilág - Gaming | Számítástechnika | Mobil | Otthon",
+   "description": "Konzolvilág Konzol Szerviz és Szaküzlet, Webáruház. Xbox 360, Xbox One, PS4, Nintendo és egyéb konzolok, játékok, kiegészítők forgalmazása és szervizelése.",
+   "status": "live",
+   "kind": "custom",
+   "platform": [],
+   "lang": "hu",
+   "surface": "form[toolname]",
+   "api": "declarative",
+   "toolCount": 1,
+   "firstHitAt": "2026-11-09T02:33:35.044Z",
+   "lastHitAt": "2026-12-28T02:39:45.405Z",
+   "lastProbeAt": "2026-12-28T02:39:45.405Z",
+   "source": "crawl"
+  }
+ ]
+}

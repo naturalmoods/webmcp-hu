@@ -1,0 +1,41 @@
+{
+ "host": "timesaver.hu",
+ "url": "https://timesaver.hu/",
+ "title": "TimeSaver | Marketing-ökoszisztéma | Sinka Gabriella Tímea",
+ "description": "Weboldal, keresés, AI-láthatóság, social és hirdetés egy rendszerben, egy kézben. Nem ügynökség: egy ember, aki az egészet látja, építi és méri: TimeSaver",
+ "status": "live",
+ "kind": "custom",
+ "platform": [],
+ "lang": null,
+ "surface": "form[toolname]",
+ "api": "declarative",
+ "toolCount": 1,
+ "firstHitAt": "2026-11-09T02:33:35.044Z",
+ "lastHitAt": "2026-12-28T02:39:45.405Z",
+ "lastProbeAt": "2026-12-28T02:39:45.405Z",
+ "source": "crawl",
+ "tools": [
+  {
+   "name": "search_timesaver",
+   "title": null,
+   "description": "Keresés a timesaver.hu cikkei, szolgáltatásai és termékei között kulcsszó alapján.",
+   "inputSchema": null,
+   "annotations": null,
+   "pagePath": "/",
+   "firstSeenAt": "2026-11-09T02:33:35.044Z",
+   "lastSeenAt": "2026-12-28T02:39:45.405Z",
+   "removedAt": null
+  },
+  {
+   "name": "tiz_kerdes_ai_letoltes",
+   "title": null,
+   "description": "Feliratkozás a TimeSaver ingyenes PDF-jére: 10 kérdés, amit érdemes feltenni az AI-nak a saját szakmádról. Beküldés után a PDF e-mailben érkezik.",
+   "inputSchema": null,
+   "annotations": null,
+   "pagePath": "/",
+   "firstSeenAt": "2026-11-09T02:33:35.044Z",
+   "lastSeenAt": "2026-11-30T02:38:22.553Z",
+   "removedAt": "2026-12-14T02:29:53.599Z"
+  }
+ ]
+}

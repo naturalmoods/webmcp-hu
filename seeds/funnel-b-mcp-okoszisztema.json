@@ -1,0 +1,58 @@
+[
+ {
+  "host": "github:pohi99999/mcp-brunella-core",
+  "url": "https://github.com/pohi99999/mcp-brunella-core",
+  "source": "github",
+  "why": "betű:ő/ű+ékezet|2q|.github/agents/Github_Copilot_SDK_agent.md",
+  "evidence": "nincs WebMCP-felület a repóban",
+  "score": 3,
+  "repo": "pohi99999/mcp-brunella-core",
+  "desc": "BRUNELLA AGENT SYSTEM (BAS) – A JÖVŐ DIGITÁLIS SZERVEZETE",
+  "expectTools": false,
+  "kind": "szerver-oldali-mcp",
+  "first_seen": "2026-09-07T05:21:23.222Z",
+  "last_seen": "2026-11-09T17:57:12.474Z"
+ },
+ {
+  "host": "github:gergototh1/magyar-jogszabaly-mcp",
+  "url": "https://github.com/gergototh1/magyar-jogszabaly-mcp",
+  "source": "github-eco",
+  "why": "szó:magyar,magyar-,/magyar-+ékezet",
+  "evidence": "ökoszisztéma-lekérdezés",
+  "score": 4,
+  "repo": "gergototh1/magyar-jogszabaly-mcp",
+  "desc": "Magyar jogszabály MCP szerver — 4326 törvény, 130K rendelkezés, EU cross-reference. Claude, Cursor, Copilot kompatibilis.",
+  "expectTools": false,
+  "kind": "szerver-oldali-mcp",
+  "first_seen": "2026-09-07T05:21:23.222Z",
+  "last_seen": "2026-12-28T02:18:26.946Z"
+ },
+ {
+  "host": "github:kukshaus/magyar-elado-mcp",
+  "url": "https://github.com/kukshaus/magyar-elado-mcp",
+  "source": "github-eco",
+  "why": "szó:magyar-,/magyar-+ékezet",
+  "evidence": "ökoszisztéma-lekérdezés",
+  "score": 3,
+  "repo": "kukshaus/magyar-elado-mcp",
+  "desc": "Sell anything on Hungarian marketplaces (Jófogás, HardverApró, FB Marketplace...) with AI: MCP server + skill for Claude Code, Codex and Copilot. Price research + listing generation — you only add photos.",
+  "expectTools": false,
+  "kind": "szerver-oldali-mcp",
+  "first_seen": "2026-11-09T08:12:53.733Z",
+  "last_seen": "2026-12-28T02:18:26.946Z"
+ },
+ {
+  "host": "github:futozs/tarca",
+  "url": "https://github.com/futozs/tarca",
+  "source": "github-eco",
+  "why": "betű:ő/ű+szó:nem+ékezet",
+  "evidence": "ökoszisztéma-lekérdezés",
+  "score": 4,
+  "repo": "futozs/tarca",
+  "desc": "Independent Billingo API v3 client for TypeScript and Node.js (npm: tarcajs). Számla, nyugta, díjbekérő, fizetési webhookok, MCP. Nem a Billingo terméke.",
+  "expectTools": false,
+  "kind": "szerver-oldali-mcp",
+  "first_seen": "2026-12-24T21:50:26.842Z",
+  "last_seen": "2026-12-28T02:18:26.946Z"
+ }
+]

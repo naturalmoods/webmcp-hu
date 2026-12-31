@@ -1,0 +1,1679 @@
+{
+  "version": 1,
+  "entries": [
+    {
+      "host": "aflofarm.hu",
+      "aliases": [],
+      "aliasBasis": null,
+      "sources": [
+        "aflofarm.hu"
+      ],
+      "displayName": null,
+      "description": null,
+      "category": null,
+      "huRelevance": null,
+      "state": "review",
+      "stateNote": "Nem publikáljuk: a mért oldalcím és oldalleírás csak a márkanevet adja, ezért kitalálás nélkül nem tudunk sem magyar leírást, sem kategóriát adni. Külső ellenőrzéssel vagy tulajdonosi adatközléssel feloldható."
+    },
+    {
+      "host": "afterhours.hu",
+      "aliases": [],
+      "aliasBasis": null,
+      "sources": [
+        "afterhours.hu"
+      ],
+      "displayName": "After Hours",
+      "description": "Perifériák webáruháza: székek, egérpadok, fejhallgatók.",
+      "category": "Elektronika és számítástechnika",
+      "huRelevance": {
+        "basis": "A mért nyitólap magyar nyelvet deklarál, és magyar nyelvű szöveget ad.",
+        "evidence": [
+          "lang:hu",
+          "text:Minőségi perifériák"
+        ]
+      },
+      "state": "published",
+      "stateNote": null,
+      "websiteType": "Webáruház"
+    },
+    {
+      "host": "ajka-crystal.hu",
+      "aliases": [],
+      "aliasBasis": null,
+      "sources": [
+        "ajka-crystal.hu"
+      ],
+      "displayName": null,
+      "description": null,
+      "category": null,
+      "huRelevance": null,
+      "state": "review",
+      "stateNote": "Nem publikáljuk: a mért nyitólap `lang` értéke `en`, a címe és a leírása angol nyelvű, és a magyar piaci kiszolgálásra a `.hu` végződésen kívül nincs bizonyítékunk. A `.hu` önmagában nem elegendő. Külső ellenőrzéssel feloldható."
+    },
+    {
+      "host": "amnesia.hu",
+      "aliases": [],
+      "aliasBasis": null,
+      "sources": [
+        "amnesia.hu"
+      ],
+      "displayName": "AMNESIA",
+      "description": "Divatkollekció közvetlenül a tervezőtől.",
+      "category": "Divat és kiegészítők",
+      "huRelevance": {
+        "basis": "A mért nyitólap magyar nyelvet deklarál, és magyar nyelvű szöveget ad.",
+        "evidence": [
+          "lang:hu",
+          "text:kollekció közvetlenül a tervezőtől"
+        ]
+      },
+      "state": "published",
+      "stateNote": null,
+      "websiteType": "Webáruház"
+    },
+    {
+      "host": "anybody.hu",
+      "aliases": [],
+      "aliasBasis": null,
+      "sources": [
+        "anybody.hu"
+      ],
+      "displayName": "Anybody",
+      "description": "Vitaminok, étrend kiegészítők, bőr- és hajápolási termékek.",
+      "category": "Egészség és szépségápolás",
+      "huRelevance": {
+        "basis": "A mért oldalleírás magyar nyelvű, és a terméket magyar fejlesztésűként nevezi meg.",
+        "evidence": [
+          "lang:hu",
+          "text:Magyar fejlesztésű"
+        ]
+      },
+      "state": "published",
+      "stateNote": null,
+      "websiteType": "Webáruház"
+    },
+    {
+      "host": "atlasdsp.hu",
+      "aliases": [],
+      "aliasBasis": null,
+      "sources": [
+        "atlasdsp.hu"
+      ],
+      "displayName": null,
+      "description": null,
+      "category": null,
+      "huRelevance": null,
+      "state": "review",
+      "stateNote": "Nem publikáljuk: a mért nyitólap `lang` értéke `en`, a címe és a leírása angol nyelvű, és a magyar piaci kiszolgálásra a `.hu` végződésen kívül nincs bizonyítékunk. A `.hu` önmagában nem elegendő. Külső ellenőrzéssel feloldható."
+    },
+    {
+      "host": "benu.hu",
+      "aliases": [],
+      "aliasBasis": null,
+      "sources": [
+        "benu.hu"
+      ],
+      "displayName": "BENU Gyógyszertár",
+      "description": "Gyógyszertári webshop online rendeléssel.",
+      "category": "Egészség és szépségápolás",
+      "huRelevance": {
+        "basis": "A mért nyitólap magyar nyelvet deklarál, és magyar nyelvű szöveget ad.",
+        "evidence": [
+          "lang:hu",
+          "text:Gyógyszertár Webshop"
+        ]
+      },
+      "state": "published",
+      "stateNote": null,
+      "websiteType": "Webáruház"
+    },
+    {
+      "host": "bio-barat.hu",
+      "aliases": [],
+      "aliasBasis": null,
+      "sources": [
+        "bio-barat.hu"
+      ],
+      "displayName": "Bio-Barát Biobolt",
+      "description": "Biobolt: étrend kiegészítők, vitaminok, bio élelmiszerek, natúrkozmetikumok.",
+      "category": "Egészség és szépségápolás",
+      "huRelevance": {
+        "basis": "A mért nyitólap magyar nyelvet deklarál, és magyar nyelvű szöveget ad.",
+        "evidence": [
+          "lang:hu",
+          "text:Étrend-kiegészítők"
+        ]
+      },
+      "state": "published",
+      "stateNote": null,
+      "websiteType": "Webáruház"
+    },
+    {
+      "host": "bolt.piarista.hu",
+      "aliases": [],
+      "aliasBasis": null,
+      "sources": [
+        "bolt.piarista.hu"
+      ],
+      "displayName": "Piarista Ajándékbolt",
+      "description": "Piarista ajándékbolt webáruháza.",
+      "category": "Játék, hobbi és ajándék",
+      "huRelevance": {
+        "basis": "A mért nyitólap magyar nyelvet deklarál, és magyar nyelvű szöveget ad.",
+        "evidence": [
+          "lang:hu",
+          "text:Ajándékbolt"
+        ]
+      },
+      "state": "published",
+      "stateNote": null,
+      "websiteType": "Webáruház"
+    },
+    {
+      "host": "bravostore.hu",
+      "aliases": [],
+      "aliasBasis": null,
+      "sources": [
+        "bravostore.hu"
+      ],
+      "displayName": "LEGO Certified Store Magyarország",
+      "description": "LEGO®-termékek magyarországi webáruháza.",
+      "category": "Játék, hobbi és ajándék",
+      "huRelevance": {
+        "basis": "A mért oldalcím és oldalleírás is Magyarországot nevezi meg.",
+        "evidence": [
+          "lang:hu",
+          "text:Magyarország"
+        ]
+      },
+      "state": "review",
+      "stateNote": "Natív WebMCP ellenőrzés (2026-12-28T02:44:16.822Z): a támogatás nem igazolható. redirect-host-not-canonical-or-explicit-alias. A korábbi shim találat önmagában nem elegendő.",
+      "websiteType": "Webáruház"
+    },
+    {
+      "host": "budahegyvidek.hu",
+      "aliases": [
+        "www.budahegyvidek.hu"
+      ],
+      "aliasBasis": "A mérés végleges URL-je mindkét hostnál https://budahegyvidek.hu/, azonos oldalcímmel és azonos 10 eszközzel.",
+      "sources": [
+        "budahegyvidek.hu",
+        "www.budahegyvidek.hu"
+      ],
+      "displayName": null,
+      "description": null,
+      "category": null,
+      "huRelevance": null,
+      "state": "review",
+      "stateNote": "Nem publikáljuk: a mért oldalcím („Budahegyvidéki Református”) befejezetlen név, leírás nincs, ezért kategóriát és magyar leírást nem tudunk adni kitalálás nélkül."
+    },
+    {
+      "host": "carniumbotanicals.hu",
+      "aliases": [],
+      "aliasBasis": null,
+      "sources": [
+        "carniumbotanicals.hu"
+      ],
+      "displayName": null,
+      "description": null,
+      "category": null,
+      "huRelevance": null,
+      "state": "review",
+      "stateNote": "Nem publikáljuk: a mért oldalcím („Carnium Botanicals Hungary”) magyar piacra utal, de leírás nincs, és kategóriát nem tudunk belőle megállapítani."
+    },
+    {
+      "host": "convoy.hu",
+      "aliases": [],
+      "aliasBasis": null,
+      "sources": [
+        "convoy.hu"
+      ],
+      "displayName": "Convoy Truck Shop",
+      "description": "Kamionos és autós termékek webáruháza.",
+      "category": "Autó és jármű",
+      "huRelevance": {
+        "basis": "A mért nyitólap magyar nyelvet deklarál, és magyar nyelvű szöveget ad.",
+        "evidence": [
+          "lang:hu",
+          "text:Kamionosbolt"
+        ]
+      },
+      "state": "published",
+      "stateNote": null,
+      "websiteType": "Webáruház"
+    },
+    {
+      "host": "csokiposta.hu",
+      "aliases": [],
+      "aliasBasis": null,
+      "sources": [
+        "csokiposta.hu"
+      ],
+      "displayName": "Csokiposta",
+      "description": "Csokoládék, szaloncukrok, bonbonok és más édességek webáruháza, gyors szállítással.",
+      "category": "Élelmiszer és ital",
+      "huRelevance": {
+        "basis": "A mért nyitólap magyar nyelvű szöveget ad.",
+        "evidence": [
+          "text:csokoládék és édességek széles választékát"
+        ]
+      },
+      "state": "published",
+      "stateNote": null,
+      "websiteType": "Webáruház"
+    },
+    {
+      "host": "danieltaylor.hu",
+      "aliases": [],
+      "aliasBasis": null,
+      "sources": [
+        "danieltaylor.hu"
+      ],
+      "displayName": null,
+      "description": null,
+      "category": null,
+      "huRelevance": null,
+      "state": "review",
+      "stateNote": "Nem publikáljuk: a mért nyitólap `lang` értéke `en`, a címe és a leírása angol nyelvű, és a magyar piaci kiszolgálásra a `.hu` végződésen kívül nincs bizonyítékunk. A `.hu` önmagában nem elegendő. Külső ellenőrzéssel feloldható."
+    },
+    {
+      "host": "ddsteponline.hu",
+      "aliases": [],
+      "aliasBasis": null,
+      "sources": [
+        "ddsteponline.hu"
+      ],
+      "displayName": "D.D.step Magyarország",
+      "description": "Szupinált gyerekcipők webáruháza.",
+      "category": "Baba és gyermek",
+      "huRelevance": {
+        "basis": "A mért oldalcím Magyarországot nevezi meg, a leírás magyar nyelvű.",
+        "evidence": [
+          "lang:hu",
+          "text:gyerekcipőket"
+        ]
+      },
+      "state": "published",
+      "stateNote": null,
+      "websiteType": "Webáruház"
+    },
+    {
+      "host": "dedoles.hu",
+      "aliases": [],
+      "aliasBasis": null,
+      "sources": [
+        "dedoles.hu"
+      ],
+      "displayName": null,
+      "description": null,
+      "category": null,
+      "huRelevance": null,
+      "state": "review",
+      "stateNote": "Nem publikáljuk: a mért oldalcím és leírás magyar nyelvű, de egyetlen terméket vagy termékkört sem nevez meg, ezért kategóriát nem tudunk adni."
+    },
+    {
+      "host": "deluzzo.hu",
+      "aliases": [],
+      "aliasBasis": null,
+      "sources": [
+        "deluzzo.hu"
+      ],
+      "displayName": "DELUZZO Bútor",
+      "description": "Bútoráruház irodai és otthoni bútorokkal, ergonomikus székekkel.",
+      "category": "Otthon, bútor és kert",
+      "huRelevance": {
+        "basis": "A mért nyitólap magyar nyelvet deklarál, és magyar nyelvű szöveget ad.",
+        "evidence": [
+          "lang:hu",
+          "text:prémium bútoráruház"
+        ]
+      },
+      "state": "published",
+      "stateNote": null,
+      "websiteType": "Webáruház"
+    },
+    {
+      "host": "diafilm.hu",
+      "aliases": [
+        "www.diafilm.hu"
+      ],
+      "aliasBasis": "A mérés végleges URL-je mindkét hostnál https://diafilm.hu/, azonos oldalcímmel és azonos 10 eszközzel.",
+      "sources": [
+        "diafilm.hu",
+        "www.diafilm.hu"
+      ],
+      "displayName": "Diafilm",
+      "description": "Diafilmek gyártása és diavetítéshez kapcsolódó kiadványok.",
+      "category": "Játék, hobbi és ajándék",
+      "huRelevance": {
+        "basis": "A mért nyitólap magyar nyelvet deklarál, és magyar nyelvű szöveget ad.",
+        "evidence": [
+          "lang:hu",
+          "text:diavetítés"
+        ]
+      },
+      "state": "published",
+      "stateNote": null,
+      "websiteType": "Webáruház"
+    },
+    {
+      "host": "divatrend.hu",
+      "aliases": [],
+      "aliasBasis": null,
+      "sources": [
+        "divatrend.hu"
+      ],
+      "displayName": "DivaTrend",
+      "description": "Olasz divat és alkalmi ruhák női ruha webshopja.",
+      "category": "Divat és kiegészítők",
+      "huRelevance": {
+        "basis": "A mért nyitólap magyar nyelvet deklarál, és magyar nyelvű szöveget ad.",
+        "evidence": [
+          "lang:hu",
+          "text:alkalmi ruhák"
+        ]
+      },
+      "state": "published",
+      "stateNote": null,
+      "websiteType": "Webáruház"
+    },
+    {
+      "host": "dodo.hu",
+      "aliases": [],
+      "aliasBasis": null,
+      "sources": [
+        "dodo.hu"
+      ],
+      "displayName": "DODO",
+      "description": "Design bútor, lámpa, dekoráció és otthoni kiegészítők webáruháza.",
+      "category": "Otthon, bútor és kert",
+      "huRelevance": {
+        "basis": "A mért nyitólap magyar nyelvet deklarál, és magyar nyelvű szöveget ad.",
+        "evidence": [
+          "lang:hu",
+          "text:Bútor, lámpa, dekoráció"
+        ]
+      },
+      "state": "published",
+      "stateNote": null,
+      "websiteType": "Webáruház"
+    },
+    {
+      "host": "drlumbar.hu",
+      "aliases": [],
+      "aliasBasis": null,
+      "sources": [
+        "drlumbar.hu"
+      ],
+      "displayName": "Dr.Lumbar",
+      "description": "Izom- és ízületi húzódásokra, valamint bőrproblémákra kínált termékek.",
+      "category": "Egészség és szépségápolás",
+      "huRelevance": {
+        "basis": "A mért nyitólap magyar nyelvet deklarál, és magyar nyelvű szöveget ad.",
+        "evidence": [
+          "lang:hu",
+          "text:ízületi húzódások"
+        ]
+      },
+      "state": "review",
+      "stateNote": "Natív WebMCP ellenőrzés (2026-12-28T02:46:28.897Z): a támogatás nem igazolható. redirect-host-not-canonical-or-explicit-alias. A korábbi shim találat önmagában nem elegendő.",
+      "websiteType": "Webáruház"
+    },
+    {
+      "host": "edumotion.hu",
+      "aliases": [],
+      "aliasBasis": null,
+      "sources": [
+        "edumotion.hu"
+      ],
+      "displayName": null,
+      "description": null,
+      "category": null,
+      "huRelevance": null,
+      "capabilities": [],
+      "state": "review",
+      "stateNote": "Új jelölt (2026-11-04, automatikus felvétel): a név, a leírás és a kategória kézi kitöltésre vár."
+    },
+    {
+      "host": "egyedinyaklanc.hu",
+      "aliases": [],
+      "aliasBasis": null,
+      "sources": [
+        "egyedinyaklanc.hu"
+      ],
+      "displayName": "Egyedi nyakláncok",
+      "description": "Egyedi nyakláncok webáruháza.",
+      "category": "Divat és kiegészítők",
+      "huRelevance": {
+        "basis": "A mért nyitólap magyar nyelvet deklarál, és magyar nyelvű szöveget ad.",
+        "evidence": [
+          "lang:hu",
+          "text:Egyedi nyakláncok"
+        ]
+      },
+      "state": "published",
+      "stateNote": null,
+      "websiteType": "Webáruház"
+    },
+    {
+      "host": "empyreum.hu",
+      "aliases": [],
+      "aliasBasis": null,
+      "sources": [
+        "empyreum.hu"
+      ],
+      "displayName": "Empyreum Kiadó",
+      "description": "Ideológiai és történelmi könyveket kiadó könyvesbolt.",
+      "category": "Könyv és kiadó",
+      "huRelevance": {
+        "basis": "A mért nyitólap magyar nyelvet deklarál, és magyar nyelvű szöveget ad.",
+        "evidence": [
+          "lang:hu",
+          "text:történelmi könyvek"
+        ]
+      },
+      "state": "published",
+      "stateNote": null,
+      "websiteType": "Webáruház"
+    },
+    {
+      "host": "fansbrands.hu",
+      "aliases": [],
+      "aliasBasis": null,
+      "sources": [
+        "fansbrands.hu"
+      ],
+      "displayName": "FansBRANDS",
+      "description": "Formula 1® ruházat, sapkák és kiegészítők webáruháza.",
+      "category": "Divat és kiegészítők",
+      "huRelevance": {
+        "basis": "A mért nyitólap magyar nyelvet deklarál, és magyar nyelvű szöveget ad.",
+        "evidence": [
+          "lang:hu",
+          "text:Ruházat és Kiegészítők"
+        ]
+      },
+      "state": "published",
+      "stateNote": null,
+      "websiteType": "Webáruház"
+    },
+    {
+      "host": "gamerslife.hu",
+      "aliases": [],
+      "aliasBasis": null,
+      "sources": [
+        "gamerslife.hu"
+      ],
+      "displayName": null,
+      "description": null,
+      "category": null,
+      "huRelevance": null,
+      "state": "review",
+      "stateNote": "Nem publikáljuk: a mért oldalcím és oldalleírás csak a márkanevet adja, ezért kitalálás nélkül nem tudunk sem magyar leírást, sem kategóriát adni. Külső ellenőrzéssel vagy tulajdonosi adatközléssel feloldható."
+    },
+    {
+      "host": "gardino.hu",
+      "aliases": [],
+      "aliasBasis": null,
+      "sources": [
+        "gardino.hu"
+      ],
+      "displayName": "Gardino",
+      "description": "Kertészeti eszközök webshopja szobához, balkonhoz és kerthez.",
+      "category": "Otthon, bútor és kert",
+      "huRelevance": {
+        "basis": "A mért nyitólap magyar nyelvet deklarál, és magyar nyelvű szöveget ad.",
+        "evidence": [
+          "lang:hu",
+          "text:kertészeti webshopod"
+        ]
+      },
+      "state": "published",
+      "stateNote": null,
+      "websiteType": "Webáruház"
+    },
+    {
+      "host": "gebotools.hu",
+      "aliases": [],
+      "aliasBasis": null,
+      "sources": [
+        "gebotools.hu"
+      ],
+      "displayName": "Gebotools",
+      "description": "Szerszámok webáruháza.",
+      "category": "Szerszám és épületgépészet",
+      "huRelevance": {
+        "basis": "A mért nyitólap magyar nyelvet deklarál, és magyar nyelvű szöveget ad.",
+        "evidence": [
+          "lang:hu",
+          "text:Minőségi szerszámok"
+        ]
+      },
+      "state": "published",
+      "stateNote": null,
+      "websiteType": "Webáruház"
+    },
+    {
+      "host": "gilvesy.hu",
+      "aliases": [],
+      "aliasBasis": null,
+      "sources": [
+        "gilvesy.hu"
+      ],
+      "displayName": "Gilvesy Pincészet",
+      "description": "Organikus borok a Szent György-hegyről.",
+      "category": "Élelmiszer és ital",
+      "huRelevance": {
+        "basis": "A mért oldalcím és leírás magyar nyelvű, és magyar földrajzi helyet (Szent György-hegy) nevez meg.",
+        "evidence": [
+          "lang:hu",
+          "text:Szent György-hegy"
+        ]
+      },
+      "state": "published",
+      "stateNote": null,
+      "websiteType": "Webáruház"
+    },
+    {
+      "host": "gymbeam.hu",
+      "aliases": [],
+      "aliasBasis": null,
+      "sources": [
+        "gymbeam.hu"
+      ],
+      "displayName": "GymBeam",
+      "description": "Sporttáplálék kiegészítők webáruháza: fehérjék, vitaminok, kreatin.",
+      "category": "Egészség és szépségápolás",
+      "huRelevance": {
+        "basis": "A mért nyitólap magyar nyelvet deklarál, és magyar nyelvű szöveget ad.",
+        "evidence": [
+          "lang:hu",
+          "text:sporttáplálék kiegészítőket"
+        ]
+      },
+      "state": "review",
+      "stateNote": "Natív WebMCP ellenőrzés (2026-12-28T02:47:49.722Z): a megfigyelési időablak végén nem találtunk natív eszközregisztrációt. No final main-frame native CDP tools observed in the bounded window; not a universal unsupported verdict.. A korábbi shim találat önmagában nem elegendő.",
+      "websiteType": "Webáruház"
+    },
+    {
+      "host": "gyorgyteabolt.hu",
+      "aliases": [],
+      "aliasBasis": null,
+      "sources": [
+        "gyorgyteabolt.hu"
+      ],
+      "displayName": "Györgytea",
+      "description": "Teabolt webáruháza.",
+      "category": "Élelmiszer és ital",
+      "huRelevance": {
+        "basis": "A mért nyitólap magyar nyelvet deklarál; a kategóriát a host („teabolt”) nevezi meg. A nyitólap ezen túl nem ad leírást.",
+        "evidence": [
+          "lang:hu",
+          "host:teabolt"
+        ]
+      },
+      "state": "published",
+      "stateNote": null,
+      "websiteType": "Webáruház"
+    },
+    {
+      "host": "helia-d.hu",
+      "aliases": [
+        "www.helia-d.hu",
+        "www.fabulon.hu"
+      ],
+      "aliasBasis": "Mindhárom host mérése a https://helia-d.hu/ végleges URL-en ért véget, azonos oldalcímmel és azonos 10 eszközzel: a fabulon.hu ma a Helia-D oldalára irányít.",
+      "sources": [
+        "helia-d.hu",
+        "www.helia-d.hu",
+        "www.fabulon.hu"
+      ],
+      "displayName": null,
+      "description": null,
+      "category": null,
+      "huRelevance": null,
+      "state": "review",
+      "stateNote": "Nem publikáljuk: a mért oldalcím és oldalleírás csak a márkanevet adja, ezért kitalálás nélkül nem tudunk sem magyar leírást, sem kategóriát adni. Külső ellenőrzéssel vagy tulajdonosi adatközléssel feloldható."
+    },
+    {
+      "host": "homelux.hu",
+      "aliases": [
+        "www.homelux.hu"
+      ],
+      "aliasBasis": "A mérés végleges URL-je mindkét hostnál https://homelux.hu/, azonos oldalcímmel és azonos 10 eszközzel.",
+      "sources": [
+        "homelux.hu",
+        "www.homelux.hu"
+      ],
+      "displayName": null,
+      "description": null,
+      "category": null,
+      "huRelevance": null,
+      "state": "review",
+      "stateNote": "Nem publikáljuk: a mért oldalcím és oldalleírás csak a márkanevet adja, ezért kitalálás nélkül nem tudunk sem magyar leírást, sem kategóriát adni. Külső ellenőrzéssel vagy tulajdonosi adatközléssel feloldható."
+    },
+    {
+      "host": "iparihasznaltgepek.hu",
+      "aliases": [],
+      "aliasBasis": null,
+      "sources": [
+        "iparihasznaltgepek.hu"
+      ],
+      "displayName": null,
+      "description": null,
+      "category": null,
+      "huRelevance": null,
+      "capabilities": [],
+      "state": "review",
+      "stateNote": "Új jelölt (2026-11-04, automatikus felvétel): a név, a leírás és a kategória kézi kitöltésre vár."
+    },
+    {
+      "host": "istyle.hu",
+      "aliases": [],
+      "aliasBasis": null,
+      "sources": [
+        "istyle.hu"
+      ],
+      "displayName": "iSTYLE",
+      "description": "Apple termékek webáruháza: iPhone, iPad, Apple Watch, Mac és kiegészítők.",
+      "category": "Elektronika és számítástechnika",
+      "huRelevance": {
+        "basis": "A mért nyitólap magyar nyelvet deklarál, és magyar nyelvű szöveget ad.",
+        "evidence": [
+          "lang:hu",
+          "text:Fedezd fel az Apple termékek világát"
+        ]
+      },
+      "state": "published",
+      "stateNote": null,
+      "websiteType": "Webáruház"
+    },
+    {
+      "host": "jarmukontroll.hu",
+      "aliases": [],
+      "aliasBasis": null,
+      "sources": [
+        "jarmukontroll.hu"
+      ],
+      "displayName": null,
+      "description": null,
+      "category": null,
+      "huRelevance": null,
+      "capabilities": [],
+      "state": "review",
+      "stateNote": "Új jelölt (2026-11-04, automatikus felvétel): a név, a leírás és a kategória kézi kitöltésre vár."
+    },
+    {
+      "host": "kockaland.hu",
+      "aliases": [],
+      "aliasBasis": null,
+      "sources": [
+        "kockaland.hu"
+      ],
+      "displayName": "KocKaland",
+      "description": "LEGO kiállítás és játszóház az Etele Plazában.",
+      "category": "Kultúra és közösség",
+      "huRelevance": {
+        "basis": "A mért oldalleírás magyar nyelvű, és budapesti helyszínt (Etele Plaza) nevez meg.",
+        "evidence": [
+          "lang:hu",
+          "text:ETELE Plazaban"
+        ]
+      },
+      "state": "published",
+      "stateNote": null,
+      "websiteType": "Esemény és helyszín"
+    },
+    {
+      "host": "kombuchanna.hu",
+      "aliases": [],
+      "aliasBasis": null,
+      "sources": [
+        "kombuchanna.hu"
+      ],
+      "displayName": "Kombuch’Anna",
+      "description": "Kézműves, élőkultúrás kombucha budapesti kistermelőtől, rendeléssel és kiszállítással.",
+      "category": "Élelmiszer és ital",
+      "huRelevance": {
+        "basis": "A mért nyitólap magyar nyelvű szöveget ad.",
+        "evidence": [
+          "text:élőkultúrás kombucha Budapestről"
+        ]
+      },
+      "state": "published",
+      "stateNote": null,
+      "websiteType": "Webáruház"
+    },
+    {
+      "host": "kzf.hu",
+      "aliases": [],
+      "aliasBasis": null,
+      "sources": [
+        "kzf.hu"
+      ],
+      "displayName": "Közlönyfigyelő",
+      "description": "A Magyar Közlöny kkv-kat, könyvelőket, munkáltatókat és döntéshozókat érintő változásai közérthető összefoglalókban.",
+      "category": "Szolgáltatás",
+      "huRelevance": {
+        "basis": "A mért nyitólap magyar nyelvű szöveget ad.",
+        "evidence": [
+          "text:A legfontosabb jogszabályváltozások röviden"
+        ]
+      },
+      "state": "published",
+      "stateNote": null,
+      "websiteType": "Szolgáltatói oldal"
+    },
+    {
+      "host": "laptopokolcson.hu",
+      "aliases": [
+        "www.laptopokolcson.hu"
+      ],
+      "aliasBasis": "A mérés végleges URL-je mindkét hostnál https://laptopokolcson.hu/, azonos oldalcímmel és azonos 10 eszközzel.",
+      "sources": [
+        "laptopokolcson.hu",
+        "www.laptopokolcson.hu"
+      ],
+      "displayName": "Laptopok Olcsón",
+      "description": "Használt és felújított üzleti laptopok garanciával.",
+      "category": "Elektronika és számítástechnika",
+      "huRelevance": {
+        "basis": "A mért oldalleírás magyar nyelvű, és országos kiszállítást nevez meg.",
+        "evidence": [
+          "lang:hu",
+          "text:országos kiszállítással"
+        ]
+      },
+      "state": "published",
+      "stateNote": null,
+      "websiteType": "Webáruház"
+    },
+    {
+      "host": "lelosi.hu",
+      "aliases": [],
+      "aliasBasis": null,
+      "sources": [
+        "lelosi.hu"
+      ],
+      "displayName": null,
+      "description": null,
+      "category": null,
+      "huRelevance": null,
+      "state": "review",
+      "stateNote": "Nem publikáljuk: a mért leírás magyar nyelvű, de csak az anyag tulajdonságairól szól, terméket vagy termékkört nem nevez meg, ezért kategóriát nem tudunk adni."
+    },
+    {
+      "host": "lionbelly.hu",
+      "aliases": [],
+      "aliasBasis": null,
+      "sources": [
+        "lionbelly.hu"
+      ],
+      "displayName": null,
+      "description": null,
+      "category": null,
+      "huRelevance": null,
+      "state": "review",
+      "stateNote": "Nem publikáljuk: a mért oldalcím és oldalleírás csak a márkanevet adja, ezért kitalálás nélkül nem tudunk sem magyar leírást, sem kategóriát adni. Külső ellenőrzéssel vagy tulajdonosi adatközléssel feloldható."
+    },
+    {
+      "host": "mester.szerelvenybolt.hu",
+      "aliases": [],
+      "aliasBasis": null,
+      "sources": [
+        "mester.szerelvenybolt.hu"
+      ],
+      "displayName": "Mester Szerelvénybolt",
+      "description": "Szerelvénybolt webáruháza.",
+      "category": "Szerszám és épületgépészet",
+      "huRelevance": {
+        "basis": "A mért nyitólap magyar nyelvet deklarál; a kategóriát a host („szerelvenybolt”) nevezi meg. A nyitólap ezen túl nem ad leírást.",
+        "evidence": [
+          "lang:hu",
+          "host:szerelvenybolt"
+        ]
+      },
+      "state": "published",
+      "stateNote": null,
+      "websiteType": "Webáruház"
+    },
+    {
+      "host": "mommies.hu",
+      "aliases": [],
+      "aliasBasis": null,
+      "sources": [
+        "mommies.hu"
+      ],
+      "displayName": "Mommies.hu",
+      "description": "Baba-mama webáruház.",
+      "category": "Baba és gyermek",
+      "huRelevance": {
+        "basis": "A mért oldalleírás magát magyar baba-mama webáruházként nevezi meg.",
+        "evidence": [
+          "lang:hu",
+          "text:magyar baba-mama webáruház"
+        ]
+      },
+      "state": "published",
+      "stateNote": null,
+      "websiteType": "Webáruház"
+    },
+    {
+      "host": "neroli.hu",
+      "aliases": [],
+      "aliasBasis": null,
+      "sources": [
+        "neroli.hu"
+      ],
+      "displayName": "NEROLI Perfumery",
+      "description": "Parfüméria webáruháza.",
+      "category": "Egészség és szépségápolás",
+      "huRelevance": {
+        "basis": "A mért nyitólap magyar nyelvet deklarál; a kategóriát az oldalcím („Perfumery”) nevezi meg.",
+        "evidence": [
+          "lang:hu",
+          "text:Perfumery"
+        ]
+      },
+      "state": "published",
+      "stateNote": null,
+      "websiteType": "Webáruház"
+    },
+    {
+      "host": "ohanacoffee.hu",
+      "aliases": [],
+      "aliasBasis": null,
+      "sources": [
+        "ohanacoffee.hu"
+      ],
+      "displayName": "Ohana",
+      "description": "Kávézó, és kávéhoz kapcsolódó termékek webshopja.",
+      "category": "Élelmiszer és ital",
+      "huRelevance": {
+        "basis": "A mért nyitólap magyar nyelvet deklarál, és magyar nyelvű szöveget ad.",
+        "evidence": [
+          "lang:hu",
+          "text:Kávézónkban"
+        ]
+      },
+      "state": "published",
+      "stateNote": null,
+      "websiteType": "Webáruház"
+    },
+    {
+      "host": "onlineugynokseg.hu",
+      "aliases": [],
+      "aliasBasis": null,
+      "sources": [
+        "onlineugynokseg.hu"
+      ],
+      "displayName": "KO Online Ügynökség",
+      "description": "Online marketing ügynökség: hirdetéskezelés és SEO.",
+      "category": "Szolgáltatás",
+      "huRelevance": {
+        "basis": "A mért oldalcím és leírás magyar nyelvű, és magyar cégnevet nevez meg.",
+        "evidence": [
+          "lang:hu",
+          "text:online marketing ügynökség"
+        ]
+      },
+      "state": "published",
+      "stateNote": null,
+      "websiteType": "Szolgáltatói oldal"
+    },
+    {
+      "host": "palotajatekok.hu",
+      "aliases": [],
+      "aliasBasis": null,
+      "sources": [
+        "palotajatekok.hu"
+      ],
+      "displayName": "Visegrádi Nemzetközi Palotajátékok",
+      "description": "Történelmi fesztivál Visegrádon.",
+      "category": "Kultúra és közösség",
+      "huRelevance": {
+        "basis": "A mért oldalleírás Magyarország egyik legnagyobb történelmi fesztiváljaként nevezi meg magát.",
+        "evidence": [
+          "lang:hu",
+          "text:Magyarország egyik legnagyobb történelmi fesztiválja"
+        ]
+      },
+      "state": "review",
+      "stateNote": "Natív WebMCP ellenőrzés (2026-12-28T02:51:14.531Z): a megfigyelési időablak végén nem találtunk natív eszközregisztrációt. No final main-frame native CDP tools observed in the bounded window; not a universal unsupported verdict.. A korábbi shim találat önmagában nem elegendő.",
+      "websiteType": "Esemény és helyszín"
+    },
+    {
+      "host": "pcarena.hu",
+      "aliases": [],
+      "aliasBasis": null,
+      "sources": [
+        "pcarena.hu"
+      ],
+      "displayName": "PCArena",
+      "description": "Használt és felújított prémium számítógépek és laptopok.",
+      "category": "Elektronika és számítástechnika",
+      "huRelevance": {
+        "basis": "A mért nyitólap magyar nyelvet deklarál, és magyar nyelvű szöveget ad.",
+        "evidence": [
+          "lang:hu",
+          "text:számítógépek és laptopok"
+        ]
+      },
+      "state": "published",
+      "stateNote": null,
+      "websiteType": "Webáruház"
+    },
+    {
+      "host": "peppi.hu",
+      "aliases": [],
+      "aliasBasis": null,
+      "sources": [
+        "peppi.hu"
+      ],
+      "displayName": "PEPPI",
+      "description": "Autóalkatrészek és autós kiegészítők webáruháza.",
+      "category": "Autó és jármű",
+      "huRelevance": {
+        "basis": "A mért nyitólap magyar nyelvet deklarál, és magyar nyelvű szöveget ad.",
+        "evidence": [
+          "lang:hu",
+          "text:Autóalkatrész webáruház"
+        ]
+      },
+      "state": "published",
+      "stateNote": null,
+      "websiteType": "Webáruház"
+    },
+    {
+      "host": "piafparis.hu",
+      "aliases": [],
+      "aliasBasis": null,
+      "sources": [
+        "piafparis.hu"
+      ],
+      "displayName": null,
+      "description": null,
+      "category": null,
+      "huRelevance": null,
+      "state": "review",
+      "stateNote": "Nem publikáljuk: a mért oldalcím és oldalleírás csak a márkanevet adja, ezért kitalálás nélkül nem tudunk sem magyar leírást, sem kategóriát adni. Külső ellenőrzéssel vagy tulajdonosi adatközléssel feloldható."
+    },
+    {
+      "host": "premiumxl.hu",
+      "aliases": [],
+      "aliasBasis": null,
+      "sources": [
+        "premiumxl.hu"
+      ],
+      "displayName": "premiumXL",
+      "description": "Bútorok, dekoráció és kiegészítők otthonra és kertbe.",
+      "category": "Otthon, bútor és kert",
+      "huRelevance": {
+        "basis": "A mért nyitólap magyar nyelvet deklarál, és magyar nyelvű szöveget ad.",
+        "evidence": [
+          "lang:hu",
+          "text:Bútorok, dekoráció és kiegészítők"
+        ]
+      },
+      "state": "published",
+      "stateNote": null,
+      "websiteType": "Webáruház"
+    },
+    {
+      "host": "printa.hu",
+      "aliases": [],
+      "aliasBasis": null,
+      "sources": [
+        "printa.hu"
+      ],
+      "displayName": "Printa",
+      "description": "Fenntartható márka: enteriőr kiegészítők és ruházat.",
+      "category": "Divat és kiegészítők",
+      "huRelevance": {
+        "basis": "A mért oldalleírás magát magyar fenntartható márkaként nevezi meg.",
+        "evidence": [
+          "lang:hu",
+          "text:magyar fenntartható márka"
+        ]
+      },
+      "state": "published",
+      "stateNote": null,
+      "websiteType": "Webáruház"
+    },
+    {
+      "host": "realbodyproject.hu",
+      "aliases": [],
+      "aliasBasis": null,
+      "sources": [
+        "realbodyproject.hu"
+      ],
+      "displayName": null,
+      "description": null,
+      "category": null,
+      "huRelevance": null,
+      "state": "review",
+      "stateNote": "Nem publikáljuk: a mért oldalcím és oldalleírás csak a márkanevet adja, ezért kitalálás nélkül nem tudunk sem magyar leírást, sem kategóriát adni. Külső ellenőrzéssel vagy tulajdonosi adatközléssel feloldható."
+    },
+    {
+      "host": "sestore.hu",
+      "aliases": [
+        "www.sestore.hu"
+      ],
+      "aliasBasis": "Mindkét host mérése a https://galaxy.hu/ végleges URL-en ért véget, azonos oldalcímmel és azonos 10 eszközzel.",
+      "sources": [
+        "sestore.hu",
+        "www.sestore.hu"
+      ],
+      "displayName": "Galaxy.hu – Samsung Experience Store",
+      "description": "Samsung márkaüzletek webáruháza; a mért üzletlista: Allee, Etele Plaza, Győr Árkád, Pólus.",
+      "category": "Elektronika és számítástechnika",
+      "huRelevance": {
+        "basis": "A mért oldalleírás magyarországi üzleteket sorol fel (Allee, Etele Plaza, Győr Árkád, Pólus).",
+        "evidence": [
+          "lang:hu",
+          "text:Etele Plaza"
+        ]
+      },
+      "state": "review",
+      "stateNote": "Natív WebMCP ellenőrzés (2026-12-28T02:52:49.012Z): a támogatás nem igazolható. redirect-host-not-canonical-or-explicit-alias. A korábbi shim találat önmagában nem elegendő.",
+      "websiteType": "Webáruház"
+    },
+    {
+      "host": "shop.biotechusa.hu",
+      "aliases": [
+        "www.biotechusashop.hu"
+      ],
+      "aliasBasis": "Mindkét host mérése a https://shop.biotechusa.hu/ végleges URL-en ért véget, azonos oldalcímmel és azonos 10 eszközzel: a biotechusashop.hu a BioTechUSA webshopjára irányít.",
+      "sources": [
+        "shop.biotechusa.hu",
+        "www.biotechusashop.hu"
+      ],
+      "displayName": "BioTechUSA Webshop",
+      "description": "Táplálékkiegészítők a gyártótól: fehérjék, vitaminok, kreatin.",
+      "category": "Egészség és szépségápolás",
+      "huRelevance": {
+        "basis": "A mért nyitólap magyar nyelvet deklarál, és magyar nyelvű szöveget ad.",
+        "evidence": [
+          "lang:hu",
+          "text:Táplálékkiegészítők"
+        ]
+      },
+      "state": "published",
+      "stateNote": null,
+      "websiteType": "Webáruház"
+    },
+    {
+      "host": "simbioplus.hu",
+      "aliases": [],
+      "aliasBasis": null,
+      "sources": [
+        "simbioplus.hu"
+      ],
+      "displayName": "SimbioPlus",
+      "description": "Anyatej oligoszacharidok és prebiotikus rostok a bélflóra egészségéért.",
+      "category": "Egészség és szépségápolás",
+      "huRelevance": {
+        "basis": "A mért nyitólap magyar nyelvet deklarál, és magyar nyelvű szöveget ad.",
+        "evidence": [
+          "lang:hu",
+          "text:prebiotikus rostok"
+        ]
+      },
+      "state": "published",
+      "stateNote": null,
+      "websiteType": "Webáruház"
+    },
+    {
+      "host": "skinsmart.hu",
+      "aliases": [],
+      "aliasBasis": null,
+      "sources": [
+        "skinsmart.hu"
+      ],
+      "displayName": null,
+      "description": null,
+      "category": null,
+      "huRelevance": null,
+      "state": "review",
+      "stateNote": "Nem publikáljuk: a mért oldalcím és leírás csak a márkanevet adja („Geek & Gorgeous HU”), és a hostból („skinsmart”) a kategória csak találgatással jönne ki."
+    },
+    {
+      "host": "solinfo.hu",
+      "aliases": [],
+      "aliasBasis": null,
+      "sources": [
+        "solinfo.hu"
+      ],
+      "displayName": null,
+      "description": null,
+      "category": null,
+      "huRelevance": null,
+      "state": "review",
+      "stateNote": "Nem publikáljuk: a mért oldalcím és oldalleírás csak a márkanevet adja, ezért kitalálás nélkül nem tudunk sem magyar leírást, sem kategóriát adni. Külső ellenőrzéssel vagy tulajdonosi adatközléssel feloldható."
+    },
+    {
+      "host": "solveport.app",
+      "aliases": [],
+      "aliasBasis": null,
+      "sources": [
+        "solveport.app"
+      ],
+      "displayName": "Solveport",
+      "description": "Hibajegykezelő rendszer üzemeltetéssel: a beérkező e-mailekből jegy lesz, SLA-követéssel és tudásbázissal.",
+      "category": "Szolgáltatás",
+      "huRelevance": {
+        "basis": "A mért nyitólap magyar nyelvű szöveget ad, és magyar fejlesztésként mutatja be magát.",
+        "evidence": [
+          "text:Hibajegykezelő rendszer a saját címeden",
+          "text:Magyar fejlesztés"
+        ]
+      },
+      "state": "published",
+      "stateNote": null,
+      "websiteType": "Szolgáltatói oldal"
+    },
+    {
+      "host": "sonnhof.hu",
+      "aliases": [],
+      "aliasBasis": null,
+      "sources": [
+        "sonnhof.hu"
+      ],
+      "displayName": null,
+      "description": null,
+      "category": null,
+      "huRelevance": null,
+      "capabilities": [],
+      "state": "review",
+      "stateNote": "Új jelölt (2026-11-04, automatikus felvétel): a név, a leírás és a kategória kézi kitöltésre vár."
+    },
+    {
+      "host": "store.milan.hu",
+      "aliases": [],
+      "aliasBasis": null,
+      "sources": [
+        "store.milan.hu"
+      ],
+      "displayName": null,
+      "description": null,
+      "category": null,
+      "huRelevance": null,
+      "state": "review",
+      "stateNote": "Nem publikáljuk: a mért nyitólap `lang` értéke `en`, a címe és a leírása angol nyelvű, és a magyar piaci kiszolgálásra a `.hu` végződésen kívül nincs bizonyítékunk. A `.hu` önmagában nem elegendő. Külső ellenőrzéssel feloldható."
+    },
+    {
+      "host": "szerelvenybolt.hu",
+      "aliases": [],
+      "aliasBasis": null,
+      "sources": [
+        "szerelvenybolt.hu"
+      ],
+      "displayName": "Szerelvénybolt",
+      "description": "Épületgépészeti webáruház: kazánok, hőszivattyúk, radiátorok, csaptelepek.",
+      "category": "Szerszám és épületgépészet",
+      "huRelevance": {
+        "basis": "A mért nyitólap magyar nyelvet deklarál, és magyar nyelvű szöveget ad.",
+        "evidence": [
+          "lang:hu",
+          "text:épületgépészeti"
+        ]
+      },
+      "state": "published",
+      "stateNote": null,
+      "websiteType": "Webáruház"
+    },
+    {
+      "host": "szputnyikshop.hu",
+      "aliases": [],
+      "aliasBasis": null,
+      "sources": [
+        "szputnyikshop.hu"
+      ],
+      "displayName": "Szputnyik shop",
+      "description": "Vintage és kortárs divat.",
+      "category": "Divat és kiegészítők",
+      "huRelevance": {
+        "basis": "A mért nyitólap magyar nyelvet deklarál, és magyar nyelvű szöveget ad.",
+        "evidence": [
+          "lang:hu",
+          "text:Vintage & kortárs divat"
+        ]
+      },
+      "state": "published",
+      "stateNote": null,
+      "websiteType": "Webáruház"
+    },
+    {
+      "host": "thesilkyway.hu",
+      "aliases": [],
+      "aliasBasis": null,
+      "sources": [
+        "thesilkyway.hu"
+      ],
+      "displayName": "TheSilkyWay",
+      "description": "Hajápolási termékek: hidratálás, fejbőrproblémák, hajhullás elleni védelem.",
+      "category": "Egészség és szépségápolás",
+      "huRelevance": {
+        "basis": "A mért nyitólap magyar nyelvet deklarál, és magyar nyelvű szöveget ad.",
+        "evidence": [
+          "lang:hu",
+          "text:Hajápolás"
+        ]
+      },
+      "state": "published",
+      "stateNote": null,
+      "websiteType": "Webáruház"
+    },
+    {
+      "host": "timesaver.hu",
+      "aliases": [],
+      "aliasBasis": null,
+      "sources": [
+        "timesaver.hu"
+      ],
+      "displayName": "TimeSaver",
+      "description": "Marketingszolgáltatás: weboldal, keresőoptimalizálás, AI láthatóság és hirdetéskezelés.",
+      "category": "Szolgáltatás",
+      "huRelevance": {
+        "basis": "A mért nyitólap magyar nyelvű szöveget ad.",
+        "evidence": [
+          "text:egy rendszerben, egy kézben"
+        ]
+      },
+      "state": "published",
+      "stateNote": null,
+      "websiteType": "Szolgáltatói oldal"
+    },
+    {
+      "host": "umakov.hu",
+      "aliases": [],
+      "aliasBasis": null,
+      "sources": [
+        "umakov.hu"
+      ],
+      "displayName": null,
+      "description": null,
+      "category": null,
+      "huRelevance": null,
+      "state": "review",
+      "stateNote": "Nem publikáljuk: a mért oldalcím és oldalleírás csak a márkanevet adja, ezért kitalálás nélkül nem tudunk sem magyar leírást, sem kategóriát adni. Külső ellenőrzéssel vagy tulajdonosi adatközléssel feloldható."
+    },
+    {
+      "host": "vasbutor.hu",
+      "aliases": [],
+      "aliasBasis": null,
+      "sources": [
+        "vasbutor.hu"
+      ],
+      "displayName": "Vasbútor Webáruház",
+      "description": "Kézzel készült dizájn bútorok webáruháza.",
+      "category": "Otthon, bútor és kert",
+      "huRelevance": {
+        "basis": "A mért nyitólap magyar nyelvet deklarál, és magyar nyelvű szöveget ad.",
+        "evidence": [
+          "lang:hu",
+          "text:kézzel készült dizájn"
+        ]
+      },
+      "state": "review",
+      "stateNote": "Natív WebMCP ellenőrzés (2026-12-28T02:55:02.009Z): a támogatás nem igazolható. redirect-host-not-canonical-or-explicit-alias. A korábbi shim találat önmagában nem elegendő.",
+      "websiteType": "Webáruház"
+    },
+    {
+      "host": "vitoaudio.hu",
+      "aliases": [],
+      "aliasBasis": null,
+      "sources": [
+        "vitoaudio.hu"
+      ],
+      "displayName": "Octogon Audio",
+      "description": "Audiotermékek webáruháza.",
+      "category": "Elektronika és számítástechnika",
+      "huRelevance": {
+        "basis": "A mért nyitólap magyar nyelvet deklarál (lang=hu); a szövege viszont angol, ezért a leírás csak a termékkört mondja.",
+        "evidence": [
+          "lang:hu"
+        ]
+      },
+      "state": "review",
+      "stateNote": "Natív WebMCP ellenőrzés (2026-12-28T02:55:03.937Z): a támogatás nem igazolható. redirect-host-not-canonical-or-explicit-alias. A korábbi shim találat önmagában nem elegendő.",
+      "websiteType": "Webáruház"
+    },
+    {
+      "host": "vsherpa.hu",
+      "aliases": [],
+      "aliasBasis": null,
+      "sources": [
+        "vsherpa.hu"
+      ],
+      "displayName": "vSherpa",
+      "description": "Étrend kiegészítők: vitaminok, ásványi anyagok, gyógynövények.",
+      "category": "Egészség és szépségápolás",
+      "huRelevance": {
+        "basis": "A mért oldalcím és leírás magát magyar családi vállalkozásként nevezi meg.",
+        "evidence": [
+          "lang:hu",
+          "text:magyar családi vállalkozás"
+        ]
+      },
+      "state": "published",
+      "stateNote": null,
+      "websiteType": "Webáruház"
+    },
+    {
+      "host": "www.apiland.hu",
+      "aliases": [],
+      "aliasBasis": null,
+      "sources": [
+        "www.apiland.hu"
+      ],
+      "displayName": null,
+      "description": null,
+      "category": null,
+      "huRelevance": null,
+      "state": "review",
+      "stateNote": "Nem publikáljuk: a mért oldalcím és oldalleírás csak a márkanevet adja, ezért kitalálás nélkül nem tudunk sem magyar leírást, sem kategóriát adni. Külső ellenőrzéssel vagy tulajdonosi adatközléssel feloldható."
+    },
+    {
+      "host": "www.chezdodo.hu",
+      "aliases": [],
+      "aliasBasis": null,
+      "sources": [
+        "www.chezdodo.hu"
+      ],
+      "displayName": "Chez Dodo",
+      "description": "Macaron manufaktúra.",
+      "category": "Élelmiszer és ital",
+      "huRelevance": {
+        "basis": "A mért oldalleírás magyar nyelvű, és Budapestet nevezi meg.",
+        "evidence": [
+          "lang:hu",
+          "text:Budapest legizgalmasabb macaronjait"
+        ]
+      },
+      "state": "published",
+      "stateNote": null,
+      "websiteType": "Webáruház"
+    },
+    {
+      "host": "www.clusimo.hu",
+      "aliases": [],
+      "aliasBasis": null,
+      "sources": [
+        "www.clusimo.hu"
+      ],
+      "displayName": null,
+      "description": null,
+      "category": null,
+      "huRelevance": null,
+      "state": "review",
+      "stateNote": "Nem publikáljuk: a mért nyitólap `lang` értéke `en`, a címe és a leírása angol nyelvű, és a magyar piaci kiszolgálásra a `.hu` végződésen kívül nincs bizonyítékunk. A `.hu` önmagában nem elegendő. Külső ellenőrzéssel feloldható."
+    },
+    {
+      "host": "www.franziska.hu",
+      "aliases": [],
+      "aliasBasis": null,
+      "sources": [
+        "www.franziska.hu"
+      ],
+      "displayName": null,
+      "description": null,
+      "category": null,
+      "huRelevance": null,
+      "state": "review",
+      "stateNote": "Nem publikáljuk: a mért oldalcím és oldalleírás csak a márkanevet adja, ezért kitalálás nélkül nem tudunk sem magyar leírást, sem kategóriát adni. Külső ellenőrzéssel vagy tulajdonosi adatközléssel feloldható."
+    },
+    {
+      "host": "www.jack-wolfskin.hu",
+      "aliases": [],
+      "aliasBasis": null,
+      "sources": [
+        "www.jack-wolfskin.hu"
+      ],
+      "displayName": null,
+      "description": null,
+      "category": null,
+      "huRelevance": null,
+      "state": "review",
+      "stateNote": "Nem publikáljuk: a mért nyitólap `lang` értéke `en`, a címe és a leírása angol nyelvű, és a magyar piaci kiszolgálásra a `.hu` végződésen kívül nincs bizonyítékunk. A `.hu` önmagában nem elegendő. Külső ellenőrzéssel feloldható."
+    },
+    {
+      "host": "www.konzolvilag.hu",
+      "aliases": [],
+      "aliasBasis": null,
+      "sources": [
+        "www.konzolvilag.hu"
+      ],
+      "displayName": "Konzolvilág",
+      "description": "Konzolok, játékok és kiegészítők webáruháza konzolszervizzel: Xbox, PlayStation, Nintendo.",
+      "category": "Elektronika és számítástechnika",
+      "huRelevance": {
+        "basis": "A mért nyitólap magyar nyelvet deklarál, és magyar nyelvű szöveget ad.",
+        "evidence": [
+          "lang:hu",
+          "text:Konzolvilág"
+        ]
+      },
+      "state": "published",
+      "stateNote": null,
+      "websiteType": "Webáruház"
+    },
+    {
+      "host": "www.magma.hu",
+      "aliases": [],
+      "aliasBasis": null,
+      "sources": [
+        "www.magma.hu"
+      ],
+      "displayName": "maGma Lakásművészet",
+      "description": "Lakásművészeti termékek (Cogitatus Kft.).",
+      "category": "Otthon, bútor és kert",
+      "huRelevance": {
+        "basis": "A mért oldalcím magyar nyelvű („Lakásművészet”) és magyar cégformát nevez meg („Kft.”). A nyitólap `lang` értéke ettől függetlenül `en`.",
+        "evidence": [
+          "text:Lakásművészet",
+          "text:Kft."
+        ]
+      },
+      "state": "review",
+      "stateNote": "Natív WebMCP ellenőrzés (2026-12-28T02:55:50.185Z): a támogatás nem igazolható. redirect-host-not-canonical-or-explicit-alias. A korábbi shim találat önmagában nem elegendő.",
+      "websiteType": "Webáruház"
+    },
+    {
+      "host": "www.patmosrecords.hu",
+      "aliases": [],
+      "aliasBasis": null,
+      "sources": [
+        "www.patmosrecords.hu"
+      ],
+      "displayName": "Patmos Keresztény Kiadó",
+      "description": "Keresztény könyvesbolt: bibliák, hitéleti könyvek és ajándékok.",
+      "category": "Könyv és kiadó",
+      "huRelevance": {
+        "basis": "A mért nyitólap magyar nyelvet deklarál, és magyar nyelvű szöveget ad.",
+        "evidence": [
+          "lang:hu",
+          "text:Keresztény könyvesbolt"
+        ]
+      },
+      "state": "review",
+      "stateNote": "Natív WebMCP ellenőrzés (2026-12-28T02:55:52.407Z): a támogatás nem igazolható. redirect-host-not-canonical-or-explicit-alias. A korábbi shim találat önmagában nem elegendő.",
+      "websiteType": "Webáruház"
+    },
+    {
+      "host": "www.snackteen.hu",
+      "aliases": [],
+      "aliasBasis": null,
+      "sources": [
+        "www.snackteen.hu"
+      ],
+      "displayName": "SnackTeen",
+      "description": "Nasik és snackek webáruháza.",
+      "category": "Élelmiszer és ital",
+      "huRelevance": {
+        "basis": "A mért nyitólap magyar nyelvet deklarál, és magyar nyelvű szöveget ad.",
+        "evidence": [
+          "lang:hu",
+          "text:Nasik"
+        ]
+      },
+      "state": "published",
+      "stateNote": null,
+      "websiteType": "Webáruház"
+    },
+    {
+      "host": "www.spiritkonyvek.hu",
+      "aliases": [],
+      "aliasBasis": null,
+      "sources": [
+        "www.spiritkonyvek.hu"
+      ],
+      "displayName": "Spirit Publishing",
+      "description": "Könyvkiadó webshopja: újdonságok és bestsellerek.",
+      "category": "Könyv és kiadó",
+      "huRelevance": {
+        "basis": "A mért nyitólap magyar nyelvet deklarál, és magyar nyelvű szöveget ad.",
+        "evidence": [
+          "lang:hu",
+          "text:könyvkiadó"
+        ]
+      },
+      "state": "review",
+      "stateNote": "Natív WebMCP ellenőrzés (2026-12-28T02:56:01.519Z): a támogatás nem igazolható. redirect-host-not-canonical-or-explicit-alias. A korábbi shim találat önmagában nem elegendő.",
+      "websiteType": "Webáruház"
+    },
+    {
+      "host": "www.truetosole.hu",
+      "aliases": [],
+      "aliasBasis": null,
+      "sources": [
+        "www.truetosole.hu"
+      ],
+      "displayName": "True to Sole",
+      "description": "Sneaker- és streetwear webáruház.",
+      "category": "Divat és kiegészítők",
+      "huRelevance": {
+        "basis": "A mért nyitólap magyar nyelvet deklarál, és magyar nyelvű szöveget ad.",
+        "evidence": [
+          "lang:hu",
+          "text:Eredeti sneakerek és streetwear webshop"
+        ]
+      },
+      "state": "published",
+      "stateNote": null,
+      "websiteType": "Webáruház"
+    },
+    {
+      "host": "www.undergroundkiado.hu",
+      "aliases": [],
+      "aliasBasis": null,
+      "sources": [
+        "www.undergroundkiado.hu"
+      ],
+      "displayName": "Publio Kiadó",
+      "description": "Szerzői könyvkiadás: e-könyv és Print on Demand megoldások szerzőknek.",
+      "category": "Könyv és kiadó",
+      "huRelevance": {
+        "basis": "A mért oldal magyar nyelvű. A host a Publio Kiadó lapjára irányít, ezért a megjelenítési név a tényleg mért oldal neve.",
+        "evidence": [
+          "lang:hu",
+          "text:Professzionális könyvkiadás"
+        ]
+      },
+      "state": "review",
+      "stateNote": "Natív WebMCP ellenőrzés (2026-12-28T02:56:14.518Z): a támogatás nem igazolható. Error: http-not-2xx:520. A korábbi shim találat önmagában nem elegendő.",
+      "websiteType": "Szolgáltatói oldal"
+    },
+    {
+      "host": "www.zsolnay.hu",
+      "aliases": [],
+      "aliasBasis": null,
+      "sources": [
+        "www.zsolnay.hu"
+      ],
+      "displayName": null,
+      "description": null,
+      "category": null,
+      "huRelevance": null,
+      "state": "review",
+      "stateNote": "Nem publikáljuk: a mért nyitólap `lang` értéke `en`, a címe és a leírása angol nyelvű, és a magyar piaci kiszolgálásra a `.hu` végződésen kívül nincs bizonyítékunk. A `.hu` önmagában nem elegendő. Külső ellenőrzéssel feloldható."
+    },
+    {
+      "host": "xiaomiofficial.hu",
+      "aliases": [],
+      "aliasBasis": null,
+      "sources": [
+        "xiaomiofficial.hu"
+      ],
+      "displayName": "Xiaomi Store",
+      "description": "Xiaomi termékek webáruháza; a mért üzletlista: Allee, Aréna, Westend.",
+      "category": "Elektronika és számítástechnika",
+      "huRelevance": {
+        "basis": "A mért oldalcím budapesti üzleteket sorol fel (Allee, Aréna, Westend).",
+        "evidence": [
+          "lang:hu",
+          "text:Allee & Aréna & Westend"
+        ]
+      },
+      "state": "published",
+      "stateNote": null,
+      "websiteType": "Webáruház"
+    },
+    {
+      "host": "yadeashop.hu",
+      "aliases": [],
+      "aliasBasis": null,
+      "sources": [
+        "yadeashop.hu"
+      ],
+      "displayName": null,
+      "description": null,
+      "category": null,
+      "huRelevance": null,
+      "state": "review",
+      "stateNote": "Nem publikáljuk: a mért oldalcím és oldalleírás csak a márkanevet adja, ezért kitalálás nélkül nem tudunk sem magyar leírást, sem kategóriát adni. Külső ellenőrzéssel vagy tulajdonosi adatközléssel feloldható."
+    },
+    {
+      "host": "zaqq.hu",
+      "aliases": [],
+      "aliasBasis": null,
+      "sources": [
+        "zaqq.hu"
+      ],
+      "displayName": "ZAQQ",
+      "description": "Barefoot cipők webáruháza.",
+      "category": "Divat és kiegészítők",
+      "huRelevance": {
+        "basis": "A mért nyitólap magyar nyelvet deklarál, és az oldalcím magyar szót tartalmaz („Cipők”); a leírás viszont németül van.",
+        "evidence": [
+          "lang:hu",
+          "text:Cipők"
+        ]
+      },
+      "state": "review",
+      "stateNote": "Natív WebMCP ellenőrzés (2026-12-28T02:56:40.795Z): a támogatás nem igazolható. redirect-host-not-canonical-or-explicit-alias. A korábbi shim találat önmagában nem elegendő.",
+      "websiteType": "Webáruház"
+    },
+    {
+      "host": "zaszlo.hu",
+      "aliases": [],
+      "aliasBasis": null,
+      "sources": [
+        "zaszlo.hu"
+      ],
+      "displayName": "Zaszlo.hu",
+      "description": "Zászló- és molinókészítés, digitális textilnyomtatás.",
+      "category": "Szolgáltatás",
+      "huRelevance": {
+        "basis": "A mért nyitólap magyar nyelvet deklarál, és magyar nyelvű szöveget ad.",
+        "evidence": [
+          "lang:hu",
+          "text:Zászló és molinó készítés"
+        ]
+      },
+      "state": "published",
+      "stateNote": null,
+      "websiteType": "Szolgáltatói oldal"
+    }
+  ]
+}

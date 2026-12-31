@@ -1,0 +1,97 @@
+{
+ "host": "solveport.app",
+ "url": "https://solveport.app/",
+ "title": "Solveport — Hibajegykezelő rendszer a saját címeden",
+ "description": "Hibajegykezelő rendszer a saját címeden, üzemeltetéssel együtt. Az ügyfél e-mailt ír, abból jegy lesz — SLA-követéssel, tudásbázissal. Magyar fejlesztés.",
+ "status": "live",
+ "kind": "custom",
+ "platform": [],
+ "lang": null,
+ "surface": "document.modelContext",
+ "api": "registerTool",
+ "toolCount": 4,
+ "firstHitAt": "2026-11-09T08:34:54.250Z",
+ "lastHitAt": "2026-12-28T02:39:45.405Z",
+ "lastProbeAt": "2026-12-28T02:39:45.405Z",
+ "source": "crawl",
+ "tools": [
+  {
+   "name": "get_features",
+   "title": "Solveport features",
+   "description": "Lists the main features of the Solveport helpdesk, each with a short description. All features are included in every plan.",
+   "inputSchema": {
+    "type": "object",
+    "properties": {}
+   },
+   "annotations": {
+    "readOnlyHint": true
+   },
+   "pagePath": "/",
+   "firstSeenAt": "2026-11-09T12:26:35.899Z",
+   "lastSeenAt": "2026-12-28T02:39:45.405Z",
+   "removedAt": null
+  },
+  {
+   "name": "get_pricing",
+   "title": "Solveport pricing",
+   "description": "Returns the Solveport helpdesk price list: monthly and yearly price per number of agents, the monthly AI credits included, and the currency. Customers (reporters) are free and unlimited — only agents are paid for. Optionally pass the number of agents to get the smallest plan that fits.",
+   "inputSchema": {
+    "type": "object",
+    "properties": {
+     "agents": {
+      "type": "integer",
+      "minimum": 1,
+      "description": "How many support agents will use the system. Optional."
+     }
+    }
+   },
+   "annotations": {
+    "readOnlyHint": true
+   },
+   "pagePath": "/",
+   "firstSeenAt": "2026-11-09T08:34:54.250Z",
+   "lastSeenAt": "2026-12-28T02:39:45.405Z",
+   "removedAt": null
+  },
+  {
+   "name": "get_trial_info",
+   "title": "Free plan details",
+   "description": "Returns the details of the free plan (no time limit, included agent seats, AI credits and storage, whether a card is needed) and the page URL where a person can start it. This tool only reads information; it does not create an account.",
+   "inputSchema": {
+    "type": "object",
+    "properties": {}
+   },
+   "annotations": {
+    "readOnlyHint": true
+   },
+   "pagePath": "/",
+   "firstSeenAt": "2026-11-09T08:34:54.250Z",
+   "lastSeenAt": "2026-12-28T02:39:45.405Z",
+   "removedAt": null
+  },
+  {
+   "name": "search_knowledge_base",
+   "title": "Search the Solveport knowledge base",
+   "description": "Searches the public Solveport knowledge base (Hungarian) by keywords and returns the best matching articles with a short summary and a link. Use it to answer how-to questions about the product.",
+   "inputSchema": {
+    "type": "object",
+    "properties": {
+     "query": {
+      "type": "string",
+      "description": "Search words, ideally in Hungarian."
+     }
+    },
+    "required": [
+     "query"
+    ]
+   },
+   "annotations": {
+    "readOnlyHint": true
+   },
+   "pagePath": "/",
+   "firstSeenAt": "2026-11-09T12:26:35.899Z",
+   "lastSeenAt": "2026-12-28T02:39:45.405Z",
+   "removedAt": null
+  }
+ ]
+}

@@ -1,0 +1,56 @@
+[
+ {
+  "host": "inshop.hu",
+  "url": "https://inshop.hu",
+  "why": "|webmcp-mention",
+  "title": "Otthon, kert, barkács és elektronika | inShop webáruház"
+ },
+ {
+  "host": "wagnersolar.hu",
+  "url": "https://wagnersolar.hu",
+  "why": "wordpress|webmcp-mention",
+  "title": "Wagner Solar Hungária | napelem, hőszivattyú, napkollektor"
+ },
+ {
+  "host": "www.kaposvar.egyhazmegye.hu",
+  "url": "https://www.kaposvar.egyhazmegye.hu",
+  "why": "joomla|webmcp-mention",
+  "title": "Főoldal - Kaposvári Egyházmegye"
+ },
+ {
+  "host": "www.festool.hu",
+  "url": "https://www.festool.hu",
+  "why": "|registertool-word",
+  "title": "Festool Magyarorsz&#225;g"
+ },
+ {
+  "host": "kaposvar.egyhazmegye.hu",
+  "url": "https://kaposvar.egyhazmegye.hu",
+  "why": "joomla|webmcp-mention",
+  "title": "Főoldal - Kaposvári Egyházmegye"
+ },
+ {
+  "host": "tihanyivinarius.hu",
+  "url": "https://tihanyivinarius.hu",
+  "why": "wordpress|webmcp-mention",
+  "title": "Fenntartható gasztronómia - Tihanyi Vinarius"
+ },
+ {
+  "host": "borzsonymentok.hu",
+  "url": "https://borzsonymentok.hu",
+  "why": "wordpress|webmcp-mention",
+  "title": "Börzsöny Speciális Mentők ⛑️"
+ },
+ {
+  "host": "prendesign.hu",
+  "url": "https://prendesign.hu",
+  "why": "wordpress|webmcp-mention",
+  "title": null
+ },
+ {
+  "host": "www.prendesign.hu",
+  "url": "https://www.prendesign.hu",
+  "why": "wordpress|webmcp-mention",
+  "title": null
+ }
+]

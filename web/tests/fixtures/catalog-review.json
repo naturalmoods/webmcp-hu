@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "entries": [
+    {
+      "host": "teljes.example",
+      "sources": ["teljes.example", "www.teljes.example"],
+      "aliases": ["www.teljes.example"],
+      "aliasBasis": "Azonos végleges URL a mérésben.",
+      "displayName": "Teljes Példa",
+      "description": "Fixture-webáruház a katalógusteszthez.",
+      "category": "Divat és kiegészítők",
+      "huRelevance": { "basis": "A mért oldal magyar nyelvet deklarál.", "evidence": ["lang:hu"] },
+      "state": "published"
+    },
+    {
+      "host": "hianyos.example",
+      "sources": ["hianyos.example"],
+      "state": "review",
+      "stateNote": "Nem igazolható magyar piaci kötődés — felülvizsgálat alatt."
+    }
+  ]
+}

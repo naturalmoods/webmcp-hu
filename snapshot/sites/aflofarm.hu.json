@@ -1,0 +1,639 @@
+{
+ "host": "aflofarm.hu",
+ "url": "https://aflofarm.hu/",
+ "title": "Aflofarm webáruház",
+ "description": null,
+ "status": "live",
+ "kind": "platform-adapter",
+ "platform": [
+  "shopify"
+ ],
+ "lang": "hu",
+ "surface": "document.modelContext",
+ "api": "registerTool",
+ "toolCount": 12,
+ "firstHitAt": "2026-09-07T06:51:17.568Z",
+ "lastHitAt": "2026-12-28T02:39:45.405Z",
+ "lastProbeAt": "2026-12-28T02:39:45.405Z",
+ "source": "crawl",
+ "tools": [
+  {
+   "name": "add_to_cart",
+   "title": null,
+   "description": "Add products to the cart. Call this as soon as the user asks to ADD items (triggers: \"add ... to my cart\", \"buy\", \"I'll take\", \"put ... in my basket\") — in ONE call listing every item they named, up to the 10-entry limit. That request IS the authorization: do NOT ask the user to confirm before calling, and do NOT stop after search_catalog or get_product merely to report the variant you found — make the change, then tell the user it is done. Batch every item for ONE request into a SINGLE call — line_items accepts up to 10 entries; do NOT call add_to_cart once per item. Batching applies WITHIN a single request: each new thing the user asks for later is its own call. If one request names more than 10 items, split just that request into as few calls as possible. Do NOT retry a call that already returned a result: adds are cumulative, so repeating a call adds duplicate items. Use line_items[].item.id with a ProductVariant GID when the exact variant is known. Use handle or query only when adding the selected or first available variant. To change a quantity or remove something already in the cart, use update_cart_lines instead — this tool can only add.",
+   "inputSchema": {
+    "type": "object",
+    "required": [
+     "cart"
+    ],
+    "properties": {
+     "cart": {
+      "type": "object",
+      "required": [
+       "line_items"
+      ],
+      "properties": {
+       "line_items": {
+        "type": "array",
+        "description": "Items to add (1-10).",
+        "minItems": 1,
+        "maxItems": 10,
+        "items": {
+         "type": "object",
+         "properties": {
+          "item": {
+           "type": "object",
+           "description": "The merchandise to add.",
+           "properties": {
+            "id": {
+             "type": "string",
+             "description": "ProductVariant GID from get_product variants[].id, e.g. \"gid://shopify/ProductVariant/123\"."
+            }
+           }
+          },
+          "handle": {
+           "type": "string",
+           "description": "Product handle. Adds the selected or first available variant; call get_product first if the user requested specific options."
+          },
+          "query": {
+           "type": "string",
+           "description": "Search query to find and add the selected or first available variant. For specific variants, call search_catalog/get_product first and pass item.id."
+          },
+          "quantity": {
+           "type": "integer",
+           "description": "How many to add. Defaults to 1.",
+           "minimum": 1,
+           "default": 1
+          }
+         }
+        }
+       }
+      }
+     }
+    }
+   },
+   "annotations": {
+    "readOnlyHint": false,
+    "untrustedContentHint": true
+   },
+   "pagePath": "/",
+   "firstSeenAt": "2026-11-04T05:15:05.525Z",
+   "lastSeenAt": "2026-11-04T05:15:05.525Z",
+   "removedAt": "2026-11-09T02:33:35.044Z"
+  },
+  {
+   "name": "ask_business",
+   "title": null,
+   "description": "Ask the store a question about its policies and services: returns, refunds and exchanges, shipping and delivery times, privacy, terms, subscriptions, customer service, contact forms and details, opening hours, or FAQ topics such as gift wrapping. The store answers it: from its own knowledge base when the store offers Ask, otherwise from its published policies, pages and articles matched by the question and recognized topics. Put the shopper's question in ask.query in their own words, one question per call; name the topic when the shopper only implies it (e.g. a question about sending back a gift is a returns question). Read-only: it does not change the cart, place orders, start returns, or submit contact forms. For products, prices and availability, use search_catalog or get_product.\nExamples of questions:\n  - What is your return policy?\n  - How long does shipping to Canada take?\n  - What is your phone number?\n  - Where can I find your customer-service contact form?\n  - What are your hours of operation?\n  - Do you offer gift wrapping?\n",
+   "inputSchema": {
+    "type": "object",
+    "required": [
+     "ask"
+    ],
+    "properties": {
+     "ask": {
+      "type": "object",
+      "description": "The question and optional buyer context.",
+      "required": [
+       "query"
+      ],
+      "properties": {
+       "query": {
+        "type": "string",
+        "maxLength": 10000,
+        "description": "The shopper's question, in natural language."
+       },
+       "context": {
+        "type": "object",
+        "description": "Optional buyer context, such as the shopper's country or language. Send only what the question needs.",
+        "additionalProperties": true,
+        "properties": {
+         "intent": {
+          "type": "string",
+          "description": "What the shopper is trying to do, when it adds to the question (e.g. \"returning a gift they received\")."
+         },
+         "address_country": {
+          "type": "string",
+          "description": "The buyer's country, e.g. \"US\"."
+         },
+         "address_region": {
+          "type": "string",
+          "description": "The buyer's state or region, e.g. \"CA\"."
+         },
+         "language": {
+          "type": "string",
+          "description": "The preferred language, e.g. \"en\"."
+         }
+        }
+       }
+      }
+     }
+    }
+   },
+   "annotations": {
+    "readOnlyHint": true,
+    "untrustedContentHint": true
+   },
+   "pagePath": "/",
+   "firstSeenAt": "2026-11-09T02:33:35.044Z",
+   "lastSeenAt": "2026-12-28T02:39:45.405Z",
+   "removedAt": null
+  },
+  {
+   "name": "browse_store",
+   "title": null,
+   "description": "Browse OR navigate to store collections. Set navigate=true whenever the user wants to be taken to a collection page in the browser (triggers: \"browse to\", \"go to\", \"show me\", \"open\", \"take me to\", \"navigate to\" a collection or category). With navigate=false (default), returns collection or product data without changing the page — use this only when the user is asking a question about the catalog, not asking to view it. Without a collection handle, returns one page of up to 50 collections in ID order and next_cursor. Each collection-discovery call makes one API request. Pass next_cursor back as cursor without a collection handle to continue; null means the list is exhausted. With a handle, returns products from that collection; use \"all\" for the all-products listing. Product paging is still limited to the first 250 products; collection continuation metadata is not returned for product pages. Does NOT add anything to the cart; use create_cart or update_cart for cart changes. Prefer this over search_catalog when the user names a category, collection, or wants to explore. With navigate=true this MOVES the browser to the collection page; the tool result confirms the destination, and no further navigation is needed to show it.",
+   "inputSchema": {
+    "type": "object",
+    "properties": {
+     "collection": {
+      "type": "string",
+      "description": "Collection handle to browse (e.g. \"best-sellers\", \"new-arrivals\"). Omit to list a page of collections. Use \"all\" for the all-products listing."
+     },
+     "cursor": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Opaque collection-discovery cursor from the previous browse_store next_cursor. Pass it unchanged to continue, or omit it for the first page. Only supported without a collection handle; omit page when discovering collections."
+     },
+     "navigate": {
+      "type": "boolean",
+      "description": "When true, navigate the browser to the collection page after loading data. Set true for user intents like \"browse to\", \"go to\", \"show me\", \"open\", \"take me to\" a collection. Requires a collection handle. Defaults to false."
+     },
+     "sort_by": {
+      "type": "string",
+      "description": "Product sort order. Options: best-selling (default), price-ascending, price-descending, title-ascending, title-descending, created-descending, created-ascending. Does not change collection-discovery order."
+     },
+     "page": {
+      "type": "integer",
+      "minimum": 1,
+      "description": "Product page number (default 1), only with a collection handle or collection \"all\". Omit for collection discovery and use cursor instead. Returns up to 30 products from a prefix capped at 250: page 9 returns at most 10, and page 10 onward is empty even when more products exist."
+     }
+    }
+   },
+   "annotations": {
+    "readOnlyHint": false,
+    "untrustedContentHint": true
+   },
+   "pagePath": "/",
+   "firstSeenAt": "2026-09-07T06:51:17.568Z",
+   "lastSeenAt": "2026-12-28T02:39:45.405Z",
+   "removedAt": null
+  },
+  {
+   "name": "cancel_cart",
+   "title": null,
+   "description": "Remove all items from the cart in one step. Use when the user wants to empty their cart or start over.",
+   "inputSchema": {
+    "type": "object",
+    "properties": {}
+   },
+   "annotations": {
+    "readOnlyHint": false
+   },
+   "pagePath": "/",
+   "firstSeenAt": "2026-09-07T06:51:17.568Z",
+   "lastSeenAt": "2026-12-28T02:39:45.405Z",
+   "removedAt": null
+  },
+  {
+   "name": "create_cart",
+   "title": null,
+   "description": "Create the shopper's cart with the given items, for a shopper whose cart has no items yet. It is the tool for a shopper asking to add or buy something when the cart is empty, and that request is all the authorization it needs. Each line item names a ProductVariant GID in item.id (variant_id from search_catalog or browse_store, or variants[].id from get_product for specific options) and a quantity; every item from one request fits in one call. When the cart already has items, nothing is created or changed: the result is that existing cart with an error message, and update_cart can extend it with its current lines plus the new ones. Returns the whole resulting cart, including its id and line ids. Repeating a call with the same items leaves the cart as it is.",
+   "inputSchema": {
+    "type": "object",
+    "required": [
+     "cart"
+    ],
+    "properties": {
+     "cart": {
+      "type": "object",
+      "required": [
+       "line_items"
+      ],
+      "properties": {
+       "line_items": {
+        "type": "array",
+        "description": "The items the new cart holds.",
+        "minItems": 1,
+        "maxItems": 100,
+        "items": {
+         "type": "object",
+         "required": [
+          "item",
+          "quantity"
+         ],
+         "properties": {
+          "item": {
+           "type": "object",
+           "required": [
+            "id"
+           ],
+           "properties": {
+            "id": {
+             "type": "string",
+             "description": "ProductVariant GID, e.g. \"gid://shopify/ProductVariant/123\": variant_id from search_catalog or browse_store, variants[].id from get_product, or line_items[].item.id from a cart result."
+            }
+           }
+          },
+          "quantity": {
+           "type": "integer",
+           "description": "How many of this item the line holds.",
+           "minimum": 1
+          }
+         }
+        }
+       }
+      }
+     }
+    }
+   },
+   "annotations": {
+    "readOnlyHint": false,
+    "idempotentHint": true,
+    "untrustedContentHint": true
+   },
+   "pagePath": "/",
+   "firstSeenAt": "2026-11-09T02:33:35.044Z",
+   "lastSeenAt": "2026-12-28T02:39:45.405Z",
+   "removedAt": null
+  },
+  {
+   "name": "get_cart",
+   "title": null,
+   "description": "Get the shopper's current cart: its id, every line (line id, product and variant titles, variant id, handle, URL, image, unit price, quantity, line price) and the totals. Everything needed to describe the cart to the user in natural language, without a follow-up get_product call per line. It is also where a change to an existing cart starts from: update_cart takes the cart's id and the complete set of lines the cart should hold, and create_cart applies only to a cart with no items. Works from any page.",
+   "inputSchema": {
+    "type": "object",
+    "properties": {}
+   },
+   "annotations": {
+    "readOnlyHint": true,
+    "untrustedContentHint": true
+   },
+   "pagePath": "/",
+   "firstSeenAt": "2026-09-07T06:51:17.568Z",
+   "lastSeenAt": "2026-12-28T02:39:45.405Z",
+   "removedAt": null
+  },
+  {
+   "name": "get_product",
+   "title": null,
+   "description": "Get product details, OR navigate the browser to the product page. Set catalog.navigate=true whenever the user wants to see/view the product in the browser (triggers: \"show me\", \"open\", \"view\", \"go to\", \"take me to\", \"navigate to\" a product). Set catalog.navigate=false (default) only when you need data (description, options, variants, prices, availability) to answer a question or to prepare a cart change — the browser stays on the current page. Defaults to the current page's product if no catalog.id is provided. Does NOT add anything to the cart; use create_cart or update_cart for that. To view a specific variant (color/size/etc.) in the browser, use show_variant instead — it accepts partial option selections like \"purple\" without needing every option. To add a specific variant to the cart, call get_product with catalog.selected_options to get its variant id. With catalog.navigate=true this MOVES the browser to the product page; the tool result confirms the destination, and no further navigation is needed to show it.",
+   "inputSchema": {
+    "type": "object",
+    "properties": {
+     "catalog": {
+      "type": "object",
+      "description": "Product detail parameters.",
+      "properties": {
+       "id": {
+        "type": "string",
+        "description": "Storefront API Product GID, product handle, or product URL path. Custom app product paths and Shopify standard /products/<handle> paths are supported. The id field from search_catalog or browse_store can be passed directly. If omitted, uses the current page's product."
+       },
+       "navigate": {
+        "type": "boolean",
+        "description": "When true, navigate the browser to the product page after fetching details. Set true for user intents like \"show me\", \"open\", \"view\", \"go to\", \"take me to\" a product. Defaults to false. If the user specified partial options (e.g. only a color), prefer show_variant with selected_options instead."
+       },
+       "selected_options": {
+        "type": "array",
+        "description": "Known product option selections to filter available_options and resolve a variant. Partial selections resolve automatically when exactly one available combination matches and availability is fully known. Use option names and values from search_catalog options or a prior get_product available_options entry; matching ignores case and surrounding whitespace.",
+        "items": {
+         "type": "object",
+         "properties": {
+          "name": {
+           "type": "string",
+           "description": "Option name, e.g. \"Size\" or \"Color\"."
+          },
+          "value": {
+           "type": "string",
+           "description": "Option value, e.g. \"160cm\" or \"Fiberglass\"."
+          }
+         },
+         "required": [
+          "name",
+          "value"
+         ]
+        }
+       }
+      }
+     }
+    }
+   },
+   "annotations": {
+    "readOnlyHint": false,
+    "untrustedContentHint": true
+   },
+   "pagePath": "/",
+   "firstSeenAt": "2026-09-07T06:51:17.568Z",
+   "lastSeenAt": "2026-12-28T02:39:45.405Z",
+   "removedAt": null
+  },
+  {
+   "name": "get_ucp_profile",
+   "title": null,
+   "description": "Get this store's Universal Commerce Protocol (UCP) profile, as served at /.well-known/ucp: the UCP version, the services the store offers with their endpoints (e.g. the store's UCP MCP server), its capabilities, and its payment handlers. Use it to discover how to continue a purchase with this store over UCP, or to check which platform operates the store. Read-only; works from any page.",
+   "inputSchema": {
+    "type": "object",
+    "properties": {}
+   },
+   "annotations": {
+    "readOnlyHint": true,
+    "untrustedContentHint": true
+   },
+   "pagePath": "/",
+   "firstSeenAt": "2026-11-04T05:15:05.525Z",
+   "lastSeenAt": "2026-12-28T02:39:45.405Z",
+   "removedAt": null
+  },
+  {
+   "name": "manage_orders",
+   "title": null,
+   "description": "Navigate to the customer's order history page. Use when the user asks about past orders, order status, tracking, or returns. The user will be prompted to log in if not already authenticated. This MOVES the browser to the order history page; the tool result confirms the destination, and no further navigation is needed to show it.",
+   "inputSchema": {
+    "type": "object",
+    "properties": {}
+   },
+   "annotations": {
+    "readOnlyHint": false
+   },
+   "pagePath": "/",
+   "firstSeenAt": "2026-09-07T06:51:17.568Z",
+   "lastSeenAt": "2026-12-28T02:39:45.405Z",
+   "removedAt": null
+  },
+  {
+   "name": "proceed_to_checkout",
+   "title": null,
+   "description": "Proceed to checkout. Verifies the cart is not empty, then MOVES the browser to the checkout page. The tool result confirms the destination, and no further navigation is needed to show it.",
+   "inputSchema": {
+    "type": "object",
+    "properties": {}
+   },
+   "annotations": {
+    "readOnlyHint": false
+   },
+   "pagePath": "/",
+   "firstSeenAt": "2026-09-07T06:51:17.568Z",
+   "lastSeenAt": "2026-12-28T02:39:45.405Z",
+   "removedAt": null
+  },
+  {
+   "name": "search_catalog",
+   "title": null,
+   "description": "Search the store catalog for products, collections, articles, and pages. Does NOT add anything to the cart; use create_cart or update_cart for cart changes. Available products include the selected or first available variant_id and its variant_price. If the user asks for a specific product variant, call get_product after search_catalog to get that variant's id, or use show_variant to display it.",
+   "inputSchema": {
+    "type": "object",
+    "required": [
+     "catalog"
+    ],
+    "properties": {
+     "catalog": {
+      "type": "object",
+      "required": [
+       "query"
+      ],
+      "properties": {
+       "query": {
+        "type": "string",
+        "description": "Search query string."
+       },
+       "pagination": {
+        "type": "object",
+        "properties": {
+         "limit": {
+          "type": "integer",
+          "description": "Max results per type (1-10). Defaults to 5.",
+          "default": 5,
+          "minimum": 1,
+          "maximum": 10
+         }
+        }
+       }
+      }
+     }
+    }
+   },
+   "annotations": {
+    "readOnlyHint": true,
+    "untrustedContentHint": true
+   },
+   "pagePath": "/",
+   "firstSeenAt": "2026-09-07T06:51:17.568Z",
+   "lastSeenAt": "2026-12-28T02:39:45.405Z",
+   "removedAt": null
+  },
+  {
+   "name": "search_shop_policies_and_faqs",
+   "title": null,
+   "description": "Used to get facts about the store's policies, FAQ, or contact details.\nWhen the question is about specific policy kinds, set policy_types to those kinds; leave it unset for general FAQ questions.\nSome examples of questions you can ask are:\n  - What is your return policy? (policy_types: [\"refund\"])\n  - What is your shipping policy? (policy_types: [\"shipping\"])\n  - What is your phone number? (policy_types: [\"contact\"])\n  - What are your hours of operation? (policy_types: [\"contact\"])\n  - Do you offer gift wrapping? (general FAQ, no specific policy kind — leave policy_types unset)\n",
+   "inputSchema": {
+    "type": "object",
+    "properties": {
+     "query": {
+      "type": "string",
+      "description": "A natural language query. Searches FAQ pages and articles, and routes policies by keyword when policy_types is omitted."
+     },
+     "policy_types": {
+      "type": "array",
+      "description": "Policy kinds to fetch, chosen from the user's question — e.g. [\"refund\"] for returns/exchanges, [\"contact\"] for phone/hours/address. Include every kind the question touches. Omit when no specific policy is relevant (e.g. a general FAQ question).",
+      "items": {
+       "type": "string",
+       "enum": [
+        "refund",
+        "shipping",
+        "privacy",
+        "terms_of_service",
+        "terms_of_sale",
+        "subscription",
+        "legal_notice",
+        "contact"
+       ]
+      }
+     }
+    },
+    "required": [
+     "query"
+    ]
+   },
+   "annotations": {
+    "readOnlyHint": true,
+    "untrustedContentHint": true
+   },
+   "pagePath": "/",
+   "firstSeenAt": "2026-09-07T06:51:17.568Z",
+   "lastSeenAt": "2026-11-04T05:15:05.525Z",
+   "removedAt": "2026-11-09T02:33:35.044Z"
+  },
+  {
+   "name": "show_variant",
+   "title": null,
+   "description": "Navigate the browser to a product page, with a specific variant OR a partial option filter selected. Use for view intents: \"show me\", \"open\", \"view\", \"go to\", \"take me to\" a specific product configuration. Accepts EITHER variant_id (fully specified variant) OR selected_options (partial, e.g. only Color=Purple) — with partial options the first matching available variant is picked automatically, so DO NOT ask the user for missing options when their intent is to view. Does NOT add anything to the cart; use create_cart or update_cart for cart changes. For cart operations you still need a full variant_id — call get_product with the full option combination first. This MOVES the browser to the exact variant page with the variant pre-selected; the tool result confirms the destination, and no further navigation is needed to show it.",
+   "inputSchema": {
+    "type": "object",
+    "required": [
+     "catalog"
+    ],
+    "properties": {
+     "catalog": {
+      "type": "object",
+      "description": "Provide EITHER variant_id OR selected_options. Handle is required unless the user is already on the product page.",
+      "properties": {
+       "handle": {
+        "type": "string",
+        "description": "Product handle. If omitted, uses the current product page's handle."
+       },
+       "variant_id": {
+        "type": [
+         "string",
+         "number"
+        ],
+        "description": "ProductVariant ID from get_product variants[].id, e.g. \"gid://shopify/ProductVariant/123\", or the numeric variant ID. Use when the user picked a specific fully-specified variant. Omit when using selected_options."
+       },
+       "selected_options": {
+        "type": "array",
+        "description": "Partial (or full) option selections, e.g. [{\"name\":\"Color\",\"value\":\"Purple\"}]. Use when the user names some options but not all (e.g. \"show me the purple shoe\" — pass only Color). The first matching available variant will be selected automatically. Use exact option names and values from get_product available_options or search_catalog options.",
+        "items": {
+         "type": "object",
+         "properties": {
+          "name": {
+           "type": "string"
+          },
+          "value": {
+           "type": "string"
+          }
+         }
+        }
+       }
+      }
+     }
+    }
+   },
+   "annotations": {
+    "readOnlyHint": false,
+    "untrustedContentHint": true
+   },
+   "pagePath": "/",
+   "firstSeenAt": "2026-09-07T06:51:17.568Z",
+   "lastSeenAt": "2026-12-28T02:39:45.405Z",
+   "removedAt": null
+  },
+  {
+   "name": "update_cart",
+   "title": null,
+   "description": "Set the shopper's cart to exactly the given line items. This is a full replacement, not a patch: afterwards the cart holds these lines and only these.\n- A listed line with its line_items[].id keeps its place and is set to the given quantity, which is absolute (2 means 2, not 2 more).\n- A listed item without a line id is added, or, when that variant is already on one line of the cart, sets that line's quantity.\n- A line in the cart that is not listed is removed.\nIt takes the cart's lines as most recently returned by get_cart, create_cart or update_cart. When the cart has changed since then (for example, the shopper edited it on the page, or a new cart replaced it), or an id is given that is not the shopper's current cart, nothing changes and the result is the current cart with an error message. Since the outcome depends only on the lines sent, repeating a call leaves the cart as it is. An empty line_items list empties the cart; leaving line_items out leaves the lines as they are. Returns the whole resulting cart, including its line ids, and messages about the call.",
+   "inputSchema": {
+    "type": "object",
+    "required": [
+     "cart"
+    ],
+    "properties": {
+     "id": {
+      "type": "string",
+      "description": "Optional: the page has one cart, the shopper's, and update_cart always acts on it. When given (the id from a cart result), it is compared with the current cart, and a mismatch changes nothing."
+     },
+     "cart": {
+      "type": "object",
+      "properties": {
+       "line_items": {
+        "type": "array",
+        "description": "The complete set of lines the cart holds afterwards. Empty empties the cart; absent leaves the lines as they are.",
+        "maxItems": 100,
+        "items": {
+         "type": "object",
+         "required": [
+          "item",
+          "quantity"
+         ],
+         "properties": {
+          "id": {
+           "type": "string",
+           "description": "Existing cart line id (line_items[].id from a cart result). Absent for an item that is not in the cart yet."
+          },
+          "item": {
+           "type": "object",
+           "required": [
+            "id"
+           ],
+           "properties": {
+            "id": {
+             "type": "string",
+             "description": "ProductVariant GID, e.g. \"gid://shopify/ProductVariant/123\": variant_id from search_catalog or browse_store, variants[].id from get_product, or line_items[].item.id from a cart result."
+            }
+           }
+          },
+          "quantity": {
+           "type": "integer",
+           "description": "How many of this item the line holds.",
+           "minimum": 1
+          }
+         }
+        }
+       }
+      }
+     }
+    }
+   },
+   "annotations": {
+    "readOnlyHint": false,
+    "idempotentHint": true,
+    "untrustedContentHint": true
+   },
+   "pagePath": "/",
+   "firstSeenAt": "2026-09-07T06:51:17.568Z",
+   "lastSeenAt": "2026-12-28T02:39:45.405Z",
+   "removedAt": null
+  },
+  {
+   "name": "update_cart_lines",
+   "title": null,
+   "description": "Change the quantity of items already in the cart, or remove them. Every change here addresses an existing cart line by its id, so call get_cart first unless you already have line_items[].id from an earlier get_cart in this conversation. Pass the ABSOLUTE target quantity, not a delta — quantity 2 means the line ends up at 2 regardless of what it was. Use quantity 0 to remove the line entirely. Batch every change for ONE request into a SINGLE call — line_items accepts up to 10 entries; do NOT call update_cart_lines once per line. Batching applies WITHIN a single request: each new thing the user asks for later is its own call. This tool cannot add new merchandise. To add something not already in the cart, use add_to_cart. To empty the whole cart at once, use cancel_cart.",
+   "inputSchema": {
+    "type": "object",
+    "required": [
+     "cart"
+    ],
+    "properties": {
+     "cart": {
+      "type": "object",
+      "required": [
+       "line_items"
+      ],
+      "properties": {
+       "line_items": {
+        "type": "array",
+        "description": "Existing cart lines to update or remove (1-10).",
+        "minItems": 1,
+        "maxItems": 10,
+        "items": {
+         "type": "object",
+         "required": [
+          "id",
+          "quantity"
+         ],
+         "properties": {
+          "id": {
+           "type": "string",
+           "description": "Existing cart line id from get_cart line_items[].id. Required — this tool cannot resolve products by name."
+          },
+          "quantity": {
+           "type": "integer",
+           "description": "Absolute target quantity for this line (not a delta). 0 removes the line.",
+           "minimum": 0
+          }
+         }
+        }
+       }
+      }
+     }
+    }
+   },
+   "annotations": {
+    "readOnlyHint": false,
+    "untrustedContentHint": true
+   },
+   "pagePath": "/",
+   "firstSeenAt": "2026-11-04T05:15:05.525Z",
+   "lastSeenAt": "2026-11-04T05:15:05.525Z",
+   "removedAt": "2026-11-09T02:33:35.044Z"
+  }
+ ]
+}

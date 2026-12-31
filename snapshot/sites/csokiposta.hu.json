@@ -1,0 +1,125 @@
+{
+ "host": "csokiposta.hu",
+ "url": "https://csokiposta.hu/",
+ "title": "A csoki úton! | Csokiposta",
+ "description": "Fedezd fel a csokoládék és édességek széles választékát! Prémium minőségtől a kedvező árakig - minden ízlésnek és alkalomra. Gyors szállítás, megbízható kiszolgálás.",
+ "status": "live",
+ "kind": "custom",
+ "platform": [],
+ "lang": null,
+ "surface": "document.modelContext",
+ "api": "registerTool",
+ "toolCount": 5,
+ "firstHitAt": "2026-11-09T08:34:54.250Z",
+ "lastHitAt": "2026-12-28T02:39:45.405Z",
+ "lastProbeAt": "2026-12-28T02:39:45.405Z",
+ "source": "crawl",
+ "tools": [
+  {
+   "name": "getCart",
+   "title": "Kosár megtekintése",
+   "description": "Show the shopper's cart: items with quantity and line total, the subtotal, and how much more is needed for free shipping (amounts in HUF). cart is null while the cart is empty.",
+   "inputSchema": {
+    "type": "object",
+    "properties": {}
+   },
+   "annotations": {
+    "readOnlyHint": true
+   },
+   "pagePath": "/",
+   "firstSeenAt": "2026-11-09T08:34:54.250Z",
+   "lastSeenAt": "2026-12-28T02:39:45.405Z",
+   "removedAt": null
+  },
+  {
+   "name": "getProductDetails",
+   "title": "Termék részletei",
+   "description": "Get one product's page as Markdown: description, price, availability, ingredients and allergens where the shop lists them. Takes a handle from searchProducts.",
+   "inputSchema": {
+    "type": "object",
+    "properties": {
+     "handle": {
+      "type": "string",
+      "description": "The product's handle from searchProducts (e.g. \"banankremes-szaloncukor\"), or its URL."
+     }
+    },
+    "required": [
+     "handle"
+    ]
+   },
+   "annotations": {
+    "readOnlyHint": true
+   },
+   "pagePath": "/",
+   "firstSeenAt": "2026-11-09T08:34:54.250Z",
+   "lastSeenAt": "2026-12-28T02:39:45.405Z",
+   "removedAt": null
+  },
+  {
+   "name": "openCheckout",
+   "title": "Tovább a pénztárhoz",
+   "description": "Open the checkout page. This only navigates: the shopper fills in the delivery details and places and pays for the order themselves. An empty cart lands on the cart page instead.",
+   "inputSchema": {
+    "type": "object",
+    "properties": {}
+   },
+   "annotations": {
+    "readOnlyHint": false,
+    "consequentialHint": false
+   },
+   "pagePath": "/",
+   "firstSeenAt": "2026-11-09T08:34:54.250Z",
+   "lastSeenAt": "2026-12-28T02:39:45.405Z",
+   "removedAt": null
+  },
+  {
+   "name": "openProductPage",
+   "title": "Termék megnyitása",
+   "description": "Open a product's page in this tab, so the shopper sees it and addCurrentProductToCart becomes available.",
+   "inputSchema": {
+    "type": "object",
+    "properties": {
+     "handle": {
+      "type": "string",
+      "description": "The product's handle from searchProducts (e.g. \"banankremes-szaloncukor\"), or its URL."
+     }
+    },
+    "required": [
+     "handle"
+    ]
+   },
+   "annotations": {
+    "readOnlyHint": false,
+    "consequentialHint": false
+   },
+   "pagePath": "/",
+   "firstSeenAt": "2026-11-09T08:34:54.250Z",
+   "lastSeenAt": "2026-12-28T02:39:45.405Z",
+   "removedAt": null
+  },
+  {
+   "name": "searchProducts",
+   "title": "Termékek keresése",
+   "description": "Search the Csokiposta sweets shop (Hungarian chocolates, szaloncukor, pralines). Returns up to 20 products with name, handle, price in HUF, a sold-out flag and the product URL. Product names are Hungarian, so Hungarian search words work best.",
+   "inputSchema": {
+    "type": "object",
+    "properties": {
+     "query": {
+      "type": "string",
+      "description": "A flavour, product name or kind of sweet, ideally in Hungarian (e.g. \"szaloncukor\", \"étcsokoládé\")."
+     }
+    },
+    "required": [
+     "query"
+    ]
+   },
+   "annotations": {
+    "readOnlyHint": true
+   },
+   "pagePath": "/",
+   "firstSeenAt": "2026-11-09T08:34:54.250Z",
+   "lastSeenAt": "2026-12-28T02:39:45.405Z",
+   "removedAt": null
+  }
+ ]
+}

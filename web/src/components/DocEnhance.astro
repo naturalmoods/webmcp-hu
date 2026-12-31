@@ -1,0 +1,72 @@
+---
+// Dokumentációs oldalak kiegészítése JavaScripttel: a tartalomjegyzékben az éppen olvasott
+// szakasz kap aria-current jelölést, a kódblokkok mellé Másolás gomb kerül. JS nélkül
+// a tartalomjegyzék sima horgonylista, a kód kijelölhető marad.
+---
+<script>
+  const links = [...document.querySelectorAll<HTMLAnchorElement>('.doc-toc a[href^="#"]')];
+  const sections = links.map((a) => document.getElementById(a.hash.slice(1))).filter((el): el is HTMLElement => !!el);
+  const mark = (id: string) => {
+    for (const a of links) {
+      if (a.hash === `#${id}`) a.setAttribute('aria-current', 'location');
+      else a.removeAttribute('aria-current');
+    }
+  };
+  // Az a szakasz az aktuális, amelynek a címe utoljára ért be az ablak felső harmadába.
+  const update = () => {
+    const passed = sections.filter((s) => s.getBoundingClientRect().top <= innerHeight * 0.3);
+    const atEnd = innerHeight + scrollY >= document.documentElement.scrollHeight - 2;
+    const current = atEnd ? sections.at(-1) : passed.at(-1) ?? sections[0];
+    if (current) mark(current.id);
+  };
+  // Kattintáskor a választott pont legyen kijelölve akkor is, ha a szakasz az oldal alján nem tud
+  // felérni; a görgetés végéig a figyelés szünetel.
+  let holding = false;
+  let holdTimer: ReturnType<typeof setTimeout> | undefined;
+  const release = () => {
+    holding = false;
+    clearTimeout(holdTimer);
+    removeEventListener('scrollend', release);
+  };
+  for (const a of links) a.addEventListener('click', () => {
+    mark(a.hash.slice(1));
+    release();
+    holding = true;
+    addEventListener('scrollend', release, { once: true });
+    holdTimer = setTimeout(release, 1200);
+  });
+  if (sections.length) {
+    addEventListener('scroll', () => { if (!holding) update(); }, { passive: true });
+    update();
+  }
+
+  const announcer = document.createElement('span');
+  announcer.className = 'sr-only';
+  announcer.setAttribute('aria-live', 'polite');
+  announcer.setAttribute('aria-atomic', 'true');
+  document.querySelector('.doc')?.append(announcer);
+
+  for (const pre of document.querySelectorAll<HTMLPreElement>('.doc pre')) {
+    const button = document.createElement('button');
+    button.type = 'button';
+    button.className = 'copy-code';
+    button.textContent = 'Másolás';
+    let copyTimer: ReturnType<typeof setTimeout> | undefined;
+    button.addEventListener('click', async () => {
+      clearTimeout(copyTimer);
+      try {
+        await navigator.clipboard.writeText((pre.querySelector('code') ?? pre).textContent!.trim());
+        button.textContent = 'Másolva';
+        announcer.textContent = 'Kód vágólapra másolva.';
+      } catch {
+        button.textContent = 'Nem sikerült';
+        announcer.textContent = 'A kód másolása nem sikerült.';
+      }
+      copyTimer = setTimeout(() => { button.textContent = 'Másolás'; }, 1600);
+    });
+    const wrapper = document.createElement('div');
+    wrapper.className = 'code-block';
+    pre.replaceWith(wrapper);
+    wrapper.append(pre, button);
+  }
+</script>

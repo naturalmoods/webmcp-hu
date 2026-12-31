@@ -1,0 +1,65 @@
+{
+ "status": "live",
+ "kind": "platform-adapter",
+ "platform": [
+  "shopify"
+ ],
+ "lang": "hu",
+ "surface": "document.modelContext",
+ "api": "registerTool",
+ "source": "crawl",
+ "firstHitAt": "2026-09-01T10:00:00.000Z",
+ "lastHitAt": "2026-09-05T10:00:00.000Z",
+ "lastProbeAt": "2026-09-05T10:00:00.000Z",
+ "host": "teljes.example",
+ "url": "https://teljes.example/",
+ "title": "Teljes Példa Webáruház",
+ "description": "Minden mezője megvan.",
+ "toolCount": 2,
+ "tools": [
+  {
+   "name": "get_product",
+   "title": null,
+   "description": "A get_product tool leírása.",
+   "inputSchema": {
+    "type": "object",
+    "properties": {
+     "q": {
+      "type": "string",
+      "description": "keresés"
+     }
+    },
+    "required": [
+     "q"
+    ]
+   },
+   "annotations": null,
+   "pagePath": "/",
+   "firstSeenAt": "2026-09-01T10:00:00.000Z",
+   "lastSeenAt": "2026-09-05T10:00:00.000Z",
+   "removedAt": null
+  },
+  {
+   "name": "browse_store",
+   "title": null,
+   "description": "A browse_store tool leírása.",
+   "inputSchema": {
+    "type": "object",
+    "properties": {
+     "q": {
+      "type": "string",
+      "description": "keresés"
+     }
+    },
+    "required": [
+     "q"
+    ]
+   },
+   "annotations": null,
+   "pagePath": "/",
+   "firstSeenAt": "2026-09-01T10:00:00.000Z",
+   "lastSeenAt": "2026-09-05T10:00:00.000Z",
+   "removedAt": null
+  }
+ ]
+}

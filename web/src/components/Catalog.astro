@@ -1,0 +1,326 @@
+---
+import { publishedSites, catalogStats, displayName, websiteTypeLabel } from '../lib/catalog';
+import iconFiles from '../data/site-icon-files.json';
+import { mcplistBase } from '../lib/mcplist';
+
+interface Props { home?: boolean }
+const { home = false } = Astro.props;
+const platformNames: Record<string, string> = { shopify: 'Shopify', wordpress: 'WordPress', woocommerce: 'WooCommerce' };
+const sites = publishedSites().map((s) => ({
+  ...s,
+  // Nem lehet üres: a „Minden platform” opció értéke az üres szöveg.
+  platformKey: s.measured.platform.join('+') || 'nincs',
+  platformLabel: s.measured.platform.map((p) => platformNames[p] ?? p).join(' + '),
+}));
+const stats = catalogStats();
+// Helyben tárolt webhelyikon (scripts/fetch-site-icons.mjs); ahol nincs, a név kezdőbetűje áll a helyén.
+const icons: Record<string, string> = iconFiles;
+const iconOf = (s: (typeof sites)[number]): string | undefined => [s.host, ...s.aliases].map((h) => icons[h]).find(Boolean);
+const initialOf = (name: string): string => name.replace(/^www\./, '').charAt(0).toLocaleUpperCase('hu');
+// Oldalváltáskor a logó a katalógusból az adatlap fejlécébe úszik (ugyanez a név ott is).
+const logoTransition = (host: string): string => `view-transition-name: logo-${host.replaceAll('.', '\\.')}`;
+const groups = [...new Set(sites.map((s) => s.platformKey))].map((key, i) => {
+  const members = sites.filter((s) => s.platformKey === key);
+  return {
+    key, id: `platform-${i}`, label: members[0]!.platformLabel || 'Nem azonosított platform', count: members.length,
+    common: members[0]!.capabilities.map((c) => c.label).filter((label) => members.every((s) => s.capabilities.some((c) => c.label === label))),
+  };
+});
+const normalize = (s: string): string => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/\s+/g, ' ').trim();
+const searchIndex = (s: (typeof sites)[number]): string => normalize([
+  displayName(s), s.host, ...s.aliases, s.curated.description, s.curated.category,
+  websiteTypeLabel(s), s.platformLabel, ...s.capabilities.map((c) => c.label),
+].filter(Boolean).join(' '));
+// Platformszűrő: a legtöbb oldalt számláló platform elöl.
+const motors = [...groups].sort((a, b) => b.count - a.count || a.label.localeCompare(b.label, 'hu'));
+// A legnagyobb platformcsoport közös képességkészlete az „alapcsomag”. A sorban csak az ettől
+// eltérő platform és képességlista látszik, hogy ne ismételjük ugyanazt minden sorban.
+const base = motors[0];
+const baseCaps = new Set(base?.common);
+const isBase = (s: (typeof sites)[number]): boolean => !!base && s.platformKey === base.key
+  && s.capabilities.length === baseCaps.size && s.capabilities.every((c) => baseCaps.has(c.label));
+
+// A szűrés CSS-ben fut. Minden szűrőértékhez egy szabály: JS-sel a konténer data-*
+// attribútuma kapcsolja (így a váltás View Transitionbe csomagolható), JS nélkül
+// közvetlenül a vezérlő :checked állapota (:has).
+const str = JSON.stringify;
+const filterRules: { js: string; noJs: string; row: string }[] = [
+  ...stats.categories.map(({ category: c }) => ({ js: `[data-category=${str(c)}]`, noJs: `#katalogus-kategoria input[value=${str(c)}]:checked`, row: `:not([data-row-category=${str(c)}])` })),
+  ...motors.map((g) => ({ js: `[data-motor=${str(g.key)}]`, noJs: `#katalogus-motor option[value=${str(g.key)}]:checked`, row: `:not([data-platform=${str(g.key)}])` })),
+];
+const filterCss = filterRules.map((r) => `.catalog${r.js} .site-row${r.row}{display:none}`).join('\n')
+  + `\n@media (scripting: none){\n${filterRules.map((r) => `.catalog:has(${r.noJs}) .site-row${r.row}{display:none}`).join('\n')}\n}`;
+---
+<style is:inline set:html={filterCss}></style>
+<style is:inline id="katalogus-kereses-szabaly"></style>
+<section class:list={['catalog', { 'catalog-home': home }]} aria-label="Weboldalak katalógusa">
+  {home && <h2 class="sr-only">Weboldalak</h2>}
+  <form id="katalogus-szurok">
+  {/* Fölül a találatszám (mellette a törlés, ha van szűrő), alatta a kereső és a rendezés. A mező előtt
+      nagyító áll; a felirat szövege képernyőolvasónak szól. */}
+  <div class="catalog-toolbar">
+    <p class="catalog-count"><span id="katalogus-talalat" class="tnum needs-js">{stats.sites} oldal</span><span id="katalogus-talalat-bejelentes" class="sr-only" aria-live="polite" aria-atomic="true"></span><button id="katalogus-torles" type="reset">Szűrők törlése</button></p>
+    <div class="catalog-search-area needs-js" role="search">
+      <label for="katalogus-kereso" class="catalog-label"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7" /><path d="m20 20-4-4" /></svg><span class="sr-only">Keresés a katalógusban</span></label>
+      <input id="katalogus-kereso" class="catalog-search" type="search" autocomplete="off" placeholder="Név, domain vagy téma…" aria-keyshortcuts="F" />
+    </div>
+    <label class="catalog-sort needs-js"><span class="sr-only">Rendezés</span><select id="katalogus-sorrend"><option value="name">Név: A–Z</option><option value="name-desc">Név: Z–A</option><option value="capabilities">Észlelt képességek száma</option><option value="platform">Platform szerint</option></select></label>
+  </div>
+  <details id="katalogus-temakorok" class="catalog-topics" open>
+    <summary><span id="temakor-valasztas">Témakörök</span><span class="topics-show">Mutat</span><span class="topics-hide">Elrejt</span></summary>
+    {/* Telefonon még a tartalom beolvasása előtt zárjuk be: a lenti modulszkript már késő, a témakörök
+        látható összecsukódása elmozdítja az egész katalógust. */}
+    <script is:inline>if (matchMedia('(max-width: 640px)').matches) document.currentScript.parentElement.open = false;</script>
+    <fieldset id="katalogus-kategoria" class="catalog-cats">
+      <legend class="sr-only">Témakör</legend>
+      <label data-category=""><input type="radio" name="category" value="" class="sr-only" checked />Mind <span class="filter-count">{stats.sites}</span></label>
+      {stats.categories.map((c) => <label data-category={c.category}><input type="radio" name="category" value={c.category} class="sr-only" />{c.category} <span class="filter-count">{c.count}</span></label>)}
+    </fieldset>
+  </details>
+  {/* Platformszűrő legördülőként a rendezés mellett: ma szinte minden oldal Shopify, de több
+      platformnál ugyanígy bővül. JS nélkül is szűr (CSS :has az option:checked-re). */}
+  <label class="catalog-platform"><span class="sr-only">Platform</span><select id="katalogus-motor" name="motor"><option value="">Minden platform</option>{motors.map((g) => <option value={g.key}>{g.label} ({g.count})</option>)}</select></label>
+  </form>
+  <noscript><p>JavaScript nélkül a témakör- és platformszűrő működik; a szöveges kereséshez és a rendezéshez JavaScript kell.</p></noscript>
+  <ul id="katalogus-lista">
+    {groups.map((g) => (
+      <li class="platform-section" data-section-platform={g.key} hidden>
+        {/* A szekció konténerként korlátozza a ragadós csoportcímet, így görgetéskor nem csúsznak egymásra. */}
+        <div id={g.id} class="platform-group" data-group-platform={g.key} style={`view-transition-name: ${g.id}`} hidden>
+          <h2>{g.label} <span class="platform-total">{g.count} oldal</span></h2>
+        </div>
+        <div id={`${g.id}-megjegyzes`} class="platform-note" data-note-platform={g.key} style={`view-transition-name: ${g.id}-megjegyzes`} hidden>
+          <p id={`${g.id}-capabilities`} class="platform-capabilities">
+            {g.common.length > 0 ? <>Közös észlelt képességek: {g.common.join(', ')}</> : 'Nincs minden oldalon közös észlelt képesség.'}
+          </p>
+        </div>
+        <ul class="platform-items"></ul>
+      </li>
+    ))}
+    {sites.map((s, i) => {
+      return <li class="site-row" style={`view-transition-name: site-${i}`} data-row-category={s.curated.category} data-capability-count={s.capabilities.length} data-platform={s.platformKey} data-host={s.host} data-index={searchIndex(s)}>
+        <a href={`/info/${s.host}/`} class="site-link">
+          <div class="site-name"><span class="site-logo" aria-hidden="true" style={logoTransition(s.host)}>{iconOf(s) ? <img src={iconOf(s)} alt="" width="28" height="28" loading="lazy" decoding="async" /> : initialOf(displayName(s))}</span><div class="site-title"><h3>{displayName(s)}</h3><div class="site-identifiers"><span class="site-domain">{s.host}</span>{s.platformLabel && s.platformKey !== base?.key && <span class="site-platform">{s.platformLabel}</span>}</div></div></div>
+          <div class="site-summary">
+            <p class="site-description">{s.measured.status === 'gone' && 'A legutóbbi mérésnél már nem volt rajta eszköz. '}{s.curated.description}</p>
+            {base && isBase(s) ? <p class="sr-only">{base.label}-alapcsomag: {base.common.join(', ')}</p> : <p class="site-capabilities"><span class="sr-only">Észlelt képességek: </span>{s.capabilities.slice(0, 3).map((c) => c.label).join(' · ')}{s.capabilities.length > 3 && <> · +{s.capabilities.length - 3}<span class="sr-only"> további képesség</span></>}</p>}
+          </div>
+          <div class="site-meta">
+            {s.curated.category && <span class="site-category">{s.curated.category}</span>}
+            {s.measured.status !== 'live' && <span class="site-status status-unconfirmed">Nem igazolt</span>}
+          </div>
+        </a>
+      </li>;
+    })}
+  </ul>
+  <p id="katalogus-nincs" hidden class="catalog-empty">Nincs találat. Módosítsd a keresést vagy <button id="katalogus-ures-torles" type="reset" form="katalogus-szurok">töröld a szűrőket</button>. <a href="/bekuldes/">Ajánlj oldalt</a>.{mcplistBase && <> Szolgáltatást kapcsolnál az AI asszisztensedhez? Nézd meg az <span class="whitespace-nowrap"><a href={mcplistBase}>mcplist.hu</a>-n</span>.</>}</p>
+  {home && <p class="catalog-suggest">Van WebMCP-s oldalad, vagy ismersz egyet, ami hiányzik innen? <a href="/bekuldes/">Jelentsd be</a></p>}
+</section>
+
+<script>
+  import { huFrom } from '../lib/hu';
+  const catalog = document.querySelector<HTMLElement>('.catalog');
+  const form = document.querySelector<HTMLFormElement>('#katalogus-szurok');
+  const searchRule = document.querySelector<HTMLStyleElement>('#katalogus-kereses-szabaly');
+  const rows = [...document.querySelectorAll<HTMLElement>('#katalogus-lista .site-row')];
+  const sections = [...document.querySelectorAll<HTMLElement>('#katalogus-lista .platform-section')];
+  const list = document.querySelector<HTMLElement>('#katalogus-lista');
+  const search = document.querySelector<HTMLInputElement>('#katalogus-kereso');
+  const radios = [...document.querySelectorAll<HTMLInputElement>('#katalogus-kategoria input')];
+  const motor = document.querySelector<HTMLSelectElement>('#katalogus-motor');
+  const check = (group: HTMLInputElement[], value: string | null) => {
+    const wanted = group.find((r) => r.value === value) ?? group[0];
+    if (wanted) wanted.checked = true;
+  };
+  const topics = document.querySelector<HTMLDetailsElement>('#katalogus-temakorok');
+  const topicLabel = document.querySelector('#temakor-valasztas');
+  const sort = document.querySelector<HTMLSelectElement>('#katalogus-sorrend');
+  const counter = document.querySelector('#katalogus-talalat');
+  const liveAnnouncer = document.querySelector('#katalogus-talalat-bejelentes');
+  let announceTimer: ReturnType<typeof setTimeout> | undefined;
+  let initialized = false;
+  const empty = document.querySelector<HTMLElement>('#katalogus-nincs');
+  const compactTopics = matchMedia('(max-width: 640px)');
+  const setTopics = () => {
+    if (topics) topics.open = !compactTopics.matches;
+  };
+  setTopics();
+  compactTopics.addEventListener('change', setTopics);
+  const collator = new Intl.Collator('hu', { sensitivity: 'base', numeric: true });
+  const normalize = (s: string): string => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/\s+/g, ' ').trim();
+  const category = (): string => radios.find((r) => r.checked)?.value ?? '';
+  const setData = (name: string, value = '') => value ? catalog?.setAttribute(`data-${name}`, value) : catalog?.removeAttribute(`data-${name}`);
+  const visible = (row: HTMLElement): boolean => row.checkVisibility();
+  // Váltás animálva, ha a böngésző tudja és a felhasználó nem kért kevesebb mozgást.
+  const transition = (update: () => void) => {
+    if (!document.startViewTransition || matchMedia('(prefers-reduced-motion: reduce)').matches) update();
+    else document.startViewTransition(update);
+  };
+  function updateGroups() {
+    const grouped = sort?.value === 'platform';
+    list?.classList.toggle('is-grouped', grouped);
+    for (const section of sections) {
+      const platform = section.dataset.sectionPlatform;
+      const group = section.querySelector<HTMLElement>('.platform-group');
+      const note = section.querySelector<HTMLElement>('.platform-note');
+      const members = rows.filter((r) => r.dataset.platform === platform);
+      // Szűréskor előbb láthatóvá kell tenni a szekciót, hogy a benne lévő sorok checkVisibility()-je pontos legyen.
+      section.hidden = !grouped;
+      const shown = members.filter(visible).length;
+      const hideSection = !grouped || shown === 0;
+      section.hidden = hideSection;
+      if (group) group.hidden = hideSection;
+      if (note) note.hidden = hideSection;
+      const count = group?.querySelector('.platform-total');
+      if (count) count.textContent = `${shown} oldal`;
+      for (const row of members) {
+        const link = row.querySelector('a');
+        if (grouped && group) link?.setAttribute('aria-describedby', `${group.id}-capabilities`);
+        else link?.removeAttribute('aria-describedby');
+      }
+    }
+  }
+  function restoreState() {
+    const params = new URLSearchParams(location.search);
+    if (search) search.value = params.get('q') ?? '';
+    check(radios, params.get('category'));
+    // A régi „=kulcs” (csak ez) linkek is működnek; a régi kizárás („-kulcs”) nincs már, az „Mind” lesz.
+    const wantedMotor = params.get('motor')?.replace(/^=/, '') ?? '';
+    if (motor) motor.value = [...motor.options].some((option) => option.value === wantedMotor) ? wantedMotor : '';
+    if (sort) sort.value = [...sort.options].some((option) => option.value === params.get('sort'))
+      ? params.get('sort')! : sort.options[0]!.value;
+  }
+  function saveState() {
+    const url = new URL(location.href);
+    for (const [key, value] of [
+      ['q', search?.value.trim()], ['category', category()], ['motor', motor?.value],
+      ['sort', sort?.value === 'name' ? '' : sort?.value],
+    ] as const) {
+      if (value) url.searchParams.set(key, value);
+      else url.searchParams.delete(key);
+    }
+    // A megszűnt képességszűrő régi paramétere eltűnik a címből.
+    url.searchParams.delete('capability');
+    history.replaceState(history.state, '', url);
+    const hasState = ['q', 'category', 'motor', 'sort'].some((key) => url.searchParams.has(key));
+    const suffix = hasState ? `?${new URLSearchParams({ catalog: url.pathname + url.search })}` : '';
+    for (const row of rows) row.querySelector('a')?.setAttribute('href', `/info/${row.dataset.host}/${suffix}`);
+  }
+  // A keresett szavak kiemelése a névben, a domainben és a leírásban (CSS Custom Highlight API,
+  // a DOM változatlan marad). Ahol a böngésző nem ismeri, nincs kiemelés, a találat ugyanúgy látszik.
+  // Ékezet nélkül egyeztetünk, mint a szűrés: minden eredeti karakterhez feljegyezzük a helyét.
+  const highlightTargets = (CSS as { highlights?: Map<string, unknown> }).highlights
+    ? rows.flatMap((row) => [...row.querySelectorAll('h3, .site-domain, .site-description')]).flatMap((el) => {
+      const walker = document.createTreeWalker(el, NodeFilter.SHOW_TEXT);
+      const nodes: { node: Text; text: string; start: number[]; end: number[] }[] = [];
+      for (let n = walker.nextNode(); n; n = walker.nextNode()) {
+        let text = '';
+        const start: number[] = [];
+        const end: number[] = [];
+        let offset = 0;
+        for (const ch of n.textContent ?? '') {
+          const k = normalize(ch) || ch.toLowerCase();
+          text += k;
+          for (let j = 0; j < k.length; j++) {
+            start.push(offset);
+            end.push(offset + ch.length);
+          }
+          offset += ch.length;
+        }
+        nodes.push({ node: n as Text, text, start, end });
+      }
+      return nodes;
+    })
+    : [];
+  function highlight(query: string) {
+    const registry = (CSS as { highlights?: Map<string, unknown> }).highlights;
+    if (!registry) return;
+    const terms = query.split(' ').filter(Boolean);
+    if (!terms.length) { registry.delete('kereses-talalat'); return; }
+    const ranges: Range[] = [];
+    for (const { node, text, start, end } of highlightTargets) {
+      for (const term of terms) {
+        for (let pos = text.indexOf(term); pos !== -1; pos = text.indexOf(term, pos + term.length)) {
+          const range = new Range();
+          range.setStart(node, start[pos]!);
+          range.setEnd(node, end[pos + term.length - 1]!);
+          ranges.push(range);
+        }
+      }
+    }
+    registry.set('kereses-talalat', new Highlight(...ranges));
+  }
+  // A vezérlők állapotát a konténerre írja; a sorokat a CSS rejti el.
+  function sync() {
+    const query = normalize(search?.value ?? '');
+    if (searchRule) searchRule.textContent = query.split(' ').filter(Boolean)
+      .map((term) => `.site-row:not([data-index*="${CSS.escape(term)}"]){display:none}`).join('');
+    setData('q', query);
+    setData('category', category());
+    setData('motor', motor?.value);
+    updateGroups();
+    const shown = rows.filter(visible).length;
+    const countText = shown === rows.length ? `${rows.length} oldal` : `${shown} oldal a ${huFrom(rows.length)}`;
+    if (topicLabel) topicLabel.textContent = category() || 'Témakörök';
+    if (counter) counter.textContent = countText;
+    if (liveAnnouncer && initialized) {
+      clearTimeout(announceTimer);
+      announceTimer = setTimeout(() => { liveAnnouncer.textContent = countText; }, 350);
+    }
+    if (empty) empty.hidden = shown > 0;
+    highlight(query);
+    saveState();
+  }
+  function reorder() {
+    const ordered = [...rows].sort((a, b) => {
+      const byName = collator.compare(a.querySelector('h3')?.textContent ?? '', b.querySelector('h3')?.textContent ?? '');
+      if (sort?.value === 'capabilities') return Number(b.dataset.capabilityCount) - Number(a.dataset.capabilityCount) || byName;
+      return sort?.value === 'name-desc' ? -byName : byName;
+    });
+    if (sort?.value === 'platform') {
+      for (const section of [...sections].sort((a, b) => collator.compare(a.querySelector('h2')?.textContent ?? '', b.querySelector('h2')?.textContent ?? ''))) {
+        const items = section.querySelector<HTMLElement>('.platform-items');
+        items?.append(...ordered.filter((r) => r.dataset.platform === section.dataset.sectionPlatform));
+        list?.append(section);
+      }
+    } else list?.append(...ordered);
+    updateGroups();
+  }
+  document.addEventListener('keydown', (event) => {
+    const target = event.target;
+    if (event.key.toLowerCase() === 'f' && !event.ctrlKey && !event.metaKey && !event.altKey && !event.shiftKey
+      && target instanceof Element && !target.closest('input, select, textarea, [contenteditable], [role="textbox"]')) {
+      event.preventDefault(); search?.focus();
+    }
+  });
+  // Gépelés közben nincs animáció: a lista azonnal kövesse a beírt szöveget.
+  search?.addEventListener('input', sync);
+  form?.addEventListener('submit', (event) => event.preventDefault());
+  form?.addEventListener('change', (event) => {
+    if (event.target === search) return;
+    if (event.target === sort) transition(() => { reorder(); saveState(); });
+    else {
+      if (compactTopics.matches && topics && event.target instanceof Element && event.target.closest('#katalogus-kategoria')) {
+        topics.open = false;
+      }
+      transition(sync);
+    }
+  });
+  // A natív reset a rendezést is visszaállítaná; azt megtartjuk, és animálva ürítünk.
+  let resetting = false;
+  form?.addEventListener('reset', (event) => {
+    if (resetting) return;
+    event.preventDefault();
+    const keep = sort?.value ?? 'name';
+    transition(() => {
+      resetting = true; form.reset(); resetting = false;
+      if (sort) sort.value = keep;
+      sync(); search?.focus();
+    });
+  });
+  window.addEventListener('popstate', () => { restoreState(); reorder(); sync(); });
+  restoreState();
+  reorder();
+  sync();
+  initialized = true;
+</script>

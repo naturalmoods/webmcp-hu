@@ -1,0 +1,88 @@
+---
+import '../styles/global.css';
+import { catalogStats } from '../lib/catalog';
+import { huDate } from '../lib/snapshot';
+
+interface Props {
+  title: string;
+  description: string;
+  /** Ha megadod, ez lesz a canonical helyett használt út (különben az aktuális) */
+  path?: string;
+  /** Alias-adatlaphoz: ne indexelje a kereső, a canonical mutat a helyére. */
+  noindex?: boolean;
+  home?: boolean;
+  /** Teljes szélességű sávos elrendezés (adatlap), a főoldali színkezelés nélkül. */
+  wide?: boolean;
+}
+
+const { title, description, path, noindex = false, home = false, wide = false } = Astro.props;
+const canonical = new URL(path ?? Astro.url.pathname, Astro.site).href;
+const fullTitle = `${title} · webmcp.hu`;
+
+const nav = [
+  { href: '/mi-az-a-webmcp/', label: 'Mi ez?' },
+  { href: '/meres/', label: 'Mérés' },
+];
+const active = (href: string) => Astro.url.pathname.startsWith(href);
+const { measuredAt, browser } = catalogStats();
+---
+<!doctype html>
+<html lang="hu">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>{fullTitle}</title>
+    <meta name="description" content={description} />
+    <link rel="icon" href="/favicon-32.png" type="image/png" sizes="32x32" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <link rel="canonical" href={canonical} />
+    <link rel="alternate" hreflang="hu" href={canonical} />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="webmcp.hu" />
+    <meta property="og:locale" content="hu_HU" />
+    <meta property="og:title" content={fullTitle} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={canonical} />
+    <meta property="og:image" content={new URL('/og.png', Astro.site).href} />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="webmcp.hu – Magyar WebMCP katalógus" />
+    <meta name="twitter:card" content="summary_large_image" />
+    {noindex && <meta name="robots" content="noindex, follow" />}
+    <link rel="sitemap" href="/sitemap-index.xml" />
+    {/* Az adatlapot a böngésző már rámutatáskor előre betölti (Chromium); máshol nem történik semmi. */}
+    <script type="speculationrules" is:inline set:html={JSON.stringify({ prerender: [{ where: { href_matches: '/info/*' }, eagerness: 'moderate' }] })} />
+    <slot name="head" />
+  </head>
+  <body class:list={['font-sans antialiased', { home, wide }]}>
+    <a href="#tartalom" class="skip-link">Ugrás a tartalomra</a>
+
+    <header class="site-header frame">
+      <a href="/" class="wordmark" aria-label="webmcp.hu kezdőlap">webmcp<span>.</span>hu</a>
+      <nav aria-label="Fő navigáció">
+        {nav.map((item) => (
+          <a href={item.href} aria-current={active(item.href) ? 'page' : undefined}>{item.label}</a>
+        ))}
+      </nav>
+    </header>
+
+    <main id="tartalom" class="page-main frame">
+      <slot />
+    </main>
+
+    <footer class="frame">
+      <div class="site-footer">
+        <p>Tudsz olyan oldalról, ami már használ WebMCP-t? <a href="/bekuldes/">Küldd el nekünk.</a></p>
+        <p>Üzemeltető: <a href="https://creart.hu" rel="noopener">Cre-Art Stúdió Bt.</a></p>
+        <p class="tnum">Utolsó mérés: <time datetime={measuredAt ?? undefined}>{huDate(measuredAt)}</time>{browser && <>{' · '}{browser}</>}</p>
+      </div>
+    </footer>
+
+    <script>
+      // Az oldal maga is WebMCP-s: ugyanezek az eszközök az /mcp végponton is elérhetők.
+      import { TOOLS } from '../lib/tools';
+      import { registerTools } from '../lib/webmcp';
+      registerTools(TOOLS);
+    </script>
+  </body>
+</html>

@@ -1,0 +1,39 @@
+node_modules/
+.wrangler/
+.dev.vars
+.env
+.env.*
+!.env.example
+
+# gyűjtött adat és letöltött seed-listák (nem a repóba)
+# A `/` prefix szándékos: a szabály csak a repó gyökerében lévő data/-ra és
+# seeds/-re szól. Anélkül a `web/src/data/` (kurált katalógus) is kimaradna.
+/data/
+/seeds/*.txt
+/seeds/*.csv
+/seeds/*.zip
+/seeds/*.gz
+!/seeds/.gitkeep
+
+# Astro build-kimenet
+web/dist/
+web/.astro/
+
+# Playwright-kimenetek
+web/test-results/
+web/playwright-report/
+web/blob-report/
+web/.tmp-build-*/
+
+# futásidejű kimenetek
+prober/out/
+*.sqlite
+*.sqlite-journal
+*.sqlite-wal
+*.log
+
+# helyi eszközök munkamappái
+.archify/
+.playwright-mcp/
+web/.hallmark/
+/seeds/cache/

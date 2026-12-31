@@ -1,0 +1,30 @@
+{
+ "host": "www.konzolvilag.hu",
+ "url": "https://www.konzolvilag.hu/",
+ "title": "Konzolvilág - Gaming | Számítástechnika | Mobil | Otthon",
+ "description": "Konzolvilág Konzol Szerviz és Szaküzlet, Webáruház. Xbox 360, Xbox One, PS4, Nintendo és egyéb konzolok, játékok, kiegészítők forgalmazása és szervizelése.",
+ "status": "live",
+ "kind": "custom",
+ "platform": [],
+ "lang": "hu",
+ "surface": "form[toolname]",
+ "api": "declarative",
+ "toolCount": 1,
+ "firstHitAt": "2026-11-09T02:33:35.044Z",
+ "lastHitAt": "2026-12-28T02:39:45.405Z",
+ "lastProbeAt": "2026-12-28T02:39:45.405Z",
+ "source": "crawl",
+ "tools": [
+  {
+   "name": "search",
+   "title": null,
+   "description": "Termékek keresése a webáruházban.",
+   "inputSchema": null,
+   "annotations": null,
+   "pagePath": "/",
+   "firstSeenAt": "2026-11-09T02:33:35.044Z",
+   "lastSeenAt": "2026-12-28T02:39:45.405Z",
+   "removedAt": null
+  }
+ ]
+}

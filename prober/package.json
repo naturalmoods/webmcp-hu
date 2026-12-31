@@ -1,0 +1,16 @@
+{
+  "name": "webmcp-hu-prober",
+  "version": "0.1.0",
+  "private": true,
+  "license": "MIT",
+  "description": "webmcp.hu prober — WebMCP tool-felderites shim-injektalassal",
+  "type": "commonjs",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "probe": "node bin/probe.js",
+    "test": "node --test test/*.test.js"
+  },
+  "dependencies": {
+    "playwright": "^1.56.0"
+  }
+}

@@ -1,0 +1,62 @@
+{
+ "host": "kombuchanna.hu",
+ "url": "https://kombuchanna.hu/",
+ "title": "Kombuch’Anna – kézműves, élőkultúrás kombucha | Kombucha Budapest",
+ "description": "Kistermelői, élőkultúrás kombucha Budapestről. Személyes átvétel a Sashalmi piacon vagy Budapest XIII. kerületében.",
+ "status": "live",
+ "kind": "custom",
+ "platform": [],
+ "lang": null,
+ "surface": "document.modelContext,form[toolname]",
+ "api": "registerTool,declarative",
+ "toolCount": 3,
+ "firstHitAt": "2026-11-09T02:33:35.044Z",
+ "lastHitAt": "2026-12-28T02:39:45.405Z",
+ "lastProbeAt": "2026-12-28T02:39:45.405Z",
+ "source": "crawl",
+ "tools": [
+  {
+   "name": "get_flavours",
+   "title": "Kombuch’Anna ízek",
+   "description": "Visszaadja a Kombuch’Anna kombucháit úgy, ahogy most az oldalon szerepelnek: a három állandó ízt és az aktuális szezonális ízeket, rövid ízleírással. Mind pasztörizálatlan, élőkultúrás, kis tételben készül. Árat és készletet nem tartalmaz.",
+   "inputSchema": {
+    "type": "object",
+    "properties": {}
+   },
+   "annotations": {
+    "readOnlyHint": true
+   },
+   "pagePath": "/",
+   "firstSeenAt": "2026-11-09T02:33:35.044Z",
+   "lastSeenAt": "2026-12-28T02:39:45.405Z",
+   "removedAt": null
+  },
+  {
+   "name": "get_where_to_buy",
+   "title": "Hol kapható? Személyes átvétel",
+   "description": "Felsorolja a budapesti lelőhelyeket (piac és partnerhelyek), és megadja a rendelések személyes átvételi lehetőségeit, valamint az elérhetőségeket.",
+   "inputSchema": {
+    "type": "object",
+    "properties": {}
+   },
+   "annotations": {
+    "readOnlyHint": true
+   },
+   "pagePath": "/",
+   "firstSeenAt": "2026-11-09T02:33:35.044Z",
+   "lastSeenAt": "2026-12-28T02:39:45.405Z",
+   "removedAt": null
+  },
+  {
+   "name": "prepare_inquiry",
+   "title": null,
+   "description": "Kitölti a Kombuch’Anna kapcsolati űrlapját: rendelés, partneri (viszonteladói) érdeklődés, rendezvényes együttműködés vagy egyéb kérdés. Az űrlapot a látogató ellenőrzi, és ő küldi el. Rendelésnél add meg az ízeket és a mennyiséget; a rendelés csak személyesen vehető át a Sashalmi piacon vagy Budapest XIII. kerületében, Annával e-mailben egyeztetve.",
+   "inputSchema": null,
+   "annotations": null,
+   "pagePath": "/",
+   "firstSeenAt": "2026-11-09T02:33:35.044Z",
+   "lastSeenAt": "2026-12-28T02:39:45.405Z",
+   "removedAt": null
+  }
+ ]
+}

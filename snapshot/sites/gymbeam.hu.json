@@ -1,0 +1,113 @@
+{
+ "host": "gymbeam.hu",
+ "url": "https://gymbeam.hu/",
+ "title": "GymBeam - sporttáplálék kiegészítőket forgalmazó webáruház",
+ "description": "Táplálékkiegészítők sportolók számára, mint a fehérjék, tömegnövelők, zsírégetők, kreatinok, vitaminok, ízületvédelem... Minden raktáron.",
+ "status": "live",
+ "kind": "custom",
+ "platform": [],
+ "lang": "hu-hu",
+ "surface": "navigator.modelContext",
+ "api": "provideContext",
+ "toolCount": 4,
+ "firstHitAt": "2026-09-07T05:44:54.219Z",
+ "lastHitAt": "2026-12-28T02:39:45.405Z",
+ "lastProbeAt": "2026-12-28T02:39:45.405Z",
+ "source": "crawl",
+ "tools": [
+  {
+   "name": "get_categories",
+   "title": null,
+   "description": "Return the GymBeam category tree (top two levels).",
+   "inputSchema": {
+    "type": "object",
+    "properties": {}
+   },
+   "annotations": null,
+   "pagePath": "/",
+   "firstSeenAt": "2026-09-07T05:44:54.219Z",
+   "lastSeenAt": "2026-12-28T02:39:45.405Z",
+   "removedAt": null
+  },
+  {
+   "name": "get_category_products",
+   "title": null,
+   "description": "List products in a category by url_key. Bestseller-sorted, paginated.",
+   "inputSchema": {
+    "type": "object",
+    "properties": {
+     "url_key": {
+      "type": "string"
+     },
+     "pageSize": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 50,
+      "default": 20
+     },
+     "currentPage": {
+      "type": "integer",
+      "minimum": 1,
+      "default": 1
+     }
+    },
+    "required": [
+     "url_key"
+    ]
+   },
+   "annotations": null,
+   "pagePath": "/",
+   "firstSeenAt": "2026-09-07T05:44:54.219Z",
+   "lastSeenAt": "2026-12-28T02:39:45.405Z",
+   "removedAt": null
+  },
+  {
+   "name": "get_product",
+   "title": null,
+   "description": "Fetch product detail by url_key. Returns SKU, name, price, stock, brand, short description.",
+   "inputSchema": {
+    "type": "object",
+    "properties": {
+     "url_key": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "url_key"
+    ]
+   },
+   "annotations": null,
+   "pagePath": "/",
+   "firstSeenAt": "2026-09-07T05:44:54.219Z",
+   "lastSeenAt": "2026-12-28T02:39:45.405Z",
+   "removedAt": null
+  },
+  {
+   "name": "search_products",
+   "title": null,
+   "description": "Full-text product search across the GymBeam catalog. Returns SKU, name, price, brand.",
+   "inputSchema": {
+    "type": "object",
+    "properties": {
+     "query": {
+      "type": "string"
+     },
+     "pageSize": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 50,
+      "default": 10
+     }
+    },
+    "required": [
+     "query"
+    ]
+   },
+   "annotations": null,
+   "pagePath": "/",
+   "firstSeenAt": "2026-09-07T05:44:54.219Z",
+   "lastSeenAt": "2026-12-28T02:39:45.405Z",
+   "removedAt": null
+  }
+ ]
+}

@@ -1,0 +1,189 @@
+{
+ "version": 1,
+ "generatedAt": "2026-09-05T12:00:00.000Z",
+ "attribution": {
+  "producedBy": "fixture"
+ },
+ "stats": {
+  "sites": {
+   "live": 6,
+   "clean": 0
+  },
+  "live": 6,
+  "kinds": {
+   "platform-adapter": 5,
+   "custom": 0
+  },
+  "tools": {
+   "live": 7,
+   "removed": 1
+  },
+  "surfaces": [
+   {
+    "surface": "document.modelContext",
+    "hosts": 6,
+    "tools": 7
+   }
+  ],
+  "platforms": [
+   {
+    "platform": "shopify",
+    "domains": 6,
+    "strong": 6,
+    "adapter": 6,
+    "mention": 0
+   }
+  ],
+  "topTools": [
+   {
+    "name": "get_product",
+    "sites": 4
+   }
+  ],
+  "coverage": {
+   "domainsRecorded": 100,
+   "measured": 90,
+   "clean": 80,
+   "dnsDead": 5,
+   "hostDead": 3,
+   "error": 2,
+   "blocked": 6,
+   "trueDisallow": 2,
+   "truncatedUncertain": 1
+  },
+  "runs": []
+ },
+ "sites": [
+  {
+   "status": "live",
+   "kind": "platform-adapter",
+   "platform": [
+    "shopify"
+   ],
+   "lang": "hu",
+   "surface": "document.modelContext",
+   "api": "registerTool",
+   "source": "crawl",
+   "firstHitAt": "2026-09-01T10:00:00.000Z",
+   "lastHitAt": "2026-09-05T10:00:00.000Z",
+   "lastProbeAt": "2026-09-05T10:00:00.000Z",
+   "host": "teljes.example",
+   "url": "https://teljes.example/",
+   "title": "Teljes Példa Webáruház",
+   "description": "Minden mezője megvan.",
+   "toolCount": 2
+  },
+  {
+   "status": "live",
+   "kind": "platform-adapter",
+   "platform": [
+    "shopify"
+   ],
+   "lang": "hu",
+   "surface": "document.modelContext",
+   "api": "registerTool",
+   "source": "crawl",
+   "firstHitAt": "2026-08-20T08:00:00.000Z",
+   "lastHitAt": "2026-09-05T10:00:00.000Z",
+   "lastProbeAt": "2026-09-05T10:00:00.000Z",
+   "host": "www.teljes.example",
+   "url": "https://teljes.example/",
+   "title": "Teljes Példa Webáruház",
+   "description": "Minden mezője megvan.",
+   "toolCount": 2
+  },
+  {
+   "status": "live",
+   "kind": null,
+   "platform": [],
+   "lang": null,
+   "surface": null,
+   "api": null,
+   "source": "crawl",
+   "firstHitAt": null,
+   "lastHitAt": null,
+   "lastProbeAt": "2026-09-05T10:00:00.000Z",
+   "host": "hianyos.example",
+   "url": "https://hianyos.example/",
+   "title": null,
+   "description": null,
+   "toolCount": 1
+  },
+  {
+   "status": "live",
+   "kind": "platform-adapter",
+   "platform": [
+    "shopify"
+   ],
+   "lang": "hu",
+   "surface": "document.modelContext",
+   "api": "registerTool",
+   "source": "crawl",
+   "firstHitAt": "2026-09-01T10:00:00.000Z",
+   "lastHitAt": "2026-09-05T10:00:00.000Z",
+   "lastProbeAt": "2026-09-05T10:00:00.000Z",
+   "host": "uj.example",
+   "url": "https://uj.example/",
+   "title": "Új Találat",
+   "description": null,
+   "toolCount": 1
+  },
+  {
+   "status": "live",
+   "kind": "platform-adapter",
+   "platform": [
+    "shopify"
+   ],
+   "lang": "hu",
+   "surface": "document.modelContext",
+   "api": "registerTool",
+   "source": "crawl",
+   "firstHitAt": "2026-09-01T10:00:00.000Z",
+   "lastHitAt": "2026-09-05T10:00:00.000Z",
+   "lastProbeAt": "2026-09-05T10:00:00.000Z",
+   "host": "szolgaltatas.example",
+   "url": "https://szolgaltatas.example/",
+   "title": "Fő szolgáltatás",
+   "description": null,
+   "toolCount": 1
+  },
+  {
+   "status": "live",
+   "kind": "platform-adapter",
+   "platform": [
+    "shopify"
+   ],
+   "lang": "hu",
+   "surface": "document.modelContext",
+   "api": "registerTool",
+   "source": "crawl",
+   "firstHitAt": "2026-09-01T10:00:00.000Z",
+   "lastHitAt": "2026-09-05T10:00:00.000Z",
+   "lastProbeAt": "2026-09-05T10:00:00.000Z",
+   "host": "bolt.szolgaltatas.example",
+   "url": "https://bolt.szolgaltatas.example/",
+   "title": "Külön bolt",
+   "description": null,
+   "toolCount": 1
+  },
+  {
+   "status": "gone",
+   "kind": "platform-adapter",
+   "platform": [
+    "shopify"
+   ],
+   "lang": "hu",
+   "surface": "document.modelContext",
+   "api": "registerTool",
+   "source": "crawl",
+   "firstHitAt": "2026-09-01T10:00:00.000Z",
+   "lastHitAt": "2026-09-05T10:00:00.000Z",
+   "lastProbeAt": "2026-09-05T10:00:00.000Z",
+   "host": "eltunt.example",
+   "url": "https://eltunt.example/",
+   "title": "Eltűnt Toolok",
+   "description": null,
+   "toolCount": 0
+  }
+ ]
+}

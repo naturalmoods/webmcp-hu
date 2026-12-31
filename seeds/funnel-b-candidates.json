@@ -1,0 +1,72 @@
+[
+ {
+  "host": "www.esky.hu",
+  "url": "https://www.esky.hu/",
+  "source": "webmcp.com",
+  "why": "tld:.hu",
+  "score": 3,
+  "expectTools": true,
+  "first_seen": "2026-11-04T04:57:05.585Z",
+  "last_seen": "2026-12-28T02:18:26.946Z"
+ },
+ {
+  "host": "www.konzolvilag.hu",
+  "url": "https://www.konzolvilag.hu/",
+  "source": "webmcp.com",
+  "why": "tld:.hu",
+  "score": 3,
+  "expectTools": true,
+  "first_seen": "2026-11-04T04:57:05.585Z",
+  "last_seen": "2026-12-28T02:18:26.946Z"
+ },
+ {
+  "host": "edumotion.hu",
+  "url": "https://edumotion.hu/",
+  "source": "webmcp.com",
+  "why": "tld:.hu",
+  "score": 3,
+  "expectTools": true,
+  "first_seen": "2026-11-04T04:57:05.585Z",
+  "last_seen": "2026-12-28T02:18:26.946Z"
+ },
+ {
+  "host": "iparihasznaltgepek.hu",
+  "url": "https://iparihasznaltgepek.hu/",
+  "source": "webmcp.com",
+  "why": "tld:.hu",
+  "score": 3,
+  "expectTools": true,
+  "first_seen": "2026-11-04T04:57:05.585Z",
+  "last_seen": "2026-12-28T02:18:26.946Z"
+ },
+ {
+  "host": "jarmukontroll.hu",
+  "url": "https://jarmukontroll.hu/",
+  "source": "webmcp.com",
+  "why": "tld:.hu",
+  "score": 3,
+  "expectTools": true,
+  "first_seen": "2026-11-04T04:57:05.585Z",
+  "last_seen": "2026-12-28T02:18:26.946Z"
+ },
+ {
+  "host": "palotajatekok.hu",
+  "url": "https://palotajatekok.hu/",
+  "source": "webmcp.com",
+  "why": "tld:.hu",
+  "score": 3,
+  "expectTools": true,
+  "first_seen": "2026-11-04T04:57:05.585Z",
+  "last_seen": "2026-12-28T02:18:26.946Z"
+ },
+ {
+  "host": "sonnhof.hu",
+  "url": "https://sonnhof.hu/",
+  "source": "webmcp.com",
+  "why": "tld:.hu",
+  "score": 3,
+  "expectTools": true,
+  "first_seen": "2026-11-04T04:57:05.585Z",
+  "last_seen": "2026-12-28T02:18:26.946Z"
+ }
+]

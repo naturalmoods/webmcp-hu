@@ -1,0 +1,43 @@
+{
+ "status": "live",
+ "kind": "platform-adapter",
+ "platform": [
+  "shopify"
+ ],
+ "lang": "hu",
+ "surface": "document.modelContext",
+ "api": "registerTool",
+ "source": "crawl",
+ "firstHitAt": "2026-09-01T10:00:00.000Z",
+ "lastHitAt": "2026-09-05T10:00:00.000Z",
+ "lastProbeAt": "2026-09-05T10:00:00.000Z",
+ "host": "szolgaltatas.example",
+ "url": "https://szolgaltatas.example/",
+ "title": "Fő szolgáltatás",
+ "description": null,
+ "toolCount": 1,
+ "tools": [
+  {
+   "name": "get_product",
+   "title": null,
+   "description": "A get_product tool leírása.",
+   "inputSchema": {
+    "type": "object",
+    "properties": {
+     "q": {
+      "type": "string",
+      "description": "keresés"
+     }
+    },
+    "required": [
+     "q"
+    ]
+   },
+   "annotations": null,
+   "pagePath": "/",
+   "firstSeenAt": "2026-09-01T10:00:00.000Z",
+   "lastSeenAt": "2026-09-05T10:00:00.000Z",
+   "removedAt": null
+  }
+ ]
+}

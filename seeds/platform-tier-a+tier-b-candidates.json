@@ -1,0 +1,524 @@
+[
+ {
+  "host": "gymbeam.hu",
+  "url": "https://gymbeam.hu",
+  "why": "platform:|modelcontext",
+  "expectTools": true
+ },
+ {
+  "host": "benu.hu",
+  "url": "https://benu.hu",
+  "why": "platform:shopify|shopify-adapter,webmcp-mention,registertool-word",
+  "expectTools": true
+ },
+ {
+  "host": "homelux.hu",
+  "url": "https://homelux.hu",
+  "why": "platform:shopify|shopify-adapter,webmcp-mention,registertool-word",
+  "expectTools": true
+ },
+ {
+  "host": "vitoaudio.hu",
+  "url": "https://vitoaudio.hu",
+  "why": "platform:shopify|shopify-adapter,webmcp-mention,registertool-word",
+  "expectTools": true
+ },
+ {
+  "host": "lelosi.hu",
+  "url": "https://lelosi.hu",
+  "why": "platform:shopify|shopify-adapter,webmcp-mention",
+  "expectTools": true
+ },
+ {
+  "host": "peppi.hu",
+  "url": "https://peppi.hu",
+  "why": "platform:shopify|shopify-adapter,webmcp-mention,registertool-word",
+  "expectTools": true
+ },
+ {
+  "host": "zaqq.hu",
+  "url": "https://zaqq.hu",
+  "why": "platform:shopify|shopify-adapter,webmcp-mention,registertool-word",
+  "expectTools": true
+ },
+ {
+  "host": "istyle.hu",
+  "url": "https://istyle.hu",
+  "why": "platform:shopify|shopify-adapter,webmcp-mention,registertool-word",
+  "expectTools": true
+ },
+ {
+  "host": "szerelvenybolt.hu",
+  "url": "https://szerelvenybolt.hu",
+  "why": "platform:shopify|shopify-adapter,webmcp-mention,registertool-word",
+  "expectTools": true
+ },
+ {
+  "host": "pcarena.hu",
+  "url": "https://pcarena.hu",
+  "why": "platform:shopify|shopify-adapter,webmcp-mention,registertool-word",
+  "expectTools": true
+ },
+ {
+  "host": "dedoles.hu",
+  "url": "https://dedoles.hu",
+  "why": "platform:shopify|shopify-adapter,webmcp-mention,registertool-word",
+  "expectTools": true
+ },
+ {
+  "host": "gebotools.hu",
+  "url": "https://gebotools.hu",
+  "why": "platform:shopify|shopify-adapter,webmcp-mention,registertool-word",
+  "expectTools": true
+ },
+ {
+  "host": "convoy.hu",
+  "url": "https://convoy.hu",
+  "why": "platform:shopify|shopify-adapter,webmcp-mention,registertool-word",
+  "expectTools": true
+ },
+ {
+  "host": "vasbutor.hu",
+  "url": "https://vasbutor.hu",
+  "why": "platform:shopify|shopify-adapter,webmcp-mention,registertool-word",
+  "expectTools": true
+ },
+ {
+  "host": "deluzzo.hu",
+  "url": "https://deluzzo.hu",
+  "why": "platform:shopify|shopify-adapter,webmcp-mention,registertool-word",
+  "expectTools": true
+ },
+ {
+  "host": "amnesia.hu",
+  "url": "https://amnesia.hu",
+  "why": "platform:shopify|shopify-adapter,webmcp-mention,registertool-word",
+  "expectTools": true
+ },
+ {
+  "host": "anybody.hu",
+  "url": "https://anybody.hu",
+  "why": "platform:shopify|shopify-adapter,webmcp-mention,registertool-word",
+  "expectTools": true
+ },
+ {
+  "host": "bio-barat.hu",
+  "url": "https://bio-barat.hu",
+  "why": "platform:shopify|shopify-adapter,webmcp-mention,registertool-word",
+  "expectTools": true
+ },
+ {
+  "host": "carniumbotanicals.hu",
+  "url": "https://carniumbotanicals.hu",
+  "why": "platform:shopify|shopify-adapter,webmcp-mention,registertool-word",
+  "expectTools": true
+ },
+ {
+  "host": "bravostore.hu",
+  "url": "https://bravostore.hu",
+  "why": "platform:shopify|shopify-adapter,webmcp-mention,registertool-word",
+  "expectTools": true
+ },
+ {
+  "host": "divatrend.hu",
+  "url": "https://divatrend.hu",
+  "why": "platform:shopify|shopify-adapter,webmcp-mention,registertool-word",
+  "expectTools": true
+ },
+ {
+  "host": "drlumbar.hu",
+  "url": "https://drlumbar.hu",
+  "why": "platform:shopify|shopify-adapter,webmcp-mention,registertool-word",
+  "expectTools": true
+ },
+ {
+  "host": "helia-d.hu",
+  "url": "https://helia-d.hu",
+  "why": "platform:shopify|shopify-adapter,webmcp-mention,registertool-word",
+  "expectTools": true
+ },
+ {
+  "host": "neroli.hu",
+  "url": "https://neroli.hu",
+  "why": "platform:shopify|shopify-adapter,webmcp-mention,registertool-word",
+  "expectTools": true
+ },
+ {
+  "host": "piafparis.hu",
+  "url": "https://piafparis.hu",
+  "why": "platform:shopify|shopify-adapter,webmcp-mention",
+  "expectTools": true
+ },
+ {
+  "host": "premiumxl.hu",
+  "url": "https://premiumxl.hu",
+  "why": "platform:shopify|shopify-adapter,webmcp-mention,registertool-word",
+  "expectTools": true
+ },
+ {
+  "host": "thesilkyway.hu",
+  "url": "https://thesilkyway.hu",
+  "why": "platform:shopify|shopify-adapter,webmcp-mention,registertool-word",
+  "expectTools": true
+ },
+ {
+  "host": "xiaomiofficial.hu",
+  "url": "https://xiaomiofficial.hu",
+  "why": "platform:shopify|shopify-adapter,webmcp-mention,registertool-word",
+  "expectTools": true
+ },
+ {
+  "host": "umakov.hu",
+  "url": "https://umakov.hu",
+  "why": "platform:shopify|shopify-adapter,webmcp-mention,registertool-word",
+  "expectTools": true
+ },
+ {
+  "host": "ddsteponline.hu",
+  "url": "https://ddsteponline.hu",
+  "why": "platform:shopify|shopify-adapter,webmcp-mention,registertool-word",
+  "expectTools": true
+ },
+ {
+  "host": "mommies.hu",
+  "url": "https://mommies.hu",
+  "why": "platform:shopify|shopify-adapter,webmcp-mention,registertool-word",
+  "expectTools": true
+ },
+ {
+  "host": "fansbrands.hu",
+  "url": "https://fansbrands.hu",
+  "why": "platform:shopify|shopify-adapter,webmcp-mention,registertool-word",
+  "expectTools": true
+ },
+ {
+  "host": "dodo.hu",
+  "url": "https://dodo.hu",
+  "why": "platform:shopify|shopify-adapter,webmcp-mention,registertool-word",
+  "expectTools": true
+ },
+ {
+  "host": "www.homelux.hu",
+  "url": "https://www.homelux.hu",
+  "why": "platform:shopify|shopify-adapter,webmcp-mention,registertool-word",
+  "expectTools": true
+ },
+ {
+  "host": "realbodyproject.hu",
+  "url": "https://realbodyproject.hu",
+  "why": "platform:shopify|shopify-adapter,webmcp-mention,registertool-word",
+  "expectTools": true
+ },
+ {
+  "host": "onlineugynokseg.hu",
+  "url": "https://onlineugynokseg.hu",
+  "why": "platform:wordpress|modelcontext,registertool,webmcp-mention,registertool-word",
+  "expectTools": true
+ },
+ {
+  "host": "skinsmart.hu",
+  "url": "https://skinsmart.hu",
+  "why": "platform:shopify|shopify-adapter,webmcp-mention,registertool-word",
+  "expectTools": true
+ },
+ {
+  "host": "www.magma.hu",
+  "url": "https://www.magma.hu",
+  "why": "platform:shopify|shopify-adapter,webmcp-mention,registertool-word",
+  "expectTools": true
+ },
+ {
+  "host": "gyorgyteabolt.hu",
+  "url": "https://gyorgyteabolt.hu",
+  "why": "platform:shopify|shopify-adapter,webmcp-mention,registertool-word",
+  "expectTools": true
+ },
+ {
+  "host": "diafilm.hu",
+  "url": "https://diafilm.hu",
+  "why": "platform:shopify|shopify-adapter,webmcp-mention,registertool-word",
+  "expectTools": true
+ },
+ {
+  "host": "empyreum.hu",
+  "url": "https://empyreum.hu",
+  "why": "platform:shopify|shopify-adapter,webmcp-mention,registertool-word",
+  "expectTools": true
+ },
+ {
+  "host": "gardino.hu",
+  "url": "https://gardino.hu",
+  "why": "platform:shopify|shopify-adapter,webmcp-mention",
+  "expectTools": true
+ },
+ {
+  "host": "yadeashop.hu",
+  "url": "https://yadeashop.hu",
+  "why": "platform:shopify|shopify-adapter,webmcp-mention,registertool-word",
+  "expectTools": true
+ },
+ {
+  "host": "simbioplus.hu",
+  "url": "https://simbioplus.hu",
+  "why": "platform:shopify|shopify-adapter,webmcp-mention",
+  "expectTools": true
+ },
+ {
+  "host": "mester.szerelvenybolt.hu",
+  "url": "https://mester.szerelvenybolt.hu",
+  "why": "platform:shopify|shopify-adapter,webmcp-mention,registertool-word",
+  "expectTools": true
+ },
+ {
+  "host": "lionbelly.hu",
+  "url": "https://lionbelly.hu",
+  "why": "platform:shopify|shopify-adapter,webmcp-mention,registertool-word",
+  "expectTools": true
+ },
+ {
+  "host": "egyedinyaklanc.hu",
+  "url": "https://egyedinyaklanc.hu",
+  "why": "platform:shopify|shopify-adapter,webmcp-mention,registertool-word",
+  "expectTools": true
+ },
+ {
+  "host": "aflofarm.hu",
+  "url": "https://aflofarm.hu",
+  "why": "platform:shopify|shopify-adapter,webmcp-mention,registertool-word",
+  "expectTools": true
+ },
+ {
+  "host": "sestore.hu",
+  "url": "https://sestore.hu",
+  "why": "platform:shopify|shopify-adapter,webmcp-mention,registertool-word",
+  "expectTools": true
+ },
+ {
+  "host": "www.sestore.hu",
+  "url": "https://www.sestore.hu",
+  "why": "platform:shopify|shopify-adapter,webmcp-mention,registertool-word",
+  "expectTools": true
+ },
+ {
+  "host": "www.jack-wolfskin.hu",
+  "url": "https://www.jack-wolfskin.hu",
+  "why": "platform:shopify|shopify-adapter,webmcp-mention,registertool-word",
+  "expectTools": true
+ },
+ {
+  "host": "odustore.hu",
+  "url": "https://odustore.hu",
+  "why": "platform:shopify|shopify-adapter,webmcp-mention,registertool-word",
+  "expectTools": true
+ },
+ {
+  "host": "printa.hu",
+  "url": "https://printa.hu",
+  "why": "platform:shopify|shopify-adapter,webmcp-mention,registertool-word",
+  "expectTools": true
+ },
+ {
+  "host": "www.helia-d.hu",
+  "url": "https://www.helia-d.hu",
+  "why": "platform:shopify|shopify-adapter,webmcp-mention,registertool-word",
+  "expectTools": true
+ },
+ {
+  "host": "danieltaylor.hu",
+  "url": "https://danieltaylor.hu",
+  "why": "platform:shopify|shopify-adapter,webmcp-mention,registertool-word",
+  "expectTools": true
+ },
+ {
+  "host": "www.zsolnay.hu",
+  "url": "https://www.zsolnay.hu",
+  "why": "platform:shopify|shopify-adapter,webmcp-mention,registertool-word",
+  "expectTools": true
+ },
+ {
+  "host": "www.biotechusashop.hu",
+  "url": "https://www.biotechusashop.hu",
+  "why": "platform:shopify|shopify-adapter,webmcp-mention,registertool-word",
+  "expectTools": true
+ },
+ {
+  "host": "www.diafilm.hu",
+  "url": "https://www.diafilm.hu",
+  "why": "platform:shopify|shopify-adapter,webmcp-mention,registertool-word",
+  "expectTools": true
+ },
+ {
+  "host": "shop.biotechusa.hu",
+  "url": "https://shop.biotechusa.hu",
+  "why": "platform:shopify|shopify-adapter,webmcp-mention,registertool-word",
+  "expectTools": true
+ },
+ {
+  "host": "palotajatekok.hu",
+  "url": "https://palotajatekok.hu",
+  "why": "platform:wordpress|modelcontext,webmcp-mention",
+  "expectTools": true
+ },
+ {
+  "host": "www.franziska.hu",
+  "url": "https://www.franziska.hu",
+  "why": "platform:shopify|shopify-adapter,webmcp-mention,registertool-word",
+  "expectTools": true
+ },
+ {
+  "host": "www.chezdodo.hu",
+  "url": "https://www.chezdodo.hu",
+  "why": "platform:shopify|shopify-adapter,webmcp-mention,registertool-word",
+  "expectTools": true
+ },
+ {
+  "host": "szputnyikshop.hu",
+  "url": "https://szputnyikshop.hu",
+  "why": "platform:shopify|shopify-adapter,webmcp-mention,registertool-word",
+  "expectTools": true
+ },
+ {
+  "host": "store.milan.hu",
+  "url": "https://store.milan.hu",
+  "why": "platform:shopify|shopify-adapter,webmcp-mention,registertool-word",
+  "expectTools": true
+ },
+ {
+  "host": "ajka-crystal.hu",
+  "url": "https://ajka-crystal.hu",
+  "why": "platform:shopify|shopify-adapter,webmcp-mention,registertool-word",
+  "expectTools": true
+ },
+ {
+  "host": "www.budahegyvidek.hu",
+  "url": "https://www.budahegyvidek.hu",
+  "why": "platform:shopify|shopify-adapter,webmcp-mention,registertool-word",
+  "expectTools": true
+ },
+ {
+  "host": "www.undergroundkiado.hu",
+  "url": "https://www.undergroundkiado.hu",
+  "why": "platform:shopify|shopify-adapter,webmcp-mention,registertool-word",
+  "expectTools": true
+ },
+ {
+  "host": "www.apiland.hu",
+  "url": "https://www.apiland.hu",
+  "why": "platform:shopify|shopify-adapter,webmcp-mention,registertool-word",
+  "expectTools": true
+ },
+ {
+  "host": "bolt.piarista.hu",
+  "url": "https://bolt.piarista.hu",
+  "why": "platform:shopify|shopify-adapter,webmcp-mention,registertool-word",
+  "expectTools": true
+ },
+ {
+  "host": "www.spiritkonyvek.hu",
+  "url": "https://www.spiritkonyvek.hu",
+  "why": "platform:shopify|shopify-adapter,webmcp-mention,registertool-word",
+  "expectTools": true
+ },
+ {
+  "host": "kockaland.hu",
+  "url": "https://kockaland.hu",
+  "why": "platform:shopify|shopify-adapter,webmcp-mention",
+  "expectTools": true
+ },
+ {
+  "host": "zaszlo.hu",
+  "url": "https://zaszlo.hu",
+  "why": "platform:shopify|shopify-adapter,webmcp-mention,registertool-word",
+  "expectTools": true
+ },
+ {
+  "host": "www.clusimo.hu",
+  "url": "https://www.clusimo.hu",
+  "why": "platform:shopify|shopify-adapter,webmcp-mention,registertool-word",
+  "expectTools": true
+ },
+ {
+  "host": "budahegyvidek.hu",
+  "url": "https://budahegyvidek.hu",
+  "why": "platform:shopify|shopify-adapter,webmcp-mention,registertool-word",
+  "expectTools": true
+ },
+ {
+  "host": "www.fabulon.hu",
+  "url": "https://www.fabulon.hu",
+  "why": "platform:shopify|shopify-adapter,webmcp-mention,registertool-word",
+  "expectTools": true
+ },
+ {
+  "host": "ohanacoffee.hu",
+  "url": "https://ohanacoffee.hu",
+  "why": "platform:shopify|shopify-adapter,webmcp-mention,registertool-word",
+  "expectTools": true
+ },
+ {
+  "host": "solinfo.hu",
+  "url": "https://solinfo.hu",
+  "why": "platform:shopify|shopify-adapter,webmcp-mention,registertool-word",
+  "expectTools": true
+ },
+ {
+  "host": "afterhours.hu",
+  "url": "https://afterhours.hu",
+  "why": "platform:shopify|shopify-adapter,webmcp-mention",
+  "expectTools": true
+ },
+ {
+  "host": "gamerslife.hu",
+  "url": "https://gamerslife.hu",
+  "why": "platform:shopify|shopify-adapter,webmcp-mention,registertool-word",
+  "expectTools": true
+ },
+ {
+  "host": "www.truetosole.hu",
+  "url": "https://www.truetosole.hu",
+  "why": "platform:shopify|shopify-adapter,webmcp-mention,registertool-word",
+  "expectTools": true
+ },
+ {
+  "host": "gilvesy.hu",
+  "url": "https://gilvesy.hu",
+  "why": "platform:shopify|shopify-adapter,webmcp-mention,registertool-word",
+  "expectTools": true
+ },
+ {
+  "host": "laptopokolcson.hu",
+  "url": "https://laptopokolcson.hu",
+  "why": "platform:shopify|shopify-adapter,webmcp-mention",
+  "expectTools": true
+ },
+ {
+  "host": "www.laptopokolcson.hu",
+  "url": "https://www.laptopokolcson.hu",
+  "why": "platform:shopify|shopify-adapter,webmcp-mention",
+  "expectTools": true
+ },
+ {
+  "host": "www.patmosrecords.hu",
+  "url": "https://www.patmosrecords.hu",
+  "why": "platform:shopify|shopify-adapter,webmcp-mention,registertool-word",
+  "expectTools": true
+ },
+ {
+  "host": "vsherpa.hu",
+  "url": "https://vsherpa.hu",
+  "why": "platform:shopify|shopify-adapter,webmcp-mention,registertool-word",
+  "expectTools": true
+ },
+ {
+  "host": "www.snackteen.hu",
+  "url": "https://www.snackteen.hu",
+  "why": "platform:shopify|shopify-adapter,webmcp-mention,registertool-word",
+  "expectTools": true
+ },
+ {
+  "host": "atlasdsp.hu",
+  "url": "https://atlasdsp.hu",
+  "why": "platform:shopify|shopify-adapter,webmcp-mention,registertool-word",
+  "expectTools": true
+ }
+]

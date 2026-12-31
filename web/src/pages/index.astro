@@ -1,0 +1,39 @@
+---
+import Base from '../layouts/Base.astro';
+import Catalog from '../components/Catalog.astro';
+import { catalogStats, publishedSites, displayName } from '../lib/catalog';
+import iconFiles from '../data/site-icon-files.json';
+import iconSizes from '../data/site-icon-sizes.json';
+import { mcplistBase } from '../lib/mcplist';
+import { websiteLd } from '../lib/jsonld';
+
+const stats = catalogStats();
+// Logófal: a katalógus valódi webhelyikonjai két sorban; a szélsők halványulnak. Csak a legalább
+// 96 px-es forrásikon kerül ide, mert a nagy csempében a kisebb elmosódik.
+const icons: Record<string, string> = iconFiles;
+const sizes: Record<string, number> = iconSizes;
+const wall = publishedSites()
+  .map((s) => ({ name: displayName(s), host: [s.host, ...s.aliases].find((h) => icons[h]) }))
+  .filter((s) => s.host && (sizes[s.host] ?? 0) >= 96)
+  .map((s) => ({ name: s.name, src: icons[s.host!]! }))
+  .slice(0, 17);
+const wallRows = [wall.slice(0, 9), wall.slice(9, 17)];
+const jsonLd = websiteLd('webmcp.hu', new URL('/', Astro.site).href);
+---
+<Base
+  home
+  title="Magyar WebMCP katalógus"
+  description={`${stats.sites} magyar weboldal, amely WebMCP eszközöket kínál AI ügynököknek. Kereshető katalógus, nyílt mérési adattal.`}
+  path="/"
+>
+  <script slot="head" type="application/ld+json" is:inline set:html={jsonLd} />
+  <section class="home-hero home-band" aria-labelledby="fooldal-cim">
+    <div class="logo-wall" aria-hidden="true">
+      {wallRows.map((row) => <div class="logo-wall-row">{row.map((s) => <span class="logo-tile"><img src={s.src} alt="" width="40" height="40" decoding="async" /></span>)}</div>)}
+    </div>
+    <h1 id="fooldal-cim">Magyar WebMCP katalógus</h1>
+    <p class="home-lede">Magyar weboldalak, amelyek keresést, kosarat és más eszközöket kínálnak az AI ügynököknek. <a href="/mi-az-a-webmcp/">Mi az a WebMCP?</a> · <a href="/bekuldes/">Hozzáadom az oldalam</a></p>
+    {mcplistBase && <p class="home-lede home-sister">A Claude-hoz vagy a ChatGPT-hez kapcsolnál magyar szolgáltatást? Azt az <span class="whitespace-nowrap"><a href={mcplistBase}>mcplist.hu</a>-n</span> találod.</p>}
+  </section>
+  <Catalog home />
+</Base>

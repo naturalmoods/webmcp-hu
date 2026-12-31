@@ -1,0 +1,214 @@
+---
+import Base from '../../layouts/Base.astro';
+import ToolParams from '../../components/ToolParams.astro';
+import { schemaProps } from '../../lib/schema';
+import { bySlug, catalogSiteDetail, displayName, SHARED_TOOLS_PATH, sharedShopifyTools, toolKey } from '../../lib/catalog';
+import { huDate } from '../../lib/snapshot';
+import { mcplistUrl } from '../../lib/mcplist';
+import { datasheetDescription } from '../../lib/meta';
+import { breadcrumbLd } from '../../lib/jsonld';
+import iconFiles from '../../data/site-icon-files.json';
+
+// Kanonikus adatlap MINDEN katalógusbejegyzéshez, és alias-oldal minden
+// összevont hosthoz — hogy a régi adatlapcímek ne váljanak törötté.
+export function getStaticPaths() {
+  return [...bySlug().keys()].map((host) => ({ params: { host } }));
+}
+
+const { host } = Astro.params;
+const hit = bySlug().get(host!);
+if (!hit) throw new Error(`Nincs katalógusbejegyzés: ${host}`);
+const { site: entry, isAlias } = hit;
+const canonicalPath = `/info/${entry.host}/`;
+
+const { tools } = catalogSiteDetail(entry.host);
+const live = tools.filter((t) => !t.removedAt);
+// A sok boltnál azonos eszköz leírása és paraméterei csak a közös oldalon szerepelnek.
+const shared = new Set(sharedShopifyTools().map(({ tool }) => toolKey(tool)));
+const m = entry.measured;
+const name = displayName(entry);
+const mcplist = mcplistUrl([entry.host, ...entry.aliases]);
+
+const icons: Record<string, string> = iconFiles;
+const icon = [entry.host, ...entry.aliases].map((h) => icons[h]).find(Boolean);
+const platformNames: Record<string, string> = { shopify: 'Shopify', wordpress: 'WordPress', woocommerce: 'WooCommerce' };
+const platform = m.platform.map((p) => platformNames[p] ?? p).join(' + ');
+---
+{isAlias ? (
+  <Base
+    wide
+    noindex
+    path={canonicalPath}
+    title={`${host} → ${entry.host}`}
+    description={`A ${host} adatlapja átkerült ide: ${entry.host}.`}
+  >
+    <meta slot="head" http-equiv="refresh" content={`0; url=${canonicalPath}`} />
+    {/* Az azonnali refresh kirajzolás előtt megszakítaná a lapok közti átmenetet (InvalidStateError). */}
+    <script slot="head" is:inline>addEventListener('pageswap', (event) => event.viewTransition?.skipTransition());</script>
+    <div class="prose home-band">
+    <h1>Ez az oldal átkerült</h1>
+    <p>
+      A(z) <code>{host}</code> ugyanazt a weboldalt jelenti, mint a(z){' '}
+      <code>{entry.host}</code>, ezért egy adatlapon tartjuk.
+    </p>
+    <p>
+      <a href={canonicalPath}>Tovább: {name} adatlapja →</a>
+    </p>
+    {entry.aliasBasis && (
+      <p class="small">
+        Az összevonás alapja: {entry.aliasBasis}
+      </p>
+    )}
+    </div>
+  </Base>
+) : (
+  <Base
+    wide
+    path={canonicalPath}
+    title={`${name} WebMCP eszközei`}
+    description={datasheetDescription({
+      name,
+      host: entry.host,
+      description: entry.curated.description,
+      tools: live.map((t) => t.name),
+      capabilities: entry.capabilities,
+    })}
+  >
+    <script slot="head" type="application/ld+json" is:inline set:html={breadcrumbLd(new URL('/', Astro.site).href, name, new URL(canonicalPath, Astro.site).href)} />
+    <article class="sheet">
+    {/* Fejrész: logó, név, domain és a fő művelet egy sorban (Smithery-féle adatlap). */}
+    <div class="sheet-top home-band">
+    <a href="/" class="back">← Katalógus</a>
+    <div class="sheet-head">
+      <span class="site-logo sheet-logo" aria-hidden="true" style={`view-transition-name: logo-${entry.host.replaceAll('.', '\\.')}`}>{icon ? <img src={icon} alt="" width="64" height="64" decoding="async" /> : name.replace(/^www\./, '').charAt(0).toLocaleUpperCase('hu')}</span>
+      <div class="sheet-title">
+        <h1>{name}</h1>
+        {name !== entry.host && <p class="site-host">{entry.host}</p>}
+      </div>
+      <a href={m.url} target="_blank" rel="noopener noreferrer nofollow" class="sheet-open">Weboldal megnyitása <span aria-hidden="true">↗</span><span class="sr-only"> (új lapon nyílik)</span></a>
+    </div>
+    {entry.curated.description && <p class="sheet-lede">{entry.curated.description}</p>}
+
+    {m.status === 'gone' && (
+      <p class="sheet-warning">
+        Ezen az oldalon a legutóbbi méréskor már nem találtunk eszközt. A korábbi állapotot alább őrizzük.
+      </p>
+    )}
+    </div>
+
+    {/* Törzs: balra az eszközkártyák és a megjegyzések, jobbra ragadós adatdoboz. */}
+    <div class="sheet-body home-band">
+    <div class="sheet-main">
+    {live.length > 0 && (
+      <section class="sheet-tools">
+        <h2>Eszközök <span class="sheet-count tnum">{live.length}</span></h2>
+        {live.some((t) => shared.has(toolKey(t))) && (
+          <p class="sheet-note">
+            A közös Shopify-eszközök leírása és paraméterei egy helyen olvashatók:{' '}
+            <a href={SHARED_TOOLS_PATH}>A Shopify-boltok WebMCP eszközei</a>.
+          </p>
+        )}
+        <ul class="er-tools">
+          {live.map((t, i) => {
+            if (shared.has(toolKey(t))) {
+              return <li class="er-card"><a class="er-tool" href={`${SHARED_TOOLS_PATH}#${t.name}`}>{t.name}</a></li>;
+            }
+            const { topCount } = schemaProps(t.inputSchema);
+            const popoverId = `eszkoz-${i}`;
+            const titleId = `${popoverId}-nev`;
+            return (
+              <li class="er-card">
+                <button type="button" class="er-tool" command="show-modal" commandfor={popoverId} aria-haspopup="dialog">{t.name}</button>
+                <p class="er-card-meta">{topCount > 0 ? `${topCount} paraméter` : 'Nincs paraméter'}</p>
+                {t.description && <p class="er-card-desc">{t.description}</p>}
+                <dialog id={popoverId} class="er-popover" closedby="any" aria-labelledby={titleId}>
+                  <header class="er-popover-head">
+                    <h3 id={titleId} tabindex="-1" autofocus>{t.name}</h3>
+                    <button type="button" class="er-close" command="close" commandfor={popoverId} aria-label="Bezárás">
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" /></svg>
+                    </button>
+                  </header>
+                  <div class="er-popover-body">
+                    <section class="er-section">
+                      <h4>Paraméterek</h4>
+                      <ToolParams schema={t.inputSchema} />
+                    </section>
+                    {t.description && (
+                      <section class="er-section">
+                        <h4>Leírás</h4>
+                        <p class="er-desc">{t.description}</p>
+                      </section>
+                    )}
+                  </div>
+                </dialog>
+              </li>
+            );
+          })}
+        </ul>
+      </section>
+    )}
+    {entry.aliases.length > 0 && (
+      <div class="sheet-rest">
+      <p class="sheet-note">
+        Ezt a weboldalt több hostról is mértük ({entry.sources.join(', ')}), és egy adatlapon tartjuk.
+        Az összevonás alapja: {entry.aliasBasis}
+      </p>
+      </div>
+    )}
+    </div>
+
+    <aside class="sheet-aside" aria-label="Adatok">
+      <dl class="sheet-facts">
+        <dt>Témakör</dt><dd>{entry.curated.category ?? 'Nincs kategória'}</dd>
+        {platform && <><dt>Platform</dt><dd>{platform}</dd></>}
+        <dt>Eszközök</dt><dd class="tnum">{live.length}</dd>
+        <dt>Regisztráció észlelve</dt><dd class="tnum">{huDate(m.lastProbeAt)}</dd>
+      </dl>
+      {entry.capabilities.length > 0 && (
+        <section>
+          <h2>Észlelt képességek</h2>
+          <ul class="capability-list">
+            {entry.capabilities.map((cap) => <li>{cap.label}<span class="capability-tools"><span class="sr-only">Eszközök: </span>{cap.tools.join(', ')}</span></li>)}
+          </ul>
+        </section>
+      )}
+      {mcplist && <p class="sheet-note" data-cross>Hivatalos MCP szervere is van: <a href={mcplist}>adatlap az mcplist.hu-n</a>.</p>}
+    </aside>
+    </div>
+    </article>
+    <script>
+      const back = document.querySelector<HTMLAnchorElement>('a.back');
+      const catalog = new URLSearchParams(location.search).get('catalog');
+      if (back && catalog) {
+        try {
+          const url = new URL(catalog, location.origin);
+          if (url.origin === location.origin && url.pathname === '/') back.href = url.pathname + url.search + url.hash;
+        } catch { /* Hibás visszatérési címnél a főoldal marad a cél. */ }
+      }
+      // Az eszközlap natív modális <dialog>. A gombok invoker commanddal nyitják és zárják; ahol a
+      // böngésző ezt még nem ismeri (Safari 26.2 előtt), itt kötjük be.
+      if (!('commandForElement' in HTMLButtonElement.prototype)) {
+        for (const button of document.querySelectorAll<HTMLButtonElement>('button[commandfor]')) {
+          button.addEventListener('click', () => {
+            const dialog = document.getElementById(button.getAttribute('commandfor')!) as HTMLDialogElement | null;
+            if (button.getAttribute('command') === 'show-modal') dialog?.showModal();
+            else dialog?.close();
+          });
+        }
+      }
+      // Kívülre kattintva záródik (closedby="any"); ahol ez hiányzik (Safari), itt pótoljuk. Az Esc mindenhol zár.
+      // A mutató helyét nézzük, nem az event.target-et: a dialógus a saját paddingjére kattintva is target.
+      if (!('closedBy' in HTMLDialogElement.prototype)) {
+        const outside = (e: PointerEvent, dialog: HTMLDialogElement) => {
+          const r = dialog.getBoundingClientRect();
+          return e.clientX < r.left || e.clientX > r.right || e.clientY < r.top || e.clientY > r.bottom;
+        };
+        for (const dialog of document.querySelectorAll<HTMLDialogElement>('dialog[closedby="any"]')) {
+          let pressedOutside = false;
+          dialog.addEventListener('pointerdown', (e) => { pressedOutside = outside(e, dialog); });
+          dialog.addEventListener('pointerup', (e) => { if (pressedOutside && outside(e, dialog)) dialog.close(); });
+        }
+      }
+    </script>
+  </Base>
+)}

@@ -1,0 +1,59 @@
+---
+import Base from '../layouts/Base.astro';
+import DocEnhance from '../components/DocEnhance.astro';
+import ToolParams from '../components/ToolParams.astro';
+import { catalogStats, sharedShopifyTools } from '../lib/catalog';
+import { huDate, huNum } from '../lib/snapshot';
+
+const { sites, measuredAt } = catalogStats();
+const tools = sharedShopifyTools();
+---
+<Base
+  wide
+  title="A Shopify-boltok WebMCP eszközei"
+  description="A katalógus Shopify-boltjaiban azonos leírással és paraméterekkel észlelt WebMCP eszközök, egy helyen."
+>
+  <div class="doc home-band">
+  <header class="doc-head">
+  <h1>A Shopify-boltok WebMCP eszközei</h1>
+  {tools.length > 0 && (
+    <p class="doc-lede">
+      A katalógusban több Shopify-bolt is ugyanezeket az eszközöket kínálja, azonos leírással és
+      paraméterekkel. Itt egyszer, egy helyen olvashatók.
+    </p>
+  )}
+  </header>
+
+  {tools.length > 0 && (
+    <nav class="doc-toc" aria-labelledby="tartalom-cim">
+      <p id="tartalom-cim" class="doc-toc-title">Eszközök</p>
+      <ul>
+        {tools.map(({ tool }) => <li><a href={`#${tool.name}`}>{tool.name}</a></li>)}
+      </ul>
+    </nav>
+  )}
+
+  <div class="prose doc-body">
+  <p>
+    Az eszközöket csak észleltük, egyet sem hívtunk meg. A leírások a mérésből származnak,
+    változtatás nélkül.{measuredAt && ` A legutóbbi mérés napja: ${huDate(measuredAt)}`}
+  </p>
+  {tools.length === 0 && <p>A legutóbbi mérés szerint nincs a boltok között közös eszköz.</p>}
+  {tools.map(({ tool, siteCount }) => (
+    <>
+      <h2 id={tool.name}>{tool.name}</h2>
+      <p>A katalógus {huNum(sites)} oldalából {huNum(siteCount)} kínálja ebben a formában.</p>
+      {tool.description && (
+        <>
+          <h3>Leírás</h3>
+          <p class="er-desc">{tool.description}</p>
+        </>
+      )}
+      <h3>Paraméterek</h3>
+      <ToolParams schema={tool.inputSchema} />
+    </>
+  ))}
+  </div>
+  </div>
+  <DocEnhance />
+</Base>

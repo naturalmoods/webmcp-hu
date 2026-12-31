@@ -1,0 +1,19 @@
+{
+  "url": "https://palotajatekok.hu/",
+  "nativeContext": "undefined",
+  "script": "\n(function(){var ctx=(typeof navigator!==\"undefined\")?navigator.modelContext:null;if(!ctx||typeof ctx.provideContext!==\"function\")return;var tools=[{\"name\":\"search_site\",\"description\":\"Full-text search of Visegr\\u00e1di Palotaj\\u00e1t\\u00e9kok.\",\"inputSchema\":{\"type\":\"object\",\"properties\":{\"query\":{\"type\":\"string\",\"description\":\"The search query.\"}},\"required\":[\"query\"]}},{\"name\":\"fetch_as_markdown\",\"description\":\"Fetch any public page on this site as Markdown.\",\"inputSchema\":{\"type\":\"object\",\"properties\":{\"url\":{\"type\":\"string\",\"description\":\"Absolute URL of a page on this site.\"}},\"required\":[\"url\"]}}];tools.forEach(function(t){if(t.name===\"search_site\"){t.execute=async function(a){var q=(a&&a.query)||\"\";var r=await fetch(\"https://palotajatekok.hu/wp-json/wp/v2/search?search=\"+encodeURIComponent(q));if(!r.ok)return{error:\"search failed\",status:r.status};return{results:await r.json()};};}else if(t.name===\"fetch_as_markdown\"){t.execute=async function(a){var u=(a&&a.url)||\"\";var r=await fetch(u,{headers:{\"Accept\":\"text/markdown\"}});return{contentType:r.headers.get(\"content-type\")||\"\",body:await r.text()};};}});try{ctx.provideContext({tools:tools});}catch(e){}})();\n",
+  "checkedAt": "2026-09-08T04:09:14.725Z",
+  "status": 200,
+  "withInjectedAPI": [
+    {
+      "name": "search_site",
+      "description": "Full-text search of Visegrádi Palotajátékok.",
+      "hasExecute": true
+    },
+    {
+      "name": "fetch_as_markdown",
+      "description": "Fetch any public page on this site as Markdown.",
+      "hasExecute": true
+    }
+  ]
+}

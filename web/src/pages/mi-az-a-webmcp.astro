@@ -1,0 +1,134 @@
+---
+import Base from '../layouts/Base.astro';
+import DocEnhance from '../components/DocEnhance.astro';
+import { huNum } from '../lib/snapshot';
+import { catalogStats, publishedSites, SHARED_TOOLS_PATH, sharedShopifyTools } from '../lib/catalog';
+import { mcplistBase } from '../lib/mcplist';
+
+const stats = catalogStats();
+// A platform-adapteres oldalak mind ugyanazt az eszközkészletet kapják; a darabszám az adatból jön.
+const adapterSites = publishedSites().filter((s) => s.measured.kind === 'platform-adapter');
+const adapterTools = Math.max(0, ...adapterSites.map((s) => s.measured.toolCount));
+---
+<Base
+  wide
+  title="Mi az a WebMCP?"
+  description="Mi az a WebMCP, és mire jó? Közérthetően arról, hogyan mondja meg egy weboldal az AI ügynöknek, mit lehet rajta elintézni, hogyan kerülhet be egy oldal a katalógusba, és hol tart a magyar web."
+>
+  <div class="doc home-band">
+  <header class="doc-head">
+  <h1>Mi az a WebMCP?</h1>
+  <p class="doc-lede">
+    A WebMCP-vel egy weboldal meg tudja mondani az AI ügynöknek, mit lehet rajta elintézni,
+    például terméket keresni vagy kosárba tenni valamit. Így az ügynöknek nem kell a gombok
+    és menük között próbálgatnia, hogyan működik az oldal.
+  </p>
+  </header>
+
+  <nav class="doc-toc" aria-labelledby="tartalom-cim">
+    <p id="tartalom-cim" class="doc-toc-title">Ezen az oldalon</p>
+    <ul>
+      <li><a href="#miert">Miért fontos?</a></li>
+      <li><a href="#mcp">MCP és WebMCP</a></li>
+      <li><a href="#nalunk">Nálunk is van</a></li>
+      <li><a href="#felkerules">Felkerülés</a></li>
+      <li><a href="#szabvany">Szabvány</a></li>
+      <li><a href="#magyar-web">Magyar web</a></li>
+    </ul>
+  </nav>
+
+  <div class="prose doc-body">
+
+  <h2 id="miert">Miért fontos?</h2>
+  <p>
+    Ma egy AI ügynök úgy használ egy weboldalt, mint aki először jár ott: végigolvassa,
+    és kitalálja, melyik gomb mire való. Ez lassú, és könnyen félresikerül.
+  </p>
+  <p>
+    WebMCP-vel az oldal maga sorolja fel, mit tud: itt lehet keresni a termékek között, ezzel tehető kosárba
+    valami, itt olvashatók a szállítási és visszaküldési szabályok.
+  </p>
+
+  <h2 id="mcp">Mi a különbség az MCP és a WebMCP között?</h2>
+  <p>
+    Az MCP (Model Context Protocol) nyílt protokoll, amellyel egy AI ügynök közvetlenül kapcsolódhat
+    külső szolgáltatásokhoz. A kapcsolatot egy külön MCP szerver biztosítja, amely a háttérben fut,
+    böngészőtől függetlenül.
+  </p>
+  <p>
+    A WebMCP böngészős szabványjavaslat. Ebben a weboldal maga kínál fel műveleteket (például „keresés”,
+    „kosárba tesz”) a böngészőben dolgozó AI ügynöknek, JavaScripttel vagy HTML űrlapokkal. Nem kell
+    hozzá külön szerver. A műveletek a megnyitott oldalon, a felhasználó saját, akár bejelentkezett
+    munkamenetében futnak.
+  </p>
+  <table>
+    <thead>
+      <tr>
+        <th scope="col"></th>
+        <th scope="col">webmcp.hu</th>
+        <th scope="col">{mcplistBase ? <a href={mcplistBase}>mcplist.hu</a> : 'mcplist.hu'}</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <th scope="row">Mit találsz itt?</th>
+        <td>Weboldalak, amelyeket az AI ügynök a böngésződben használ</td>
+        <td>Szolgáltatások, amelyeket az AI asszisztensedhez kapcsolsz</td>
+      </tr>
+      <tr>
+        <th scope="row">Mikor működik?</th>
+        <td>Amíg nyitva az oldal</td>
+        <td>Nyitott weboldal nélkül is</td>
+      </tr>
+      <tr>
+        <th scope="row">Mi a teendőd?</th>
+        <td>Megnyitod az oldalt</td>
+        <td>Egyszer beállítod a kapcsolatot</td>
+      </tr>
+      <tr>
+        <th scope="row">Példa</th>
+        <td>Termékkeresés, kosárba tétel</td>
+        <td>Számlázás, CRM, időpontfoglalás</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <h2 id="nalunk">Nálunk is van WebMCP</h2>
+  <p>
+    Ezen az oldalon két böngészős WebMCP-eszköz érhető el: a katalógusban keresés (<code>search_webmcp_sites</code>)
+    és egy oldal adatai és eszközei (<code>get_webmcp_site</code>).
+  </p>
+  <p>
+    Ugyanez a két eszköz önálló, állapot nélküli MCP-szerverként is elérhető a <code>https://webmcp.hu/mcp</code>
+    címen (Streamable HTTP), így böngésző nélkül, közvetlenül AI-kliensekből is lekérdezhető:
+  </p>
+  <pre><code>{`{
+  "mcpServers": {
+    "webmcp-hu": {
+      "url": "https://webmcp.hu/mcp"
+    }
+  }
+}`}</code></pre>
+
+  <h2 id="felkerules">Hogyan kerülhet be egy oldal?</h2>
+  <p>
+    Ha az oldaladon már működik a WebMCP, <a href="/bekuldes/">küldd be a címét</a>. A következő heti mérésben megnézzük.
+    Hogy mi kerül a katalógusba, azt a <a href="/meres/">mérés</a> oldalán olvashatod.
+  </p>
+
+  <h2 id="szabvany">Hol tart a szabvány?</h2>
+  <p>
+    A WebMCP egyelőre csak javaslat, kész szabvány még nincs, a részletek változhatnak.
+    Mi Chromiumban, a kísérleti funkció bekapcsolásával mértünk.
+  </p>
+
+  <h2 id="magyar-web">Hol tart a magyar web?</h2>
+  <p>
+    Eddig {huNum(stats.sites)} magyar oldalon összesen {huNum(stats.tools)} WebMCP eszközt találtunk.
+    A többségük ugyanazt a {adapterTools} vásárlási eszközt kínálja, amelyet a Shopify ad az áruházainak.
+    {sharedShopifyTools().length > 0 && <>Részletesen: <a href={SHARED_TOOLS_PATH}>A Shopify-boltok WebMCP eszközei</a>.</>}
+  </p>
+  </div>
+  </div>
+  <DocEnhance />
+</Base>

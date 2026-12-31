@@ -1,0 +1,98 @@
+{
+ "host": "onlineugynokseg.hu",
+ "url": "https://onlineugynokseg.hu/",
+ "title": "KO Online Ügynökség - Teljeskörű online marketing ügynökség",
+ "description": "KO Online Ügynökség (Pláza Center Kft.) – Minősített Google Partner, Facebook, Google Ads hirdetéskezelés és profi SEO.",
+ "status": "live",
+ "kind": "custom",
+ "platform": [
+  "wordpress"
+ ],
+ "lang": "hu",
+ "surface": "document.modelContext",
+ "api": "registerTool",
+ "toolCount": 3,
+ "firstHitAt": "2026-09-07T06:51:17.568Z",
+ "lastHitAt": "2026-12-28T02:39:45.405Z",
+ "lastProbeAt": "2026-12-28T02:39:45.405Z",
+ "source": "crawl",
+ "tools": [
+  {
+   "name": "get_agency_contact_options",
+   "title": null,
+   "description": "List the main online marketing services available from KO Online Ügynökség and tell the agent that a quote can be requested with request_quote. Read only.",
+   "inputSchema": {
+    "type": "object",
+    "properties": {},
+    "additionalProperties": false
+   },
+   "annotations": {
+    "readOnlyHint": true
+   },
+   "pagePath": "/",
+   "firstSeenAt": "2026-09-07T06:51:17.568Z",
+   "lastSeenAt": "2026-12-28T02:39:45.405Z",
+   "removedAt": null
+  },
+  {
+   "name": "request_quote",
+   "title": null,
+   "description": "Submit a real quote request to KO Online Ügynökség. Use only when the user explicitly asks to request an offer or contact from the agency. Required: name, email, service. Phone and message are optional.",
+   "inputSchema": {
+    "type": "object",
+    "properties": {
+     "name": {
+      "type": "string",
+      "minLength": 2,
+      "description": "Name of the person requesting the quote."
+     },
+     "email": {
+      "type": "string",
+      "description": "Email address for the reply."
+     },
+     "phone": {
+      "type": "string",
+      "description": "Optional telephone number."
+     },
+     "service": {
+      "type": "string",
+      "minLength": 2,
+      "description": "Requested service, for example Google Ads, Meta Ads, SEO or AI optimization."
+     },
+     "message": {
+      "type": "string",
+      "description": "Optional project details or message."
+     }
+    },
+    "required": [
+     "name",
+     "email",
+     "service"
+    ],
+    "additionalProperties": false
+   },
+   "annotations": {
+    "readOnlyHint": false
+   },
+   "pagePath": "/",
+   "firstSeenAt": "2026-09-07T06:51:17.568Z",
+   "lastSeenAt": "2026-12-28T02:39:45.405Z",
+   "removedAt": null
+  },
+  {
+   "name": "webmcp_ping",
+   "title": null,
+   "description": "Diagnostic read-only tool. Returns a short confirmation that KO Online Ügynökség WebMCP tool registration is working.",
+   "inputSchema": {
+    "type": "object",
+    "properties": {},
+    "additionalProperties": false
+   },
+   "annotations": null,
+   "pagePath": "/",
+   "firstSeenAt": "2026-09-07T06:51:17.568Z",
+   "lastSeenAt": "2026-12-28T02:39:45.405Z",
+   "removedAt": null
+  }
+ ]
+}

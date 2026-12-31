@@ -1,0 +1,17 @@
+---
+import { schemaProps } from '../lib/schema';
+
+const { schema } = Astro.props;
+const { items } = schemaProps(schema);
+---
+{items.length === 0 ? <p class="er-empty">Nincs paramétere.</p> : (
+  <dl class="er-params">
+    {items.map((p) => (
+      <div class="er-param" data-depth={p.depth > 0 ? Math.min(p.depth, 3) : undefined}>
+        <dt><code>{p.name}</code><span class="er-type">{p.type}</span>{p.required && <span class="er-req">kötelező</span>}</dt>
+        {p.description && <dd>{p.description}</dd>}
+        {p.enumValues && <dd class="er-enum">Értékek: {p.enumValues.map((v, idx) => <>{idx > 0 && ', '}<code>{v}</code></>)}</dd>}
+      </div>
+    ))}
+  </dl>
+)}
