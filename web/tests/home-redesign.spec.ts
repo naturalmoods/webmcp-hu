@@ -75,6 +75,7 @@ test('alapcsomagos sor: leírás és kategória, ismétlődő platform és képe
   await expect(otherRow.locator('.site-capabilities')).toContainText(other.capabilities[0]!.label);
   if (other.measured.platform.join('+') !== baseKey && other.measured.platform.length) await expect(otherRow.locator('.site-platform')).toBeVisible();
   await expect(page.locator('.site-footer')).toContainText(`Utolsó mérés: ${huDate(catalogStats().measuredAt)}`);
+  await expect(page.locator('.site-footer').getByRole('link', { name: 'GitHub' })).toHaveAttribute('href', 'https://github.com/naturalmoods/webmcp-hu');
 });
 
 test('mobilon a kategóriák tördelődnek, darabszámuk valós, nincs rejtett vízszintes görgetés', async ({ page }) => {
