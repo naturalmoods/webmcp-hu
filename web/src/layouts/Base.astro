@@ -74,6 +74,7 @@ const { measuredAt, browser } = catalogStats();
       <div class="site-footer">
         <p>Tudsz olyan oldalról, ami már használ WebMCP-t? <a href="/bekuldes/">Küldd el nekünk.</a></p>
         <p>Üzemeltető: <a href="https://creart.hu" rel="noopener">Cre-Art Stúdió Bt.</a></p>
+        <p>Nyílt forráskód: <a href="https://github.com/naturalmoods/webmcp-hu" rel="noopener">GitHub</a></p>
         <p class="tnum">Utolsó mérés: <time datetime={measuredAt ?? undefined}>{huDate(measuredAt)}</time>{browser && <>{' · '}{browser}</>}</p>
       </div>
     </footer>
